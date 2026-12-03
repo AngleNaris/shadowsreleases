@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "sequence": 10,
+  "sequence": 11,
   "channel": "stable",
-  "generatedAt": "2026-12-03T06:51:34Z",
-  "expiresAt": "2027-03-03T06:51:34Z",
+  "generatedAt": "2026-12-03T07:35:54Z",
+  "expiresAt": "2027-03-03T07:35:54Z",
   "minManagerVersion": "0.1.0",
   "manager": {
-    "version": "0.1.8",
-    "releaseNotes": "重绘 ShadowStage 舞台聚光灯下舞动女巫与流光魔杖星尘动态背景纹章。",
-    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.1.8/THE.SHADOW.Manager_0.1.8_x64-setup.exe",
-    "installerSize": 4300590,
-    "installerSha256": "be0234c9eb2984d4d19ad9d815755a4636b86a4ae806dd64a4119c19cb583133",
+    "version": "0.1.9",
+    "releaseNotes": "预添加 ShadowSpark 与 ShadowStar（即将推出），并同步更新 ShadowStar 官方裂星图标。",
+    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.1.9/THE.SHADOW.Manager_0.1.9_x64-setup.exe",
+    "installerSize": 4306458,
+    "installerSha256": "9711fd2f5de37fedd6a5a2ddda3014a35d608462d81f0cb586b3093e442574ff",
     "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
   },
   "products": [
