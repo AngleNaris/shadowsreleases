@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "sequence": 11,
+  "sequence": 12,
   "channel": "stable",
-  "generatedAt": "2026-12-03T07:35:54Z",
-  "expiresAt": "2027-03-03T07:35:54Z",
+  "generatedAt": "2026-12-03T07:48:13Z",
+  "expiresAt": "2027-03-03T07:48:13Z",
   "minManagerVersion": "0.1.0",
   "manager": {
-    "version": "0.1.9",
-    "releaseNotes": "预添加 ShadowSpark 与 ShadowStar（即将推出），并同步更新 ShadowStar 官方裂星图标。",
-    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.1.9/THE.SHADOW.Manager_0.1.9_x64-setup.exe",
-    "installerSize": 4306458,
-    "installerSha256": "9711fd2f5de37fedd6a5a2ddda3014a35d608462d81f0cb586b3093e442574ff",
+    "version": "0.1.10",
+    "releaseNotes": "修复右侧列表卡片挤压与滚动条问题、清除左侧多余滚动条，并将 Shadow 系列默认按序归拢排齐。",
+    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.1.10/THE.SHADOW.Manager_0.1.10_x64-setup.exe",
+    "installerSize": 4312547,
+    "installerSha256": "3462e92aca4b870c20486fa35f5f9f7adccdfbf10e9ee376e1b8f076fdad6456",
     "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
   },
   "products": [
@@ -59,44 +59,132 @@
       ]
     },
     {
-      "id": "vigil",
-      "displayName": "Vigil",
-      "tagline": "7×24 小时守着常驻程序与主机，挂了自动发现、自启一目了然",
-      "category": "系统看护",
-      "accentColor": "#e11d48",
-      "iconKey": "vigil",
+      "id": "shadowstage",
+      "displayName": "ShadowStage",
+      "tagline": "短片与 MV 导演调度、分镜制作与多轨剪辑工作台",
+      "category": "导演工作台",
+      "accentColor": "#d4b180",
+      "iconKey": "shadowstage",
       "integrationMode": "portable",
-      "version": "1.1.1",
-      "releaseNotes": "给电脑和家庭服务器配一位全天候守夜人：盯紧常驻程序健康、记录资源波动、汇总异常日志，顺手管好开机自启与远程节点，出问题第一时间就能定位。",
-      "repoUrl": "https://github.com/AngleNaris/Vigil",
+      "version": "2.2.0",
+      "releaseNotes": "把短片与 MV 制作全流程装进一个工作台：画 2D 舞台走位图、排分镜、卡音乐节拍，再直接进多轨时间线剪辑调色、预览动效并导出成片，全程在本地顺滑完成。",
+      "repoUrl": "https://github.com/AngleNaris/ShadowStage",
       "launch": {
         "packageId": "app",
-        "path": "app/Vigil.exe",
+        "path": "app/ShadowStage.exe",
         "workingDirectory": "app",
         "args": [],
         "envRefs": {}
       },
-      "selfTest": {
-        "args": [
-          "--shadow-self-test",
-          "--json"
-        ],
-        "timeoutSeconds": 60
-      },
+      "selfTest": null,
+      "runtimeDeps": [
+        {
+          "runtimeId": "ffmpeg",
+          "required": false,
+          "purpose": "成片导出与音频处理"
+        }
+      ],
       "packages": [
         {
           "id": "app",
           "label": "主程序",
-          "version": "1.1.1",
+          "version": "2.2.0",
           "required": true,
           "arch": "x64",
-          "unpackedSize": 504929254,
-          "archiveSha256": "4db996f14ca98894b9ffd9b40a060ab6a42ed0d107d8d44f42098bddf57a3f12",
+          "unpackedSize": 27018633,
+          "archiveSha256": "be8436ed75d38dc9e7c11e9caad49c68d639e9f7659ef42ebd0f06b4d7a5301d",
           "parts": [
             {
-              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/vigil-1.1.1-windows-x64-app.zip",
-              "size": 250754354,
-              "sha256": "4db996f14ca98894b9ffd9b40a060ab6a42ed0d107d8d44f42098bddf57a3f12"
+              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowstage-2.2.0-windows-x64-app.zip.enc",
+              "size": 28239017,
+              "sha256": "be8436ed75d38dc9e7c11e9caad49c68d639e9f7659ef42ebd0f06b4d7a5301d"
+            }
+          ],
+          "encryption": {
+            "algorithm": "aes-256-gcm-chunked-v1",
+            "keyId": "shadow-vault",
+            "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
+            "hideWhenLocked": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "shadowbuster",
+      "displayName": "ShadowBuster",
+      "tagline": "拯救发闷、毛刺的 AI 音乐与有损音频，一键洗出清晰通透的母带质感",
+      "category": "音频处理",
+      "accentColor": "#f59e0b",
+      "iconKey": "shadowbuster",
+      "integrationMode": "portable",
+      "version": "1.6.18",
+      "releaseNotes": "专门给 AI 生成音乐和有损音频「换血」的本地修复工坊：自动补全丢失的高频细节、把整首歌拆成六轨分别加强鼓点与贝斯、重塑人声和声场，最后一步拉出干净有冲击力的母带成品。",
+      "repoUrl": "https://github.com/AngleNaris/ShadowBuster",
+      "launch": {
+        "packageId": "app",
+        "path": "app/ShadowBuster.exe",
+        "workingDirectory": "app",
+        "args": [],
+        "envRefs": {}
+      },
+      "selfTest": null,
+      "packages": [
+        {
+          "id": "app",
+          "label": "主程序与内置音频引擎",
+          "version": "1.6.18",
+          "required": true,
+          "arch": "x64",
+          "unpackedSize": 3088705863,
+          "archiveSha256": "d02d05bcf4a18e485051c1b94d10cb537638a0d73bf03c5e0e8efeccb428de91",
+          "parts": [
+            {
+              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowbuster-1.6.18-windows-x64-app.zip.part1of2",
+              "size": 1468006400,
+              "sha256": "b6108a3e5eab81cc37665e693fb9b7cb408b252b7af86ea7a2b52a3d9c1ce54f"
+            },
+            {
+              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowbuster-1.6.18-windows-x64-app.zip.part2of2",
+              "size": 26253068,
+              "sha256": "f9050d264fc2ea99ebc9a0440ae0aa3ddadfe4bf1dfa6e82532ad4a11e34abae"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shadowvox",
+      "displayName": "ShadowVox",
+      "tagline": "对着原唱自动修准音高和节奏，把自己的翻唱直接混进伴奏",
+      "category": "人声修音",
+      "accentColor": "#e867a3",
+      "iconKey": "shadowvox",
+      "integrationMode": "portable",
+      "version": "9.7.0",
+      "releaseNotes": "丢进自己的清唱干声和一首原曲，就能自动拆伴奏、跟着原唱把跑调和抢拍的地方自然拉回，再做好人声修饰并贴合伴奏混成完整成品——全程本机完成，录音不用上传云端，还支持实时对比试听。",
+      "repoUrl": "https://github.com/AngleNaris/ShadowVox",
+      "launch": {
+        "packageId": "app",
+        "path": "app/ShadowVox.exe",
+        "workingDirectory": "app",
+        "args": [],
+        "envRefs": {}
+      },
+      "selfTest": null,
+      "packages": [
+        {
+          "id": "app",
+          "label": "主程序与内置修音模型",
+          "version": "9.7.0",
+          "required": true,
+          "arch": "x64",
+          "unpackedSize": 1166890203,
+          "archiveSha256": "a57b5b795a2363ea26963e1b85545aeb61df3c721e7980c8eccbf22e474c066d",
+          "parts": [
+            {
+              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowvox-9.7.0-windows-x64-app.zip",
+              "size": 1228549194,
+              "sha256": "a57b5b795a2363ea26963e1b85545aeb61df3c721e7980c8eccbf22e474c066d"
             }
           ]
         }
@@ -193,134 +281,46 @@
       ]
     },
     {
-      "id": "shadowbuster",
-      "displayName": "ShadowBuster",
-      "tagline": "拯救发闷、毛刺的 AI 音乐与有损音频，一键洗出清晰通透的母带质感",
-      "category": "音频处理",
-      "accentColor": "#f59e0b",
-      "iconKey": "shadowbuster",
+      "id": "vigil",
+      "displayName": "Vigil",
+      "tagline": "7×24 小时守着常驻程序与主机，挂了自动发现、自启一目了然",
+      "category": "系统看护",
+      "accentColor": "#e11d48",
+      "iconKey": "vigil",
       "integrationMode": "portable",
-      "version": "1.6.18",
-      "releaseNotes": "专门给 AI 生成音乐和有损音频「换血」的本地修复工坊：自动补全丢失的高频细节、把整首歌拆成六轨分别加强鼓点与贝斯、重塑人声和声场，最后一步拉出干净有冲击力的母带成品。",
-      "repoUrl": "https://github.com/AngleNaris/ShadowBuster",
+      "version": "1.1.1",
+      "releaseNotes": "给电脑和家庭服务器配一位全天候守夜人：盯紧常驻程序健康、记录资源波动、汇总异常日志，顺手管好开机自启与远程节点，出问题第一时间就能定位。",
+      "repoUrl": "https://github.com/AngleNaris/Vigil",
       "launch": {
         "packageId": "app",
-        "path": "app/ShadowBuster.exe",
+        "path": "app/Vigil.exe",
         "workingDirectory": "app",
         "args": [],
         "envRefs": {}
       },
-      "selfTest": null,
-      "packages": [
-        {
-          "id": "app",
-          "label": "主程序与内置音频引擎",
-          "version": "1.6.18",
-          "required": true,
-          "arch": "x64",
-          "unpackedSize": 3088705863,
-          "archiveSha256": "d02d05bcf4a18e485051c1b94d10cb537638a0d73bf03c5e0e8efeccb428de91",
-          "parts": [
-            {
-              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowbuster-1.6.18-windows-x64-app.zip.part1of2",
-              "size": 1468006400,
-              "sha256": "b6108a3e5eab81cc37665e693fb9b7cb408b252b7af86ea7a2b52a3d9c1ce54f"
-            },
-            {
-              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowbuster-1.6.18-windows-x64-app.zip.part2of2",
-              "size": 26253068,
-              "sha256": "f9050d264fc2ea99ebc9a0440ae0aa3ddadfe4bf1dfa6e82532ad4a11e34abae"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "shadowvox",
-      "displayName": "ShadowVox",
-      "tagline": "对着原唱自动修准音高和节奏，把自己的翻唱直接混进伴奏",
-      "category": "人声修音",
-      "accentColor": "#e867a3",
-      "iconKey": "shadowvox",
-      "integrationMode": "portable",
-      "version": "9.7.0",
-      "releaseNotes": "丢进自己的清唱干声和一首原曲，就能自动拆伴奏、跟着原唱把跑调和抢拍的地方自然拉回，再做好人声修饰并贴合伴奏混成完整成品——全程本机完成，录音不用上传云端，还支持实时对比试听。",
-      "repoUrl": "https://github.com/AngleNaris/ShadowVox",
-      "launch": {
-        "packageId": "app",
-        "path": "app/ShadowVox.exe",
-        "workingDirectory": "app",
-        "args": [],
-        "envRefs": {}
+      "selfTest": {
+        "args": [
+          "--shadow-self-test",
+          "--json"
+        ],
+        "timeoutSeconds": 60
       },
-      "selfTest": null,
-      "packages": [
-        {
-          "id": "app",
-          "label": "主程序与内置修音模型",
-          "version": "9.7.0",
-          "required": true,
-          "arch": "x64",
-          "unpackedSize": 1166890203,
-          "archiveSha256": "a57b5b795a2363ea26963e1b85545aeb61df3c721e7980c8eccbf22e474c066d",
-          "parts": [
-            {
-              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowvox-9.7.0-windows-x64-app.zip",
-              "size": 1228549194,
-              "sha256": "a57b5b795a2363ea26963e1b85545aeb61df3c721e7980c8eccbf22e474c066d"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "shadowstage",
-      "displayName": "ShadowStage",
-      "tagline": "短片与 MV 导演调度、分镜制作与多轨剪辑工作台",
-      "category": "导演工作台",
-      "accentColor": "#d4b180",
-      "iconKey": "shadowstage",
-      "integrationMode": "portable",
-      "version": "2.2.0",
-      "releaseNotes": "把短片与 MV 制作全流程装进一个工作台：画 2D 舞台走位图、排分镜、卡音乐节拍，再直接进多轨时间线剪辑调色、预览动效并导出成片，全程在本地顺滑完成。",
-      "repoUrl": "https://github.com/AngleNaris/ShadowStage",
-      "launch": {
-        "packageId": "app",
-        "path": "app/ShadowStage.exe",
-        "workingDirectory": "app",
-        "args": [],
-        "envRefs": {}
-      },
-      "selfTest": null,
-      "runtimeDeps": [
-        {
-          "runtimeId": "ffmpeg",
-          "required": false,
-          "purpose": "成片导出与音频处理"
-        }
-      ],
       "packages": [
         {
           "id": "app",
           "label": "主程序",
-          "version": "2.2.0",
+          "version": "1.1.1",
           "required": true,
           "arch": "x64",
-          "unpackedSize": 27018633,
-          "archiveSha256": "be8436ed75d38dc9e7c11e9caad49c68d639e9f7659ef42ebd0f06b4d7a5301d",
+          "unpackedSize": 504929254,
+          "archiveSha256": "4db996f14ca98894b9ffd9b40a060ab6a42ed0d107d8d44f42098bddf57a3f12",
           "parts": [
             {
-              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowstage-2.2.0-windows-x64-app.zip.enc",
-              "size": 28239017,
-              "sha256": "be8436ed75d38dc9e7c11e9caad49c68d639e9f7659ef42ebd0f06b4d7a5301d"
+              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/vigil-1.1.1-windows-x64-app.zip",
+              "size": 250754354,
+              "sha256": "4db996f14ca98894b9ffd9b40a060ab6a42ed0d107d8d44f42098bddf57a3f12"
             }
-          ],
-          "encryption": {
-            "algorithm": "aes-256-gcm-chunked-v1",
-            "keyId": "shadow-vault",
-            "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
-            "hideWhenLocked": true
-          }
+          ]
         }
       ]
     }
