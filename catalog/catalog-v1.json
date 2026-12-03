@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "sequence": 3,
+  "sequence": 4,
   "channel": "stable",
-  "generatedAt": "2026-12-03T02:54:14.994567100+00:00",
-  "expiresAt": "2027-12-03T02:54:14.994567100+00:00",
+  "generatedAt": "2026-12-03T03:12:55.803219800+00:00",
+  "expiresAt": "2027-12-03T03:12:55.803219800+00:00",
   "minManagerVersion": "0.1.0",
   "manager": {
-    "version": "0.1.1",
-    "releaseNotes": "修复首次安装因系统防毒扫描导致的 os error 5 写入失败问题；新增「关于」页面与 Ed25519 签名自身更新、系统/手动代理设置及首次拉取目录过渡动画。",
-    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.1.1/THE.SHADOW.Manager_0.1.1_x64-setup.exe",
-    "installerSize": 4073838,
-    "installerSha256": "fd1e86fd0f2115b8025433ee601d95a4e6a6c223a67f0d00d18b31bf2c08de65",
+    "version": "0.1.2",
+    "releaseNotes": "优化大标题单行淡出与简介贴字羽化模糊，解决「关于」页文字重叠并加入淡雅棱镜光散射效果，同时全面去除了界面中的技术术语。",
+    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.1.2/THE.SHADOW.Manager_0.1.2_x64-setup.exe",
+    "installerSize": 4075047,
+    "installerSha256": "7851221ada8eacc897c7387419907070147f652be8857a0ecb8b9ded196c512b",
     "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
   },
   "products": [
