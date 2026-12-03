@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "sequence": 5,
+  "sequence": 6,
   "channel": "stable",
-  "generatedAt": "2026-12-03T03:34:18.259938200+00:00",
-  "expiresAt": "2027-12-03T03:34:18.259938200+00:00",
+  "generatedAt": "2026-12-03T04:01:31.357488500+00:00",
+  "expiresAt": "2027-12-03T04:01:31.357488500+00:00",
   "minManagerVersion": "0.1.0",
   "manager": {
-    "version": "0.1.3",
-    "releaseNotes": "修复软件自身更新下载完成后未自动拉起更新程序的问题，现在更新后会自动完成升级并重新打开新版窗口。",
-    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.1.3/THE.SHADOW.Manager_0.1.3_x64-setup.exe",
-    "installerSize": 4072481,
-    "installerSha256": "e0b9a3986c4405ec3c639407a04fbd7eb61fa5a24629a3ce37d903e7c8565704",
+    "version": "0.1.4",
+    "releaseNotes": "简介改为按行贴字纯模糊（无阴影框），大标题延伸至右侧缩略字前并仅在溢出时淡出，统一 KFL 命名为 Kasidia's Frontend Law，「关于」页换上柔和流动棱镜散射光效，并修复首次拉取列表后的位置错位与闪烁。",
+    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.1.4/THE.SHADOW.Manager_0.1.4_x64-setup.exe",
+    "installerSize": 4072318,
+    "installerSha256": "c75585cb93321f4990e3e3fb47c07b66e18ae21d8445fecc0281f324350b182c",
     "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
   },
   "products": [
@@ -279,7 +279,7 @@
       "id": "kfl",
       "code": "KFL",
       "dirName": "kasidia-frontend-law",
-      "displayName": "Kasidia Frontend Law",
+      "displayName": "Kasidia's Frontend Law",
       "tagline": "让 AI 写出的界面摆脱廉价模板味，拥有设计师级克制与高级感",
       "category": "前端设计",
       "accentColor": "#a98ce0",
