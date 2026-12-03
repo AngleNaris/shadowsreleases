@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "sequence": 7,
+  "sequence": 8,
   "channel": "stable",
-  "generatedAt": "2026-12-03T05:12:14Z",
-  "expiresAt": "2027-03-03T05:12:14Z",
+  "generatedAt": "2026-12-03T06:13:17Z",
+  "expiresAt": "2027-03-03T06:13:17Z",
   "minManagerVersion": "0.1.0",
   "manager": {
-    "version": "0.1.5",
-    "releaseNotes": "修复文字背后磨砂模糊不生效的问题，并重做关于页从图标柔和散开的流动光谱特效。",
-    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.1.5/THE.SHADOW.Manager_0.1.5_x64-setup.exe",
-    "installerSize": 4298684,
-    "installerSha256": "e73a8e7276428dc82eee05c6db248f6057368635f84a657589af137fca02532b",
+    "version": "0.1.6",
+    "releaseNotes": "调整「运行环境」到「Skills」之后，为各运行环境换上专属图标，并清理「关于」页重复的版本号信息。",
+    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.1.6/THE.SHADOW.Manager_0.1.6_x64-setup.exe",
+    "installerSize": 4297279,
+    "installerSha256": "6ed6c7848840adf212b0ca8fa0834cc64ca24c8f6030e59c32aa31bf54ccbf34",
     "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
   },
   "products": [
