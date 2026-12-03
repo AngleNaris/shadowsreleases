@@ -1,10 +1,18 @@
 {
   "schemaVersion": 1,
-  "sequence": 2,
+  "sequence": 3,
   "channel": "stable",
-  "generatedAt": "2026-12-03T02:35:42.377586700+00:00",
-  "expiresAt": "2027-12-03T02:35:42.377586700+00:00",
+  "generatedAt": "2026-12-03T02:54:14.994567100+00:00",
+  "expiresAt": "2027-12-03T02:54:14.994567100+00:00",
   "minManagerVersion": "0.1.0",
+  "manager": {
+    "version": "0.1.1",
+    "releaseNotes": "修复首次安装因系统防毒扫描导致的 os error 5 写入失败问题；新增「关于」页面与 Ed25519 签名自身更新、系统/手动代理设置及首次拉取目录过渡动画。",
+    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.1.1/THE.SHADOW.Manager_0.1.1_x64-setup.exe",
+    "installerSize": 4073838,
+    "installerSha256": "fd1e86fd0f2115b8025433ee601d95a4e6a6c223a67f0d00d18b31bf2c08de65",
+    "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
+  },
   "products": [
     {
       "id": "shadowencoder",
