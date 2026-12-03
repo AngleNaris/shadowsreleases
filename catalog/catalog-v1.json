@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "sequence": 6,
+  "sequence": 7,
   "channel": "stable",
-  "generatedAt": "2026-12-03T04:01:31.357488500+00:00",
-  "expiresAt": "2027-12-03T04:01:31.357488500+00:00",
+  "generatedAt": "2026-12-03T05:12:14Z",
+  "expiresAt": "2027-03-03T05:12:14Z",
   "minManagerVersion": "0.1.0",
   "manager": {
-    "version": "0.1.4",
-    "releaseNotes": "简介改为按行贴字纯模糊（无阴影框），大标题延伸至右侧缩略字前并仅在溢出时淡出，统一 KFL 命名为 Kasidia's Frontend Law，「关于」页换上柔和流动棱镜散射光效，并修复首次拉取列表后的位置错位与闪烁。",
-    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.1.4/THE.SHADOW.Manager_0.1.4_x64-setup.exe",
-    "installerSize": 4072318,
-    "installerSha256": "c75585cb93321f4990e3e3fb47c07b66e18ae21d8445fecc0281f324350b182c",
+    "version": "0.1.5",
+    "releaseNotes": "修复文字背后磨砂模糊不生效的问题，并重做关于页从图标柔和散开的流动光谱特效。",
+    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.1.5/THE.SHADOW.Manager_0.1.5_x64-setup.exe",
+    "installerSize": 4298684,
+    "installerSha256": "e73a8e7276428dc82eee05c6db248f6057368635f84a657589af137fca02532b",
     "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
   },
   "products": [
