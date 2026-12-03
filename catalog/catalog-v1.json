@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "sequence": 9,
+  "sequence": 10,
   "channel": "stable",
-  "generatedAt": "2026-12-03T06:34:01Z",
-  "expiresAt": "2027-03-03T06:34:01Z",
+  "generatedAt": "2026-12-03T06:51:34Z",
+  "expiresAt": "2027-03-03T06:51:34Z",
   "minManagerVersion": "0.1.0",
   "manager": {
-    "version": "0.1.7",
-    "releaseNotes": "新增专属应用 ShadowStage（填入密钥即可解锁安装），并将 Vigil 图标更新为最新版本。",
-    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.1.7/THE.SHADOW.Manager_0.1.7_x64-setup.exe",
-    "installerSize": 4300902,
-    "installerSha256": "f53ad277b8944440d982b4e5f0aeaf0be0ecd2eee4a08ee2986ea922853f2a88",
+    "version": "0.1.8",
+    "releaseNotes": "重绘 ShadowStage 舞台聚光灯下舞动女巫与流光魔杖星尘动态背景纹章。",
+    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.1.8/THE.SHADOW.Manager_0.1.8_x64-setup.exe",
+    "installerSize": 4300590,
+    "installerSha256": "be0234c9eb2984d4d19ad9d815755a4636b86a4ae806dd64a4119c19cb583133",
     "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
   },
   "products": [
