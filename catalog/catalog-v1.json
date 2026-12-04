@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "sequence": 14,
+  "sequence": 15,
   "channel": "stable",
-  "generatedAt": "2026-12-04T02:26:23.963268100+00:00",
-  "expiresAt": "2027-12-04T02:26:23.963268100+00:00",
+  "generatedAt": "2026-12-04T02:50:00.583834500+00:00",
+  "expiresAt": "2027-12-04T02:50:00.583834500+00:00",
   "minManagerVersion": "0.1.0",
   "manager": {
     "version": "0.1.10",
@@ -460,6 +460,27 @@
         "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
         "hideWhenLocked": true
       }
+    },
+    {
+      "id": "ksl",
+      "code": "KSL",
+      "dirName": "kasidia-skills-law",
+      "displayName": "Kasidia's Skills Law",
+      "tagline": "把一项反复要做的工作打造成自带工具、门禁与自省的独立 Skill",
+      "category": "技能制作",
+      "accentColor": "#5cc89a",
+      "version": "0.6.0",
+      "description": "先调研真实业务与可复用工具，再把工作约定沉淀为可独立运行的 Agent Skill：配齐实用小工具、程序化检查门禁和每次必经的 AI 自省回调，下次只需丢给它业务输入就能稳稳出活。",
+      "repoUrl": "https://github.com/AngleNaris/KSL",
+      "unpackedSize": 111023,
+      "archiveSha256": "b49a50b209cc38ef5d82d222402f3c461b46aac44f8c50388bb7c7e7775eae1a",
+      "parts": [
+        {
+          "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/skill-ksl-0.6.0-windows-x64-skill.zip",
+          "size": 68190,
+          "sha256": "b49a50b209cc38ef5d82d222402f3c461b46aac44f8c50388bb7c7e7775eae1a"
+        }
+      ]
     }
   ]
 }
