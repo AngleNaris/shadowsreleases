@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "sequence": 16,
+  "sequence": 17,
   "channel": "stable",
-  "generatedAt": "2026-12-04T03:44:10.646295100+00:00",
-  "expiresAt": "2027-12-04T03:44:10.646295100+00:00",
+  "generatedAt": "2026-12-04T04:14:01.422347400+00:00",
+  "expiresAt": "2027-12-04T04:14:01.422347400+00:00",
   "minManagerVersion": "0.1.0",
   "manager": {
-    "version": "0.2.0",
-    "releaseNotes": "新增 shadow-manager CLI 与前台会话同步、内置公开技能 KSL，并在密钥删除或轮换失效时自动隐藏已装加密项更新按钮。",
-    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.0/THE.SHADOW.Manager_0.2.0_x64-setup.exe",
-    "installerSize": 7205803,
-    "installerSha256": "fb5fe26cab2c964c21a6ea784c3a58b5425be6711f6b9b5ed0e1453e8369d1b4",
+    "version": "0.2.1",
+    "releaseNotes": "优化应用与运行环境页下方布局（去除多余盒子、适用应用默认收起并过滤隐藏/开发项），并在共享运行环境就绪时自动跳过重复私有解码子包。",
+    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.1/THE.SHADOW.Manager_0.2.1_x64-setup.exe",
+    "installerSize": 7216144,
+    "installerSha256": "ae9d52cb176c2dce1c81daa14c81409f7403dc0a47633ebde378ba8db59715f6",
     "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
   },
   "products": [
