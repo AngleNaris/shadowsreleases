@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "sequence": 18,
+  "sequence": 19,
   "channel": "stable",
-  "generatedAt": "2026-12-04T07:45:17.633223100+00:00",
-  "expiresAt": "2027-12-04T07:45:17.633223100+00:00",
+  "generatedAt": "2026-12-04T08:44:56.369329900+00:00",
+  "expiresAt": "2027-12-04T08:44:56.369329900+00:00",
   "minManagerVersion": "0.1.0",
   "manager": {
     "version": "0.2.1",
@@ -66,8 +66,8 @@
       "accentColor": "#d4b180",
       "iconKey": "shadowstage",
       "integrationMode": "portable",
-      "version": "2.2.0",
-      "releaseNotes": "把短片与 MV 制作全流程装进一个工作台：画 2D 舞台走位图、排分镜、卡音乐节拍，再直接进多轨时间线剪辑调色、预览动效并导出成片，全程在本地顺滑完成。",
+      "version": "2.2.2",
+      "releaseNotes": "升级为完整 CEF 桌面版（内置 Chromium 运行时、时间线与分镜工作台、Agent CLI），原生接入 Manager 共享 FFmpeg/FFprobe 环境并包含四方交叉审核全量修复。",
       "repoUrl": "https://github.com/AngleNaris/ShadowStage",
       "launch": {
         "packageId": "app",
@@ -81,16 +81,16 @@
         {
           "id": "app",
           "label": "主程序",
-          "version": "2.2.0",
+          "version": "2.2.2",
           "required": true,
           "arch": "x64",
-          "unpackedSize": 27018640,
-          "archiveSha256": "cde078d2127113eebfef02b0e49fba78685a80f83ac0cb769b376fd742ad79d8",
+          "unpackedSize": 459001135,
+          "archiveSha256": "a59623737c7259c63d6b4a0be7593e2a0489cb35c6ce53d9a593b1c2319717cf",
           "parts": [
             {
-              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowstage-2.2.0-windows-x64-app.zip.enc",
-              "size": 28239031,
-              "sha256": "cde078d2127113eebfef02b0e49fba78685a80f83ac0cb769b376fd742ad79d8"
+              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowstage-2.2.2-windows-x64-app.zip.enc",
+              "size": 267790678,
+              "sha256": "a59623737c7259c63d6b4a0be7593e2a0489cb35c6ce53d9a593b1c2319717cf"
             }
           ],
           "encryption": {
