@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "sequence": 12,
+  "sequence": 13,
   "channel": "stable",
-  "generatedAt": "2026-12-03T07:48:13Z",
+  "generatedAt": "2026-12-04T00:41:31Z",
   "expiresAt": "2027-03-03T07:48:13Z",
   "minManagerVersion": "0.1.0",
   "manager": {
@@ -288,8 +288,8 @@
       "accentColor": "#e11d48",
       "iconKey": "vigil",
       "integrationMode": "portable",
-      "version": "1.1.1",
-      "releaseNotes": "给电脑和家庭服务器配一位全天候守夜人：盯紧常驻程序健康、记录资源波动、汇总异常日志，顺手管好开机自启与远程节点，出问题第一时间就能定位。",
+      "version": "1.1.2",
+      "releaseNotes": "命令行支持筛选 Vigil 管理的启动项、离线预览启动配置以及卸载 Vigil 自身的开机任务。",
       "repoUrl": "https://github.com/AngleNaris/Vigil",
       "launch": {
         "packageId": "app",
@@ -309,16 +309,16 @@
         {
           "id": "app",
           "label": "主程序",
-          "version": "1.1.1",
+          "version": "1.1.2",
           "required": true,
           "arch": "x64",
-          "unpackedSize": 504929254,
-          "archiveSha256": "4db996f14ca98894b9ffd9b40a060ab6a42ed0d107d8d44f42098bddf57a3f12",
+          "unpackedSize": 506557708,
+          "archiveSha256": "a9c2dab44b1aed29e39d8376fac6de9e2fa0c14916f552c3e543d8c71765a46b",
           "parts": [
             {
-              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/vigil-1.1.1-windows-x64-app.zip",
-              "size": 250754354,
-              "sha256": "4db996f14ca98894b9ffd9b40a060ab6a42ed0d107d8d44f42098bddf57a3f12"
+              "url": "https://github.com/AngleNaris/Vigil/releases/download/v1.1.2/vigil-1.1.2-windows-x64-app.zip",
+              "size": 251652130,
+              "sha256": "a9c2dab44b1aed29e39d8376fac6de9e2fa0c14916f552c3e543d8c71765a46b"
             }
           ]
         }
