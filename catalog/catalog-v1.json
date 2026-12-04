@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "sequence": 17,
+  "sequence": 18,
   "channel": "stable",
-  "generatedAt": "2026-12-04T04:14:01.422347400+00:00",
-  "expiresAt": "2027-12-04T04:14:01.422347400+00:00",
+  "generatedAt": "2026-12-04T07:45:17.633223100+00:00",
+  "expiresAt": "2027-12-04T07:45:17.633223100+00:00",
   "minManagerVersion": "0.1.0",
   "manager": {
     "version": "0.2.1",
@@ -84,13 +84,13 @@
           "version": "2.2.0",
           "required": true,
           "arch": "x64",
-          "unpackedSize": 27018633,
-          "archiveSha256": "be8436ed75d38dc9e7c11e9caad49c68d639e9f7659ef42ebd0f06b4d7a5301d",
+          "unpackedSize": 27018640,
+          "archiveSha256": "cde078d2127113eebfef02b0e49fba78685a80f83ac0cb769b376fd742ad79d8",
           "parts": [
             {
               "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowstage-2.2.0-windows-x64-app.zip.enc",
-              "size": 28239017,
-              "sha256": "be8436ed75d38dc9e7c11e9caad49c68d639e9f7659ef42ebd0f06b4d7a5301d"
+              "size": 28239031,
+              "sha256": "cde078d2127113eebfef02b0e49fba78685a80f83ac0cb769b376fd742ad79d8"
             }
           ],
           "encryption": {
