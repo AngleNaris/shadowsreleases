@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "sequence": 15,
+  "sequence": 16,
   "channel": "stable",
-  "generatedAt": "2026-12-04T02:50:00.583834500+00:00",
-  "expiresAt": "2027-12-04T02:50:00.583834500+00:00",
+  "generatedAt": "2026-12-04T03:44:10.646295100+00:00",
+  "expiresAt": "2027-12-04T03:44:10.646295100+00:00",
   "minManagerVersion": "0.1.0",
   "manager": {
-    "version": "0.1.10",
-    "releaseNotes": "修复右侧列表卡片挤压与滚动条问题、清除左侧多余滚动条，并将 Shadow 系列默认按序归拢排齐。",
-    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.1.10/THE.SHADOW.Manager_0.1.10_x64-setup.exe",
-    "installerSize": 4312547,
-    "installerSha256": "3462e92aca4b870c20486fa35f5f9f7adccdfbf10e9ee376e1b8f076fdad6456",
+    "version": "0.2.0",
+    "releaseNotes": "新增 shadow-manager CLI 与前台会话同步、内置公开技能 KSL，并在密钥删除或轮换失效时自动隐藏已装加密项更新按钮。",
+    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.0/THE.SHADOW.Manager_0.2.0_x64-setup.exe",
+    "installerSize": 7205803,
+    "installerSha256": "fb5fe26cab2c964c21a6ea784c3a58b5425be6711f6b9b5ed0e1453e8369d1b4",
     "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
   },
   "products": [
