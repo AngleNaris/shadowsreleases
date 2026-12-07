@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "sequence": 19,
+  "sequence": 20,
   "channel": "stable",
-  "generatedAt": "2026-12-04T08:44:56.369329900+00:00",
-  "expiresAt": "2027-12-04T08:44:56.369329900+00:00",
-  "minManagerVersion": "0.1.0",
+  "generatedAt": "2026-12-07T14:40:39.511881900+00:00",
+  "expiresAt": "2027-12-07T14:40:39.511881900+00:00",
+  "minManagerVersion": "0.2.1",
   "manager": {
-    "version": "0.2.1",
-    "releaseNotes": "优化应用与运行环境页下方布局（去除多余盒子、适用应用默认收起并过滤隐藏/开发项），并在共享运行环境就绪时自动跳过重复私有解码子包。",
-    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.1/THE.SHADOW.Manager_0.2.1_x64-setup.exe",
-    "installerSize": 7216144,
-    "installerSha256": "ae9d52cb176c2dce1c81daa14c81409f7403dc0a47633ebde378ba8db59715f6",
+    "version": "0.2.2",
+    "releaseNotes": "更新技能安装与便携运行环境支持，加入 Starcode 0.6.11，升级 KFL 至 2.0.0。",
+    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.2/THE.SHADOW.Manager_0.2.2_x64-setup.exe",
+    "installerSize": 7347183,
+    "installerSha256": "1343b8450316421a4a52a9962d9ec73853cc9e94a5d7735afac71b89a96a4747",
     "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
   },
   "products": [
@@ -340,16 +340,16 @@
       "tagline": "让 AI 写出的界面摆脱廉价模板味，拥有设计师级克制与高级感",
       "category": "前端设计",
       "accentColor": "#a98ce0",
-      "version": "1.3.0",
+      "version": "2.0.0",
       "description": "把挑剔的前端审美直接装进 AI 助手里：做网站、桌面软件或控制台时自动延续既有视觉风格、杜绝花哨渐变和 AI 味套路，并强制真机截图核对细节，让成品一眼像真人精雕出来的。",
       "repoUrl": "https://github.com/AngleNaris/KFL",
-      "unpackedSize": 424109,
-      "archiveSha256": "eb79b4dea42e51c481d8960391e6d202fb78c1fe661b245194c5b101f3165e71",
+      "unpackedSize": 14045825,
+      "archiveSha256": "39452b960d56d952bb1c86915bb86bdd390648ef84ea08a57f5e0a11f9119dd6",
       "parts": [
         {
-          "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/skill-kfl-1.3.0-windows-x64-skill.zip",
-          "size": 186720,
-          "sha256": "eb79b4dea42e51c481d8960391e6d202fb78c1fe661b245194c5b101f3165e71"
+          "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.2/skill-kfl-2.0.0-windows-x64-skill.zip",
+          "size": 4924497,
+          "sha256": "39452b960d56d952bb1c86915bb86bdd390648ef84ea08a57f5e0a11f9119dd6"
         }
       ]
     },
@@ -479,6 +479,27 @@
           "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/skill-ksl-0.6.0-windows-x64-skill.zip",
           "size": 68190,
           "sha256": "b49a50b209cc38ef5d82d222402f3c461b46aac44f8c50388bb7c7e7775eae1a"
+        }
+      ]
+    },
+    {
+      "id": "starcode",
+      "code": "STC",
+      "dirName": "starcode",
+      "displayName": "Starcode",
+      "tagline": "自带运行环境的公开工程协作技能",
+      "category": "工程协作",
+      "accentColor": "#8ebed8",
+      "version": "0.6.11",
+      "description": "通过技能目录安装、同步和更新，运行环境与生产依赖随包携带。",
+      "repoUrl": "https://github.com/AngleNaris/Starcode",
+      "unpackedSize": 47842337,
+      "archiveSha256": "001cef2b2139e08a881a6a1e7b29035a88d28e9700de469a763dad6dc911bec8",
+      "parts": [
+        {
+          "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.2/starcode-0.6.11-windows-x64-skill.zip",
+          "size": 47842337,
+          "sha256": "001cef2b2139e08a881a6a1e7b29035a88d28e9700de469a763dad6dc911bec8"
         }
       ]
     }
