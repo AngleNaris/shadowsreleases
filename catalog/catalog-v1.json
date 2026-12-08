@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "sequence": 20,
+  "sequence": 21,
   "channel": "stable",
-  "generatedAt": "2026-12-07T14:40:39.511881900+00:00",
-  "expiresAt": "2027-12-07T14:40:39.511881900+00:00",
+  "generatedAt": "2026-12-08T07:11:41.436048600+00:00",
+  "expiresAt": "2027-12-08T07:11:41.436048600+00:00",
   "minManagerVersion": "0.2.1",
   "manager": {
     "version": "0.2.2",
@@ -490,16 +490,16 @@
       "tagline": "自带运行环境的公开工程协作技能",
       "category": "工程协作",
       "accentColor": "#8ebed8",
-      "version": "0.6.11",
+      "version": "0.6.12",
       "description": "通过技能目录安装、同步和更新，运行环境与生产依赖随包携带。",
       "repoUrl": "https://github.com/AngleNaris/Starcode",
-      "unpackedSize": 47842337,
-      "archiveSha256": "001cef2b2139e08a881a6a1e7b29035a88d28e9700de469a763dad6dc911bec8",
+      "unpackedSize": 127139113,
+      "archiveSha256": "988b2a918fd1264dd623bf65df7b90df8dc7b81881cbff6bfc5a53ad9a52836e",
       "parts": [
         {
-          "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.2/starcode-0.6.11-windows-x64-skill.zip",
-          "size": 47842337,
-          "sha256": "001cef2b2139e08a881a6a1e7b29035a88d28e9700de469a763dad6dc911bec8"
+          "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/skill-starcode-v0.6.12/starcode-0.6.12-windows-x64-skill.zip",
+          "size": 47859935,
+          "sha256": "988b2a918fd1264dd623bf65df7b90df8dc7b81881cbff6bfc5a53ad9a52836e"
         }
       ]
     }
