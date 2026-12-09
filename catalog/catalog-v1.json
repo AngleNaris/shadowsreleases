@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "sequence": 21,
+  "sequence": 22,
   "channel": "stable",
-  "generatedAt": "2026-12-08T07:11:41.436048600+00:00",
-  "expiresAt": "2027-12-08T07:11:41.436048600+00:00",
+  "generatedAt": "2026-12-09T07:15:22.358435100+00:00",
+  "expiresAt": "2027-12-09T07:15:22.358435100+00:00",
   "minManagerVersion": "0.2.1",
   "manager": {
     "version": "0.2.2",
@@ -340,16 +340,16 @@
       "tagline": "让 AI 写出的界面摆脱廉价模板味，拥有设计师级克制与高级感",
       "category": "前端设计",
       "accentColor": "#a98ce0",
-      "version": "2.0.0",
+      "version": "2.1.0",
       "description": "把挑剔的前端审美直接装进 AI 助手里：做网站、桌面软件或控制台时自动延续既有视觉风格、杜绝花哨渐变和 AI 味套路，并强制真机截图核对细节，让成品一眼像真人精雕出来的。",
       "repoUrl": "https://github.com/AngleNaris/KFL",
-      "unpackedSize": 14045825,
-      "archiveSha256": "39452b960d56d952bb1c86915bb86bdd390648ef84ea08a57f5e0a11f9119dd6",
+      "unpackedSize": 14138173,
+      "archiveSha256": "e278c6409875163b4497e848f0fc43387a3c8a7d4557ac0f5c175ac5f2df8318",
       "parts": [
         {
-          "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.2/skill-kfl-2.0.0-windows-x64-skill.zip",
-          "size": 4924497,
-          "sha256": "39452b960d56d952bb1c86915bb86bdd390648ef84ea08a57f5e0a11f9119dd6"
+          "url": "https://github.com/AngleNaris/KFL/releases/download/v2.1.0/skill-kfl-2.1.0-windows-x64-skill.zip",
+          "size": 4949085,
+          "sha256": "e278c6409875163b4497e848f0fc43387a3c8a7d4557ac0f5c175ac5f2df8318"
         }
       ]
     },

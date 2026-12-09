@@ -1,0 +1,511 @@
+{
+  "schemaVersion": 1,
+  "catalog": {
+    "schemaVersion": 1,
+    "sequence": 22,
+    "channel": "stable",
+    "generatedAt": "2026-12-09T07:15:22.358435100+00:00",
+    "expiresAt": "2027-12-09T07:15:22.358435100+00:00",
+    "minManagerVersion": "0.2.1",
+    "manager": {
+      "version": "0.2.2",
+      "releaseNotes": "更新技能安装与便携运行环境支持，加入 Starcode 0.6.11，升级 KFL 至 2.0.0。",
+      "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.2/THE.SHADOW.Manager_0.2.2_x64-setup.exe",
+      "installerSize": 7347183,
+      "installerSha256": "1343b8450316421a4a52a9962d9ec73853cc9e94a5d7735afac71b89a96a4747",
+      "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
+    },
+    "products": [
+      {
+        "id": "shadowencoder",
+        "displayName": "ShadowEncoder",
+        "tagline": "把视频素材丢进来，转码、剪片段、出高质量 GIF 一站搞定",
+        "category": "影音后期",
+        "accentColor": "#b58ad8",
+        "iconKey": "shadowencoder",
+        "integrationMode": "modular",
+        "version": "2.2.9",
+        "releaseNotes": "一个窗口包揽日常视频处理全流程：压片转码、框选裁剪、透明通道、混音检测全都在同一份素材列表里完成；内置 Gifski 高保真动图管线，把素材丢进来，拿到成品就走。",
+        "repoUrl": "https://github.com/AngleNaris/ShadowEncoder",
+        "launch": {
+          "packageId": "app",
+          "path": "app/ShadowEncoder.exe",
+          "workingDirectory": "app",
+          "args": [],
+          "envRefs": {}
+        },
+        "selfTest": {
+          "args": [
+            "--shadow-self-test",
+            "--json"
+          ],
+          "timeoutSeconds": 60
+        },
+        "packages": [
+          {
+            "id": "app",
+            "label": "主程序",
+            "version": "2.2.9",
+            "required": true,
+            "arch": "x64",
+            "unpackedSize": 340326260,
+            "archiveSha256": "685b5335826130efcf5b521a87ee4b85332793180f30ece3788d54f0792a12d0",
+            "parts": [
+              {
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowencoder-2.2.9-windows-x64-app.zip",
+                "size": 163526178,
+                "sha256": "685b5335826130efcf5b521a87ee4b85332793180f30ece3788d54f0792a12d0"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shadowstage",
+        "displayName": "ShadowStage",
+        "tagline": "短片与 MV 导演调度、分镜制作与多轨剪辑工作台",
+        "category": "导演工作台",
+        "accentColor": "#d4b180",
+        "iconKey": "shadowstage",
+        "integrationMode": "portable",
+        "version": "2.2.2",
+        "releaseNotes": "升级为完整 CEF 桌面版（内置 Chromium 运行时、时间线与分镜工作台、Agent CLI），原生接入 Manager 共享 FFmpeg/FFprobe 环境并包含四方交叉审核全量修复。",
+        "repoUrl": "https://github.com/AngleNaris/ShadowStage",
+        "launch": {
+          "packageId": "app",
+          "path": "app/ShadowStage.exe",
+          "workingDirectory": "app",
+          "args": [],
+          "envRefs": {}
+        },
+        "selfTest": null,
+        "packages": [
+          {
+            "id": "app",
+            "label": "主程序",
+            "version": "2.2.2",
+            "required": true,
+            "arch": "x64",
+            "unpackedSize": 459001135,
+            "archiveSha256": "a59623737c7259c63d6b4a0be7593e2a0489cb35c6ce53d9a593b1c2319717cf",
+            "parts": [
+              {
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowstage-2.2.2-windows-x64-app.zip.enc",
+                "size": 267790678,
+                "sha256": "a59623737c7259c63d6b4a0be7593e2a0489cb35c6ce53d9a593b1c2319717cf"
+              }
+            ],
+            "encryption": {
+              "algorithm": "aes-256-gcm-chunked-v1",
+              "keyId": "shadow-vault",
+              "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
+              "hideWhenLocked": true
+            }
+          }
+        ],
+        "runtimeDeps": [
+          {
+            "runtimeId": "ffmpeg",
+            "required": false,
+            "purpose": "成片导出与音频处理"
+          }
+        ],
+        "encryption": {
+          "algorithm": "aes-256-gcm-chunked-v1",
+          "keyId": "shadow-vault",
+          "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
+          "hideWhenLocked": true
+        }
+      },
+      {
+        "id": "shadowbuster",
+        "displayName": "ShadowBuster",
+        "tagline": "拯救发闷、毛刺的 AI 音乐与有损音频，一键洗出清晰通透的母带质感",
+        "category": "音频处理",
+        "accentColor": "#f59e0b",
+        "iconKey": "shadowbuster",
+        "integrationMode": "portable",
+        "version": "1.6.18",
+        "releaseNotes": "专门给 AI 生成音乐和有损音频「换血」的本地修复工坊：自动补全丢失的高频细节、把整首歌拆成六轨分别加强鼓点与贝斯、重塑人声和声场，最后一步拉出干净有冲击力的母带成品。",
+        "repoUrl": "https://github.com/AngleNaris/ShadowBuster",
+        "launch": {
+          "packageId": "app",
+          "path": "app/ShadowBuster.exe",
+          "workingDirectory": "app",
+          "args": [],
+          "envRefs": {}
+        },
+        "selfTest": null,
+        "packages": [
+          {
+            "id": "app",
+            "label": "主程序与内置音频引擎",
+            "version": "1.6.18",
+            "required": true,
+            "arch": "x64",
+            "unpackedSize": 3088705863,
+            "archiveSha256": "d02d05bcf4a18e485051c1b94d10cb537638a0d73bf03c5e0e8efeccb428de91",
+            "parts": [
+              {
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowbuster-1.6.18-windows-x64-app.zip.part1of2",
+                "size": 1468006400,
+                "sha256": "b6108a3e5eab81cc37665e693fb9b7cb408b252b7af86ea7a2b52a3d9c1ce54f"
+              },
+              {
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowbuster-1.6.18-windows-x64-app.zip.part2of2",
+                "size": 26253068,
+                "sha256": "f9050d264fc2ea99ebc9a0440ae0aa3ddadfe4bf1dfa6e82532ad4a11e34abae"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shadowvox",
+        "displayName": "ShadowVox",
+        "tagline": "对着原唱自动修准音高和节奏，把自己的翻唱直接混进伴奏",
+        "category": "人声修音",
+        "accentColor": "#e867a3",
+        "iconKey": "shadowvox",
+        "integrationMode": "portable",
+        "version": "9.7.0",
+        "releaseNotes": "丢进自己的清唱干声和一首原曲，就能自动拆伴奏、跟着原唱把跑调和抢拍的地方自然拉回，再做好人声修饰并贴合伴奏混成完整成品——全程本机完成，录音不用上传云端，还支持实时对比试听。",
+        "repoUrl": "https://github.com/AngleNaris/ShadowVox",
+        "launch": {
+          "packageId": "app",
+          "path": "app/ShadowVox.exe",
+          "workingDirectory": "app",
+          "args": [],
+          "envRefs": {}
+        },
+        "selfTest": null,
+        "packages": [
+          {
+            "id": "app",
+            "label": "主程序与内置修音模型",
+            "version": "9.7.0",
+            "required": true,
+            "arch": "x64",
+            "unpackedSize": 1166890203,
+            "archiveSha256": "a57b5b795a2363ea26963e1b85545aeb61df3c721e7980c8eccbf22e474c066d",
+            "parts": [
+              {
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowvox-9.7.0-windows-x64-app.zip",
+                "size": 1228549194,
+                "sha256": "a57b5b795a2363ea26963e1b85545aeb61df3c721e7980c8eccbf22e474c066d"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "shadowtick",
+        "displayName": "ShadowTick",
+        "tagline": "把歌和歌词放进来，本地 AI 自动对齐，一口气做出逐字滚动字幕",
+        "category": "字幕打轴",
+        "accentColor": "#20c2db",
+        "iconKey": "shadowtick",
+        "integrationMode": "modular",
+        "version": "1.1.1",
+        "releaseNotes": "从听歌打点到交付逐字滚动字幕一气呵成：本地 AI 自动分离人声并对齐中英日韩歌词，支持在波形时间线上像剪辑一样拖拽微调与磁吸对齐，直接导出成片可用的 LRC、SRT 和 ASS 字幕。",
+        "repoUrl": "https://github.com/AngleNaris/ShadowTick",
+        "launch": {
+          "packageId": "app",
+          "path": "app/ShadowTick.exe",
+          "workingDirectory": "app",
+          "args": [],
+          "envRefs": {
+            "SHADOWTICK_AI_EXECUTABLE": {
+              "packageId": "ai-runtime",
+              "path": "ai-runtime/shadowtick-ai.exe"
+            },
+            "SHADOWTICK_FFMPEG": {
+              "packageId": "ffmpeg",
+              "path": "ffmpeg/ffmpeg.exe"
+            }
+          }
+        },
+        "selfTest": {
+          "args": [
+            "--shadow-self-test",
+            "--json"
+          ],
+          "timeoutSeconds": 60
+        },
+        "packages": [
+          {
+            "id": "app",
+            "label": "字幕编辑器",
+            "version": "1.1.1",
+            "required": true,
+            "arch": "x64",
+            "unpackedSize": 410871490,
+            "archiveSha256": "fbdd645df82f04c21472e72e8ba8211ea77374d421568fce47af2f4fcc356911",
+            "parts": [
+              {
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowtick-1.1.1-windows-x64-app.zip",
+                "size": 210520979,
+                "sha256": "fbdd645df82f04c21472e72e8ba8211ea77374d421568fce47af2f4fcc356911"
+              }
+            ]
+          },
+          {
+            "id": "ai-runtime",
+            "label": "本地 AI 对齐引擎（必选）",
+            "version": "1.1.1",
+            "required": true,
+            "arch": "x64",
+            "unpackedSize": 1654110986,
+            "archiveSha256": "85edc3ee312df121956586a569f21b2677b4ccfe0d8abd78fa9d4f45d633f57b",
+            "parts": [
+              {
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowtick-1.1.1-windows-x64-ai-runtime.zip.part1of2",
+                "size": 1468006400,
+                "sha256": "e74c171c0922fc443e9346beb761faf9e1f480db7acdd745cad0350492ed8878"
+              },
+              {
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowtick-1.1.1-windows-x64-ai-runtime.zip.part2of2",
+                "size": 186105122,
+                "sha256": "17b2ab37a38667a70a8a667b841d1aefd51fc11d354272ec603b94a6eac743c4"
+              }
+            ]
+          },
+          {
+            "id": "ffmpeg",
+            "label": "媒体解码组件（必选）",
+            "version": "1.1.1",
+            "required": true,
+            "arch": "x64",
+            "unpackedSize": 102803609,
+            "archiveSha256": "a02028d2aef5680344b91cb18048584581c51d4f2c2b78d0d41d4b1f626c09a5",
+            "parts": [
+              {
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowtick-1.1.1-windows-x64-ffmpeg.zip",
+                "size": 48855448,
+                "sha256": "a02028d2aef5680344b91cb18048584581c51d4f2c2b78d0d41d4b1f626c09a5"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "vigil",
+        "displayName": "Vigil",
+        "tagline": "7×24 小时守着常驻程序与主机，挂了自动发现、自启一目了然",
+        "category": "系统看护",
+        "accentColor": "#e11d48",
+        "iconKey": "vigil",
+        "integrationMode": "portable",
+        "version": "1.1.3",
+        "releaseNotes": "补齐与 GUI 等价的全部 CLI 能力（任务编辑/排序/单任务策略、实时进程与资源曲线、自动化规则与提权维护通道、报警阈值全局/主机/任务覆盖、离线命令索引 schema），并全面开放 Windows 启动项禁用、恢复、快捷方式重建、登录自启与系统开机任务管理。",
+        "repoUrl": "https://github.com/AngleNaris/Vigil",
+        "launch": {
+          "packageId": "app",
+          "path": "app/Vigil.exe",
+          "workingDirectory": "app",
+          "args": [],
+          "envRefs": {}
+        },
+        "selfTest": {
+          "args": [
+            "--shadow-self-test",
+            "--json"
+          ],
+          "timeoutSeconds": 60
+        },
+        "packages": [
+          {
+            "id": "app",
+            "label": "主程序",
+            "version": "1.1.3",
+            "required": true,
+            "arch": "x64",
+            "unpackedSize": 506946828,
+            "archiveSha256": "ff01b0eed206c968b93e169b38c16ba6445ec69a30cc66a0dc7f2066bff042ca",
+            "parts": [
+              {
+                "url": "https://github.com/AngleNaris/Vigil/releases/download/v1.1.3/vigil-1.1.3-windows-x64-app.zip",
+                "size": 251829754,
+                "sha256": "ff01b0eed206c968b93e169b38c16ba6445ec69a30cc66a0dc7f2066bff042ca"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "skills": [
+      {
+        "id": "kfl",
+        "code": "KFL",
+        "dirName": "kasidia-frontend-law",
+        "displayName": "Kasidia's Frontend Law",
+        "tagline": "让 AI 写出的界面摆脱廉价模板味，拥有设计师级克制与高级感",
+        "category": "前端设计",
+        "accentColor": "#a98ce0",
+        "version": "2.1.0",
+        "description": "把挑剔的前端审美直接装进 AI 助手里：做网站、桌面软件或控制台时自动延续既有视觉风格、杜绝花哨渐变和 AI 味套路，并强制真机截图核对细节，让成品一眼像真人精雕出来的。",
+        "repoUrl": "https://github.com/AngleNaris/KFL",
+        "unpackedSize": 14138173,
+        "archiveSha256": "e278c6409875163b4497e848f0fc43387a3c8a7d4557ac0f5c175ac5f2df8318",
+        "parts": [
+          {
+            "url": "https://github.com/AngleNaris/KFL/releases/download/v2.1.0/skill-kfl-2.1.0-windows-x64-skill.zip",
+            "size": 4949085,
+            "sha256": "e278c6409875163b4497e848f0fc43387a3c8a7d4557ac0f5c175ac5f2df8318"
+          }
+        ]
+      },
+      {
+        "id": "kcl",
+        "code": "KCL",
+        "dirName": "kasidia-concept-law",
+        "displayName": "Kasidia's Concept Law",
+        "tagline": "让 AI 像资深平面设计师一样，分步画出有质感的海报与艺术专题页",
+        "category": "平面构成",
+        "accentColor": "#d8b26a",
+        "version": "2.0.0",
+        "description": "专攻视觉主图、海报和美术向网页：先定好世界观构图与透视，再像手绘一样逐层铺设笔触和真实材质，每一步按 1:1 像素质检，让 AI 也能交出真正能上展板的平面构成作品。",
+        "repoUrl": "https://github.com/AngleNaris/KCL",
+        "unpackedSize": 62361653,
+        "archiveSha256": "0e023cce59cc0abf2de545140503e34e8e70415c0c05cd41fa6ec0da128c7e63",
+        "parts": [
+          {
+            "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/skill-kcl-2.0.0-windows-x64-skill.zip.enc",
+            "size": 61027442,
+            "sha256": "0e023cce59cc0abf2de545140503e34e8e70415c0c05cd41fa6ec0da128c7e63"
+          }
+        ],
+        "encryption": {
+          "algorithm": "aes-256-gcm-chunked-v1",
+          "keyId": "shadow-vault",
+          "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
+          "hideWhenLocked": true
+        }
+      },
+      {
+        "id": "kal",
+        "code": "KAL",
+        "dirName": "kasidia-animation-law",
+        "displayName": "Kasidia's Animation Law",
+        "tagline": "把静态立绘变成会眨眼、会呼吸、带物理摆动的 2.5D 活角色",
+        "category": "2.5D 动效",
+        "accentColor": "#4cc5d8",
+        "version": "3.0.0",
+        "description": "给 AI 一张静态立绘或分层 PSD，就能走通拆件补绘、骨骼绑定、眼神追踪与发丝衣摆物理飘动的全流程，直接导出离线就能丝滑运行的 2.5D 网页动效。",
+        "repoUrl": "https://github.com/AngleNaris/KAL",
+        "unpackedSize": 288871,
+        "archiveSha256": "8c1415bc178817f8ab002163659e2c1417b80fabb5186daf2ae33fe3fdd90d85",
+        "parts": [
+          {
+            "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/skill-kal-3.0.0-windows-x64-skill.zip.enc",
+            "size": 127480,
+            "sha256": "8c1415bc178817f8ab002163659e2c1417b80fabb5186daf2ae33fe3fdd90d85"
+          }
+        ],
+        "encryption": {
+          "algorithm": "aes-256-gcm-chunked-v1",
+          "keyId": "shadow-vault",
+          "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
+          "hideWhenLocked": true
+        }
+      },
+      {
+        "id": "kpl",
+        "code": "KPL",
+        "dirName": "kpl",
+        "displayName": "Kasidia's Prompt Law",
+        "tagline": "把脑海里的短片与 MV 变成镜头精准、节奏可控的导演分镜与提示词",
+        "category": "导演分镜",
+        "accentColor": "#db5875",
+        "version": "4.0.0",
+        "description": "像专业导演一样统筹短片与 MV 创作：帮你规划节奏、换算每镜时长、生成预演分镜板并反复审片打磨提示词，让 AI 视频生成不再盲抽碰运气。",
+        "repoUrl": "https://github.com/AngleNaris/KPL",
+        "unpackedSize": 3673046,
+        "archiveSha256": "5cca06dd0f0c63d345cc7f8dc0ba339e7bc592d8591d2d55e30bafe4aa80923a",
+        "parts": [
+          {
+            "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/skill-kpl-4.0.0-windows-x64-skill.zip.enc",
+            "size": 1773877,
+            "sha256": "5cca06dd0f0c63d345cc7f8dc0ba339e7bc592d8591d2d55e30bafe4aa80923a"
+          }
+        ],
+        "encryption": {
+          "algorithm": "aes-256-gcm-chunked-v1",
+          "keyId": "shadow-vault",
+          "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
+          "hideWhenLocked": true
+        }
+      },
+      {
+        "id": "ksa",
+        "code": "KSA",
+        "dirName": "kasidia-short-drama",
+        "displayName": "Kasidia Short Drama",
+        "tagline": "短剧与漫剧抽卡实战利器，锁死人物不崩脸、台词节奏刚刚好",
+        "category": "短剧抽卡",
+        "accentColor": "#d66fa8",
+        "version": "1.0.0",
+        "description": "专为真人短剧与漫剧工业化出图出片打磨：牢牢锁住角色长相和场景连戏，自动把关台词语速与单镜信息量，让每一张角色卡和每一条分镜视频都更稳、更少废片。",
+        "repoUrl": "https://github.com/AngleNaris/KSA",
+        "unpackedSize": 129266,
+        "archiveSha256": "ae94c8f226dead6a97336eb9d39aed6ff81e48aedd32c0d43ae11894f99e84e6",
+        "parts": [
+          {
+            "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/skill-ksa-1.0.0-windows-x64-skill.zip.enc",
+            "size": 75356,
+            "sha256": "ae94c8f226dead6a97336eb9d39aed6ff81e48aedd32c0d43ae11894f99e84e6"
+          }
+        ],
+        "encryption": {
+          "algorithm": "aes-256-gcm-chunked-v1",
+          "keyId": "shadow-vault",
+          "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
+          "hideWhenLocked": true
+        }
+      },
+      {
+        "id": "ksl",
+        "code": "KSL",
+        "dirName": "kasidia-skills-law",
+        "displayName": "Kasidia's Skills Law",
+        "tagline": "把一项反复要做的工作打造成自带工具、门禁与自省的独立 Skill",
+        "category": "技能制作",
+        "accentColor": "#5cc89a",
+        "version": "0.6.0",
+        "description": "先调研真实业务与可复用工具，再把工作约定沉淀为可独立运行的 Agent Skill：配齐实用小工具、程序化检查门禁和每次必经的 AI 自省回调，下次只需丢给它业务输入就能稳稳出活。",
+        "repoUrl": "https://github.com/AngleNaris/KSL",
+        "unpackedSize": 111023,
+        "archiveSha256": "b49a50b209cc38ef5d82d222402f3c461b46aac44f8c50388bb7c7e7775eae1a",
+        "parts": [
+          {
+            "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/skill-ksl-0.6.0-windows-x64-skill.zip",
+            "size": 68190,
+            "sha256": "b49a50b209cc38ef5d82d222402f3c461b46aac44f8c50388bb7c7e7775eae1a"
+          }
+        ]
+      },
+      {
+        "id": "starcode",
+        "code": "STC",
+        "dirName": "starcode",
+        "displayName": "Starcode",
+        "tagline": "自带运行环境的公开工程协作技能",
+        "category": "工程协作",
+        "accentColor": "#8ebed8",
+        "version": "0.6.12",
+        "description": "通过技能目录安装、同步和更新，运行环境与生产依赖随包携带。",
+        "repoUrl": "https://github.com/AngleNaris/Starcode",
+        "unpackedSize": 127139113,
+        "archiveSha256": "988b2a918fd1264dd623bf65df7b90df8dc7b81881cbff6bfc5a53ad9a52836e",
+        "parts": [
+          {
+            "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/skill-starcode-v0.6.12/starcode-0.6.12-windows-x64-skill.zip",
+            "size": 47859935,
+            "sha256": "988b2a918fd1264dd623bf65df7b90df8dc7b81881cbff6bfc5a53ad9a52836e"
+          }
+        ]
+      }
+    ]
+  },
+  "signature": "YgxWeq+oTRcnFNHJaZDpYmXi8gG8znomkmiW/S/BTxY4enNI4nC8aZlB9Y/gom/uHp2KLj/8/h/gfsMkTHLIDw=="
+}
