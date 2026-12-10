@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "catalog": {
     "schemaVersion": 1,
-    "sequence": 23,
+    "sequence": 24,
     "channel": "stable",
-    "generatedAt": "2026-12-10T10:25:14.018792+00:00",
-    "expiresAt": "2027-12-10T10:25:14.018792+00:00",
+    "generatedAt": "2026-12-10T11:02:15.040405600+00:00",
+    "expiresAt": "2027-12-10T11:02:15.040405600+00:00",
     "minManagerVersion": "0.2.1",
     "manager": {
       "version": "0.2.2",
@@ -417,16 +417,16 @@
         "tagline": "把脑海里的短片与 MV 变成镜头精准、节奏可控的导演分镜与提示词",
         "category": "导演分镜",
         "accentColor": "#db5875",
-        "version": "4.0.0",
+        "version": "4.0.1",
         "description": "像专业导演一样统筹短片与 MV 创作：帮你规划节奏、换算每镜时长、生成预演分镜板并反复审片打磨提示词，让 AI 视频生成不再盲抽碰运气。",
         "repoUrl": "https://github.com/AngleNaris/KPL",
-        "unpackedSize": 3673046,
-        "archiveSha256": "5cca06dd0f0c63d345cc7f8dc0ba339e7bc592d8591d2d55e30bafe4aa80923a",
+        "unpackedSize": 1007515,
+        "archiveSha256": "e99a863c71cad71f3c6db1bd2233f183fe4fda282991c5413d639f81284b1cfb",
         "parts": [
           {
-            "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/skill-kpl-4.0.0-windows-x64-skill.zip.enc",
-            "size": 1773877,
-            "sha256": "5cca06dd0f0c63d345cc7f8dc0ba339e7bc592d8591d2d55e30bafe4aa80923a"
+            "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/skill-kpl-v4.0.1/skill-kpl-4.0.1-windows-x64-skill.zip.enc",
+            "size": 380223,
+            "sha256": "e99a863c71cad71f3c6db1bd2233f183fe4fda282991c5413d639f81284b1cfb"
           }
         ],
         "encryption": {
@@ -507,5 +507,5 @@
       }
     ]
   },
-  "signature": "Hapr5jlCXAP2D44CgBjtWpSA6JfN5K8bz6M6YTffb68Nt+650x5E7XZrOMUdnG9k6dsZPtCcimJLXFXCxsZEDA=="
+  "signature": "Q7lkU1cZ81sQFq9hGnGg/sC8zzoL/CiDJ4hPtTqGy5hsw/4rbxaQrkpru9ohUB1PegS9sMi1+H7mJcFTt1vfCQ=="
 }
