@@ -1,0 +1,175 @@
+{
+  "channel": "macos-beta",
+  "expiresAt": "2027-12-10T09:37:26.263Z",
+  "generatedAt": "2026-12-10T09:37:26.263Z",
+  "minManagerVersion": "0.2.2",
+  "platforms": {
+    "darwin-arm64": {
+      "manager": {
+        "installerSha256": "b702acbf1020f38cc4cd2f839f4e99148a01b8ba93f9099813edb53aebc3f8a7",
+        "installerSize": 32241667,
+        "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadow-manager-0.2.2-darwin-arm64-app.zip",
+        "releaseNotes": "Apple Silicon（darwin-arm64）公开 Beta，采用 ad-hoc 自签名，未获 Apple 公证。首次打开前核对 ZIP 的 SHA-256，解压后在 payload/ 中找到应用并用 codesign --verify --deep --strict 核验。如果只是未公证提示，可在「系统设置 → 隐私与安全性」为该应用选择「仍要打开」。遇到签名错误、损坏或恶意软件警告请停止。完整说明：https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/RELEASE_NOTES_MACOS_BETA.md",
+        "repoUrl": "https://github.com/AngleNaris/shadowsreleases",
+        "version": "0.2.2"
+      },
+      "products": [
+        {
+          "accentColor": "#b58ad8",
+          "category": "影音后期",
+          "displayName": "ShadowEncoder",
+          "iconKey": "shadowencoder",
+          "id": "shadowencoder",
+          "integrationMode": "modular",
+          "launch": {
+            "args": [],
+            "envRefs": {},
+            "packageId": "app",
+            "path": "ShadowEncoder.app/Contents/MacOS/shadowencoder",
+            "workingDirectory": "ShadowEncoder.app/Contents/MacOS"
+          },
+          "packages": [
+            {
+              "arch": "darwin-arm64",
+              "archiveSha256": "5f2ee5b87573a7c6bf23fddf47a052cfd106d7310ae8d7a81f7c17d220214ad8",
+              "id": "app",
+              "label": "macOS Apple Silicon Beta",
+              "parts": [
+                {
+                  "sha256": "5f2ee5b87573a7c6bf23fddf47a052cfd106d7310ae8d7a81f7c17d220214ad8",
+                  "size": 136080970,
+                  "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowencoder-2.2.9-darwin-arm64-app.zip"
+                }
+              ],
+              "required": true,
+              "unpackedSize": 136077694,
+              "version": "2.2.9"
+            }
+          ],
+          "releaseNotes": "Apple Silicon（darwin-arm64）公开 Beta，采用 ad-hoc 自签名，未获 Apple 公证。首次打开前核对 ZIP 的 SHA-256，解压后在 payload/ 中找到应用并用 codesign --verify --deep --strict 核验。如果只是未公证提示，可在「系统设置 → 隐私与安全性」为该应用选择「仍要打开」。遇到签名错误、损坏或恶意软件警告请停止。完整说明：https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/RELEASE_NOTES_MACOS_BETA.md",
+          "repoUrl": "https://github.com/AngleNaris/ShadowEncoder",
+          "selfTest": null,
+          "tagline": "把视频素材丢进来，转码、剪片段、出高质量 GIF 一站搞定",
+          "version": "2.2.9"
+        },
+        {
+          "accentColor": "#20c2db",
+          "category": "字幕打轴",
+          "displayName": "ShadowTick",
+          "iconKey": "shadowtick",
+          "id": "shadowtick",
+          "integrationMode": "modular",
+          "launch": {
+            "args": [],
+            "envRefs": {},
+            "packageId": "app",
+            "path": "ShadowTick.app/Contents/MacOS/ShadowTick",
+            "workingDirectory": "ShadowTick.app/Contents/MacOS"
+          },
+          "packages": [
+            {
+              "arch": "darwin-arm64",
+              "archiveSha256": "d234b0ce1688b70a1e3daa4506f38105120c3792b50b480685d82bde214eff76",
+              "id": "app",
+              "label": "macOS Apple Silicon Beta",
+              "parts": [
+                {
+                  "sha256": "d234b0ce1688b70a1e3daa4506f38105120c3792b50b480685d82bde214eff76",
+                  "size": 378166912,
+                  "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowtick-1.1.1-darwin-arm64-app.zip"
+                }
+              ],
+              "required": true,
+              "unpackedSize": 377945946,
+              "version": "1.1.1"
+            }
+          ],
+          "releaseNotes": "Apple Silicon（darwin-arm64）公开 Beta，采用 ad-hoc 自签名，未获 Apple 公证。首次打开前核对 ZIP 的 SHA-256，解压后在 payload/ 中找到应用并用 codesign --verify --deep --strict 核验。如果只是未公证提示，可在「系统设置 → 隐私与安全性」为该应用选择「仍要打开」。遇到签名错误、损坏或恶意软件警告请停止。完整说明：https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/RELEASE_NOTES_MACOS_BETA.md 可选 AI 功能需要单独准备本机 Python 和模型。",
+          "repoUrl": "https://github.com/AngleNaris/ShadowTick",
+          "selfTest": null,
+          "tagline": "把歌和歌词放进来，本地 AI 自动对齐，一口气做出逐字滚动字幕",
+          "version": "1.1.1"
+        },
+        {
+          "accentColor": "#f59e0b",
+          "category": "音频处理",
+          "displayName": "ShadowBuster",
+          "iconKey": "shadowbuster",
+          "id": "shadowbuster",
+          "integrationMode": "portable",
+          "launch": {
+            "args": [],
+            "envRefs": {},
+            "packageId": "app",
+            "path": "ShadowBuster.app/Contents/MacOS/ShadowBuster",
+            "workingDirectory": "ShadowBuster.app/Contents/MacOS"
+          },
+          "packages": [
+            {
+              "arch": "darwin-arm64",
+              "archiveSha256": "1511728fced59034068feed24c894a4060504bc9b307e4cab8e0271fc1c6a8ef",
+              "id": "app",
+              "label": "macOS Apple Silicon Beta",
+              "parts": [
+                {
+                  "sha256": "1511728fced59034068feed24c894a4060504bc9b307e4cab8e0271fc1c6a8ef",
+                  "size": 1965452402,
+                  "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowbuster-1.6.20-darwin-arm64-app.zip"
+                }
+              ],
+              "required": true,
+              "unpackedSize": 1952858362,
+              "version": "1.6.20"
+            }
+          ],
+          "releaseNotes": "Apple Silicon（darwin-arm64）公开 Beta，采用 ad-hoc 自签名，未获 Apple 公证。首次打开前核对 ZIP 的 SHA-256，解压后在 payload/ 中找到应用并用 codesign --verify --deep --strict 核验。如果只是未公证提示，可在「系统设置 → 隐私与安全性」为该应用选择「仍要打开」。遇到签名错误、损坏或恶意软件警告请停止。完整说明：https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/RELEASE_NOTES_MACOS_BETA.md 内置离线四轨模型，不含六轨模型。",
+          "repoUrl": "https://github.com/AngleNaris/ShadowBuster",
+          "selfTest": null,
+          "tagline": "拯救发闷、毛刺的 AI 音乐与有损音频，一键洗出清晰通透的母带质感",
+          "version": "1.6.20"
+        },
+        {
+          "accentColor": "#e867a3",
+          "category": "人声修音",
+          "displayName": "ShadowVox",
+          "iconKey": "shadowvox",
+          "id": "shadowvox",
+          "integrationMode": "portable",
+          "launch": {
+            "args": [],
+            "envRefs": {},
+            "packageId": "app",
+            "path": "ShadowVox.app/Contents/MacOS/ShadowVox",
+            "workingDirectory": "ShadowVox.app/Contents/MacOS"
+          },
+          "packages": [
+            {
+              "arch": "darwin-arm64",
+              "archiveSha256": "a115e398ad5ef45f21201415c520528dc978166f2a8aadc73d5e3df646b5bd89",
+              "id": "app",
+              "label": "macOS Apple Silicon Beta",
+              "parts": [
+                {
+                  "sha256": "a115e398ad5ef45f21201415c520528dc978166f2a8aadc73d5e3df646b5bd89",
+                  "size": 1961339260,
+                  "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowvox-9.7.1-darwin-arm64-app.zip"
+                }
+              ],
+              "required": true,
+              "unpackedSize": 1958826640,
+              "version": "9.7.1"
+            }
+          ],
+          "releaseNotes": "Apple Silicon（darwin-arm64）公开 Beta，采用 ad-hoc 自签名，未获 Apple 公证。首次打开前核对 ZIP 的 SHA-256，解压后在 payload/ 中找到应用并用 codesign --verify --deep --strict 核验。如果只是未公证提示，可在「系统设置 → 隐私与安全性」为该应用选择「仍要打开」。遇到签名错误、损坏或恶意软件警告请停止。完整说明：https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/RELEASE_NOTES_MACOS_BETA.md",
+          "repoUrl": "https://github.com/AngleNaris/ShadowVox",
+          "selfTest": null,
+          "tagline": "对着原唱自动修准音高和节奏，把自己的翻唱直接混进伴奏",
+          "version": "9.7.1"
+        }
+      ]
+    }
+  },
+  "products": [],
+  "schemaVersion": 1,
+  "sequence": 23
+}
