@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "catalog": {
     "schemaVersion": 1,
-    "sequence": 22,
+    "sequence": 23,
     "channel": "stable",
-    "generatedAt": "2026-12-09T07:15:22.358435100+00:00",
-    "expiresAt": "2027-12-09T07:15:22.358435100+00:00",
+    "generatedAt": "2026-12-10T10:25:14.018792+00:00",
+    "expiresAt": "2027-12-10T10:25:14.018792+00:00",
     "minManagerVersion": "0.2.1",
     "manager": {
       "version": "0.2.2",
@@ -342,16 +342,16 @@
         "tagline": "让 AI 写出的界面摆脱廉价模板味，拥有设计师级克制与高级感",
         "category": "前端设计",
         "accentColor": "#a98ce0",
-        "version": "2.1.0",
+        "version": "2.1.1",
         "description": "把挑剔的前端审美直接装进 AI 助手里：做网站、桌面软件或控制台时自动延续既有视觉风格、杜绝花哨渐变和 AI 味套路，并强制真机截图核对细节，让成品一眼像真人精雕出来的。",
         "repoUrl": "https://github.com/AngleNaris/KFL",
-        "unpackedSize": 14138173,
-        "archiveSha256": "e278c6409875163b4497e848f0fc43387a3c8a7d4557ac0f5c175ac5f2df8318",
+        "unpackedSize": 14177034,
+        "archiveSha256": "aee5a0f6b7607e9ee48dd9a2ce6f788af1371c86d9ea5f7c23615043f76013be",
         "parts": [
           {
-            "url": "https://github.com/AngleNaris/KFL/releases/download/v2.1.0/skill-kfl-2.1.0-windows-x64-skill.zip",
-            "size": 4949085,
-            "sha256": "e278c6409875163b4497e848f0fc43387a3c8a7d4557ac0f5c175ac5f2df8318"
+            "url": "https://github.com/AngleNaris/KFL/releases/download/v2.1.1/skill-kfl-2.1.1-windows-x64-skill.zip",
+            "size": 3434668,
+            "sha256": "aee5a0f6b7607e9ee48dd9a2ce6f788af1371c86d9ea5f7c23615043f76013be"
           }
         ]
       },
@@ -363,16 +363,16 @@
         "tagline": "让 AI 像资深平面设计师一样，分步画出有质感的海报与艺术专题页",
         "category": "平面构成",
         "accentColor": "#d8b26a",
-        "version": "2.0.0",
+        "version": "2.0.1",
         "description": "专攻视觉主图、海报和美术向网页：先定好世界观构图与透视，再像手绘一样逐层铺设笔触和真实材质，每一步按 1:1 像素质检，让 AI 也能交出真正能上展板的平面构成作品。",
         "repoUrl": "https://github.com/AngleNaris/KCL",
-        "unpackedSize": 62361653,
-        "archiveSha256": "0e023cce59cc0abf2de545140503e34e8e70415c0c05cd41fa6ec0da128c7e63",
+        "unpackedSize": 15209362,
+        "archiveSha256": "030992d8bbc446783e0afacd3d44e183d73b734788bf003ab4a2ceaccf577116",
         "parts": [
           {
-            "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/skill-kcl-2.0.0-windows-x64-skill.zip.enc",
-            "size": 61027442,
-            "sha256": "0e023cce59cc0abf2de545140503e34e8e70415c0c05cd41fa6ec0da128c7e63"
+            "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/skill-kcl-v2.0.1/skill-kcl-2.0.1-windows-x64-skill.zip.enc",
+            "size": 3842119,
+            "sha256": "030992d8bbc446783e0afacd3d44e183d73b734788bf003ab4a2ceaccf577116"
           }
         ],
         "encryption": {
@@ -390,16 +390,16 @@
         "tagline": "把静态立绘变成会眨眼、会呼吸、带物理摆动的 2.5D 活角色",
         "category": "2.5D 动效",
         "accentColor": "#4cc5d8",
-        "version": "3.0.0",
+        "version": "3.0.1",
         "description": "给 AI 一张静态立绘或分层 PSD，就能走通拆件补绘、骨骼绑定、眼神追踪与发丝衣摆物理飘动的全流程，直接导出离线就能丝滑运行的 2.5D 网页动效。",
         "repoUrl": "https://github.com/AngleNaris/KAL",
-        "unpackedSize": 288871,
-        "archiveSha256": "8c1415bc178817f8ab002163659e2c1417b80fabb5186daf2ae33fe3fdd90d85",
+        "unpackedSize": 55425374,
+        "archiveSha256": "bd6c49ef7df473743be090c5e881269119d0763637f0fc338a60519ca1d25a6e",
         "parts": [
           {
-            "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/skill-kal-3.0.0-windows-x64-skill.zip.enc",
-            "size": 127480,
-            "sha256": "8c1415bc178817f8ab002163659e2c1417b80fabb5186daf2ae33fe3fdd90d85"
+            "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/skill-kal-v3.0.1/skill-kal-3.0.1-windows-x64-skill.zip.enc",
+            "size": 17284798,
+            "sha256": "bd6c49ef7df473743be090c5e881269119d0763637f0fc338a60519ca1d25a6e"
           }
         ],
         "encryption": {
@@ -444,16 +444,16 @@
         "tagline": "短剧与漫剧抽卡实战利器，锁死人物不崩脸、台词节奏刚刚好",
         "category": "短剧抽卡",
         "accentColor": "#d66fa8",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "description": "专为真人短剧与漫剧工业化出图出片打磨：牢牢锁住角色长相和场景连戏，自动把关台词语速与单镜信息量，让每一张角色卡和每一条分镜视频都更稳、更少废片。",
         "repoUrl": "https://github.com/AngleNaris/KSA",
-        "unpackedSize": 129266,
-        "archiveSha256": "ae94c8f226dead6a97336eb9d39aed6ff81e48aedd32c0d43ae11894f99e84e6",
+        "unpackedSize": 178558,
+        "archiveSha256": "50fd063c6375c1c6253e7b14954ca61a06425d1a33c2a10197ef8ddaa50163b9",
         "parts": [
           {
-            "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/skill-ksa-1.0.0-windows-x64-skill.zip.enc",
-            "size": 75356,
-            "sha256": "ae94c8f226dead6a97336eb9d39aed6ff81e48aedd32c0d43ae11894f99e84e6"
+            "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/skill-ksa-v1.0.1/skill-ksa-1.0.1-windows-x64-skill.zip.enc",
+            "size": 80167,
+            "sha256": "50fd063c6375c1c6253e7b14954ca61a06425d1a33c2a10197ef8ddaa50163b9"
           }
         ],
         "encryption": {
@@ -507,5 +507,5 @@
       }
     ]
   },
-  "signature": "YgxWeq+oTRcnFNHJaZDpYmXi8gG8znomkmiW/S/BTxY4enNI4nC8aZlB9Y/gom/uHp2KLj/8/h/gfsMkTHLIDw=="
+  "signature": "Hapr5jlCXAP2D44CgBjtWpSA6JfN5K8bz6M6YTffb68Nt+650x5E7XZrOMUdnG9k6dsZPtCcimJLXFXCxsZEDA=="
 }
