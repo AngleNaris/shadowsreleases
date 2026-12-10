@@ -1,179 +1,394 @@
 {
   "schemaVersion": 1,
   "catalog": {
+    "schemaVersion": 1,
+    "sequence": 25,
     "channel": "macos-beta",
-    "expiresAt": "2027-12-10T09:37:26.263Z",
-    "generatedAt": "2026-12-10T09:37:26.263Z",
+    "generatedAt": "2026-12-10T15:26:54.835471+00:00",
+    "expiresAt": "2027-12-10T15:26:54.835471+00:00",
     "minManagerVersion": "0.2.2",
+    "products": [],
     "platforms": {
       "darwin-arm64": {
-        "manager": {
-          "installerSha256": "1c1f042aac0d4fe558439ccad329c3b6fa702ed277a99f3f32ae6e757a37424c",
-          "installerSize": 32241667,
-          "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadow-manager-0.2.2-darwin-arm64-app.zip",
-          "releaseNotes": "Apple Silicon（darwin-arm64）公开 Beta，采用 ad-hoc 自签名，未获 Apple 公证。首次打开前核对 ZIP 的 SHA-256，解压后在 payload/ 中找到应用并用 codesign --verify --deep --strict 核验。如果只是未公证提示，可在「系统设置 → 隐私与安全性」为该应用选择「仍要打开」。遇到签名错误、损坏或恶意软件警告请停止。完整说明：https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/RELEASE_NOTES_MACOS_BETA.md",
-          "repoUrl": "https://github.com/AngleNaris/shadowsreleases",
-          "version": "0.2.2"
-        },
         "products": [
           {
-            "accentColor": "#b58ad8",
-            "category": "影音后期",
-            "displayName": "ShadowEncoder",
-            "iconKey": "shadowencoder",
             "id": "shadowencoder",
+            "displayName": "ShadowEncoder",
+            "tagline": "把视频素材丢进来，转码、剪片段、出高质量 GIF 一站搞定",
+            "category": "影音后期",
+            "accentColor": "#b58ad8",
+            "iconKey": "shadowencoder",
             "integrationMode": "modular",
-            "launch": {
-              "args": [],
-              "envRefs": {},
-              "packageId": "app",
-              "path": "ShadowEncoder.app/Contents/MacOS/shadowencoder",
-              "workingDirectory": "ShadowEncoder.app/Contents/MacOS"
-            },
-            "packages": [
-              {
-                "arch": "darwin-arm64",
-                "archiveSha256": "5f2ee5b87573a7c6bf23fddf47a052cfd106d7310ae8d7a81f7c17d220214ad8",
-                "id": "app",
-                "label": "macOS Apple Silicon Beta",
-                "parts": [
-                  {
-                    "sha256": "5f2ee5b87573a7c6bf23fddf47a052cfd106d7310ae8d7a81f7c17d220214ad8",
-                    "size": 136080970,
-                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowencoder-2.2.9-darwin-arm64-app.zip"
-                  }
-                ],
-                "required": true,
-                "unpackedSize": 136077694,
-                "version": "2.2.9"
-              }
-            ],
+            "version": "2.2.9",
             "releaseNotes": "Apple Silicon（darwin-arm64）公开 Beta，采用 ad-hoc 自签名，未获 Apple 公证。首次打开前核对 ZIP 的 SHA-256，解压后在 payload/ 中找到应用并用 codesign --verify --deep --strict 核验。如果只是未公证提示，可在「系统设置 → 隐私与安全性」为该应用选择「仍要打开」。遇到签名错误、损坏或恶意软件警告请停止。完整说明：https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/RELEASE_NOTES_MACOS_BETA.md",
             "repoUrl": "https://github.com/AngleNaris/ShadowEncoder",
-            "selfTest": null,
-            "tagline": "把视频素材丢进来，转码、剪片段、出高质量 GIF 一站搞定",
-            "version": "2.2.9"
-          },
-          {
-            "accentColor": "#20c2db",
-            "category": "字幕打轴",
-            "displayName": "ShadowTick",
-            "iconKey": "shadowtick",
-            "id": "shadowtick",
-            "integrationMode": "modular",
             "launch": {
-              "args": [],
-              "envRefs": {},
               "packageId": "app",
-              "path": "ShadowTick.app/Contents/MacOS/ShadowTick",
-              "workingDirectory": "ShadowTick.app/Contents/MacOS"
+              "path": "ShadowEncoder.app/Contents/MacOS/shadowencoder",
+              "workingDirectory": "ShadowEncoder.app/Contents/MacOS",
+              "args": [],
+              "envRefs": {}
             },
+            "selfTest": null,
             "packages": [
               {
-                "arch": "darwin-arm64",
-                "archiveSha256": "d234b0ce1688b70a1e3daa4506f38105120c3792b50b480685d82bde214eff76",
                 "id": "app",
                 "label": "macOS Apple Silicon Beta",
+                "version": "2.2.9",
+                "required": true,
+                "arch": "darwin-arm64",
+                "unpackedSize": 136077694,
+                "archiveSha256": "5f2ee5b87573a7c6bf23fddf47a052cfd106d7310ae8d7a81f7c17d220214ad8",
                 "parts": [
                   {
-                    "sha256": "d234b0ce1688b70a1e3daa4506f38105120c3792b50b480685d82bde214eff76",
-                    "size": 378166912,
-                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowtick-1.1.1-darwin-arm64-app.zip"
+                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowencoder-2.2.9-darwin-arm64-app.zip",
+                    "size": 136080970,
+                    "sha256": "5f2ee5b87573a7c6bf23fddf47a052cfd106d7310ae8d7a81f7c17d220214ad8"
                   }
-                ],
-                "required": true,
-                "unpackedSize": 377945946,
-                "version": "1.1.1"
+                ]
               }
-            ],
+            ]
+          },
+          {
+            "id": "shadowtick",
+            "displayName": "ShadowTick",
+            "tagline": "把歌和歌词放进来，本地 AI 自动对齐，一口气做出逐字滚动字幕",
+            "category": "字幕打轴",
+            "accentColor": "#20c2db",
+            "iconKey": "shadowtick",
+            "integrationMode": "modular",
+            "version": "1.1.1",
             "releaseNotes": "Apple Silicon（darwin-arm64）公开 Beta，采用 ad-hoc 自签名，未获 Apple 公证。首次打开前核对 ZIP 的 SHA-256，解压后在 payload/ 中找到应用并用 codesign --verify --deep --strict 核验。如果只是未公证提示，可在「系统设置 → 隐私与安全性」为该应用选择「仍要打开」。遇到签名错误、损坏或恶意软件警告请停止。完整说明：https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/RELEASE_NOTES_MACOS_BETA.md 可选 AI 功能需要单独准备本机 Python 和模型。",
             "repoUrl": "https://github.com/AngleNaris/ShadowTick",
-            "selfTest": null,
-            "tagline": "把歌和歌词放进来，本地 AI 自动对齐，一口气做出逐字滚动字幕",
-            "version": "1.1.1"
-          },
-          {
-            "accentColor": "#f59e0b",
-            "category": "音频处理",
-            "displayName": "ShadowBuster",
-            "iconKey": "shadowbuster",
-            "id": "shadowbuster",
-            "integrationMode": "portable",
             "launch": {
-              "args": [],
-              "envRefs": {},
               "packageId": "app",
-              "path": "ShadowBuster.app/Contents/MacOS/ShadowBuster",
-              "workingDirectory": "ShadowBuster.app/Contents/MacOS"
+              "path": "ShadowTick.app/Contents/MacOS/ShadowTick",
+              "workingDirectory": "ShadowTick.app/Contents/MacOS",
+              "args": [],
+              "envRefs": {}
             },
+            "selfTest": null,
             "packages": [
               {
-                "arch": "darwin-arm64",
-                "archiveSha256": "1511728fced59034068feed24c894a4060504bc9b307e4cab8e0271fc1c6a8ef",
                 "id": "app",
                 "label": "macOS Apple Silicon Beta",
+                "version": "1.1.1",
+                "required": true,
+                "arch": "darwin-arm64",
+                "unpackedSize": 377948848,
+                "archiveSha256": "8f5ace885bacdacf949ffef0076608f85ab59cc5c6cf0273305147fc31f6b1c4",
                 "parts": [
                   {
-                    "sha256": "1511728fced59034068feed24c894a4060504bc9b307e4cab8e0271fc1c6a8ef",
-                    "size": 1965452402,
-                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowbuster-1.6.20-darwin-arm64-app.zip"
+                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowtick-1.1.1-darwin-arm64-app.zip",
+                    "size": 195125637,
+                    "sha256": "8f5ace885bacdacf949ffef0076608f85ab59cc5c6cf0273305147fc31f6b1c4"
                   }
-                ],
-                "required": true,
-                "unpackedSize": 1952858362,
-                "version": "1.6.20"
+                ]
               }
-            ],
+            ]
+          },
+          {
+            "id": "shadowbuster",
+            "displayName": "ShadowBuster",
+            "tagline": "拯救发闷、毛刺的 AI 音乐与有损音频，一键洗出清晰通透的母带质感",
+            "category": "音频处理",
+            "accentColor": "#f59e0b",
+            "iconKey": "shadowbuster",
+            "integrationMode": "portable",
+            "version": "1.6.20",
             "releaseNotes": "Apple Silicon（darwin-arm64）公开 Beta，采用 ad-hoc 自签名，未获 Apple 公证。首次打开前核对 ZIP 的 SHA-256，解压后在 payload/ 中找到应用并用 codesign --verify --deep --strict 核验。如果只是未公证提示，可在「系统设置 → 隐私与安全性」为该应用选择「仍要打开」。遇到签名错误、损坏或恶意软件警告请停止。完整说明：https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/RELEASE_NOTES_MACOS_BETA.md 内置离线四轨模型，不含六轨模型。",
             "repoUrl": "https://github.com/AngleNaris/ShadowBuster",
-            "selfTest": null,
-            "tagline": "拯救发闷、毛刺的 AI 音乐与有损音频，一键洗出清晰通透的母带质感",
-            "version": "1.6.20"
-          },
-          {
-            "accentColor": "#e867a3",
-            "category": "人声修音",
-            "displayName": "ShadowVox",
-            "iconKey": "shadowvox",
-            "id": "shadowvox",
-            "integrationMode": "portable",
             "launch": {
-              "args": [],
-              "envRefs": {},
               "packageId": "app",
-              "path": "ShadowVox.app/Contents/MacOS/ShadowVox",
-              "workingDirectory": "ShadowVox.app/Contents/MacOS"
+              "path": "ShadowBuster.app/Contents/MacOS/ShadowBuster",
+              "workingDirectory": "ShadowBuster.app/Contents/MacOS",
+              "args": [],
+              "envRefs": {}
             },
+            "selfTest": null,
             "packages": [
               {
-                "arch": "darwin-arm64",
-                "archiveSha256": "a115e398ad5ef45f21201415c520528dc978166f2a8aadc73d5e3df646b5bd89",
                 "id": "app",
                 "label": "macOS Apple Silicon Beta",
+                "version": "1.6.20",
+                "required": true,
+                "arch": "darwin-arm64",
+                "unpackedSize": 1952858202,
+                "archiveSha256": "76d6856a9c99c803ca48dd5486e496cfe5983ac46942d00be0c381a40485416f",
                 "parts": [
                   {
-                    "sha256": "a115e398ad5ef45f21201415c520528dc978166f2a8aadc73d5e3df646b5bd89",
-                    "size": 1961339260,
-                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowvox-9.7.1-darwin-arm64-app.zip"
+                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowbuster-1.6.20-darwin-arm64-app.zip",
+                    "size": 1015248993,
+                    "sha256": "76d6856a9c99c803ca48dd5486e496cfe5983ac46942d00be0c381a40485416f"
                   }
-                ],
-                "required": true,
-                "unpackedSize": 1958826640,
-                "version": "9.7.1"
+                ]
               }
-            ],
+            ]
+          },
+          {
+            "id": "shadowvox",
+            "displayName": "ShadowVox",
+            "tagline": "对着原唱自动修准音高和节奏，把自己的翻唱直接混进伴奏",
+            "category": "人声修音",
+            "accentColor": "#e867a3",
+            "iconKey": "shadowvox",
+            "integrationMode": "portable",
+            "version": "9.7.1",
             "releaseNotes": "Apple Silicon（darwin-arm64）公开 Beta，采用 ad-hoc 自签名，未获 Apple 公证。首次打开前核对 ZIP 的 SHA-256，解压后在 payload/ 中找到应用并用 codesign --verify --deep --strict 核验。如果只是未公证提示，可在「系统设置 → 隐私与安全性」为该应用选择「仍要打开」。遇到签名错误、损坏或恶意软件警告请停止。完整说明：https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/RELEASE_NOTES_MACOS_BETA.md",
             "repoUrl": "https://github.com/AngleNaris/ShadowVox",
+            "launch": {
+              "packageId": "app",
+              "path": "ShadowVox.app/Contents/MacOS/ShadowVox",
+              "workingDirectory": "ShadowVox.app/Contents/MacOS",
+              "args": [],
+              "envRefs": {}
+            },
             "selfTest": null,
-            "tagline": "对着原唱自动修准音高和节奏，把自己的翻唱直接混进伴奏",
-            "version": "9.7.1"
+            "packages": [
+              {
+                "id": "app",
+                "label": "macOS Apple Silicon Beta",
+                "version": "9.7.1",
+                "required": true,
+                "arch": "darwin-arm64",
+                "unpackedSize": 1958792350,
+                "archiveSha256": "e4292c40d6db00f1d0c02956183a082620e4af5e11593435f4896beb2e0d0c4c",
+                "parts": [
+                  {
+                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowvox-9.7.1-darwin-arm64-app.zip",
+                    "size": 1230466047,
+                    "sha256": "e4292c40d6db00f1d0c02956183a082620e4af5e11593435f4896beb2e0d0c4c"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "shadow-manager",
+            "displayName": "THE SHADOW Manager",
+            "tagline": "安装、更新与管理 THE SHADOW 应用和技能",
+            "category": "工具",
+            "accentColor": "#d3b47d",
+            "iconKey": "shadow-manager",
+            "integrationMode": "modular",
+            "version": "0.2.2",
+            "releaseNotes": "Apple Silicon（darwin-arm64）公开 Beta，采用 ad-hoc 自签名，未获 Apple 公证。首次打开前核对 ZIP 的 SHA-256，解压后在 payload/ 中找到应用并用 codesign --verify --deep --strict 核验。如果只是未公证提示，可在「系统设置 → 隐私与安全性」为该应用选择「仍要打开」。遇到签名错误、损坏或恶意软件警告请停止。完整说明：https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/RELEASE_NOTES_MACOS_BETA.md",
+            "repoUrl": "https://github.com/AngleNaris/ShadowManager",
+            "launch": {
+              "packageId": "app",
+              "path": "THE SHADOW Manager.app/Contents/MacOS/shadowstarter",
+              "workingDirectory": "THE SHADOW Manager.app/Contents/MacOS",
+              "args": [],
+              "envRefs": {}
+            },
+            "selfTest": null,
+            "packages": [
+              {
+                "id": "app",
+                "label": "macOS Apple Silicon Beta",
+                "version": "0.2.2",
+                "required": true,
+                "arch": "darwin-arm64",
+                "unpackedSize": 32231373,
+                "archiveSha256": "1b93a7995617155ab76c300c1b93c978428c2b7502b7dc6ae97e71e867d20d04",
+                "parts": [
+                  {
+                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadow-manager-0.2.2-darwin-arm64-app.zip",
+                    "size": 14183087,
+                    "sha256": "1b93a7995617155ab76c300c1b93c978428c2b7502b7dc6ae97e71e867d20d04"
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "skills": [
+          {
+            "id": "starcode",
+            "code": "STC",
+            "dirName": "starcode",
+            "displayName": "Starcode",
+            "tagline": "自带运行环境的公开工程协作技能",
+            "category": "工程协作",
+            "accentColor": "#8ebed8",
+            "version": "0.6.12",
+            "description": "通过技能目录安装、同步和更新，运行环境与生产依赖随包携带。",
+            "repoUrl": "https://github.com/AngleNaris/Starcode",
+            "unpackedSize": 146690188,
+            "archiveSha256": "1f501d442e61f73299b32737820051e25871e79166682cb56adc959e9a1d6518",
+            "parts": [
+              {
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/skill-stc-0.6.12-darwin-arm64-skill.zip",
+                "size": 49948113,
+                "sha256": "1f501d442e61f73299b32737820051e25871e79166682cb56adc959e9a1d6518"
+              }
+            ]
+          },
+          {
+            "id": "kal",
+            "code": "KAL",
+            "dirName": "kasidia-animation-law",
+            "displayName": "Kasidia's Animation Law",
+            "tagline": "把静态立绘变成会眨眼、会呼吸、带物理摆动的 2.5D 活角色",
+            "category": "2.5D 动效",
+            "accentColor": "#4cc5d8",
+            "version": "3.0.1",
+            "description": "给 AI 一张静态立绘或分层 PSD，就能走通拆件补绘、骨骼绑定、眼神追踪与发丝衣摆物理飘动的全流程，直接导出离线就能丝滑运行的 2.5D 网页动效。",
+            "repoUrl": "https://github.com/AngleNaris/KAL",
+            "unpackedSize": 177840615,
+            "archiveSha256": "6de6e29465bfa152be57a6b6f528fd13cd73b5a27973c5e6824ae98f7da81535",
+            "parts": [
+              {
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/skill-kal-3.0.1-darwin-arm64-skill.zip.enc",
+                "size": 58012463,
+                "sha256": "6de6e29465bfa152be57a6b6f528fd13cd73b5a27973c5e6824ae98f7da81535"
+              }
+            ],
+            "encryption": {
+              "algorithm": "aes-256-gcm-chunked-v1",
+              "keyId": "shadow-vault",
+              "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
+              "hideWhenLocked": true
+            }
+          }
+        ],
+        "manager": {
+          "version": "0.2.2",
+          "releaseNotes": "Apple Silicon（darwin-arm64）公开 Beta，采用 ad-hoc 自签名，未获 Apple 公证。首次打开前核对 ZIP 的 SHA-256，解压后在 payload/ 中找到应用并用 codesign --verify --deep --strict 核验。如果只是未公证提示，可在「系统设置 → 隐私与安全性」为该应用选择「仍要打开」。遇到签名错误、损坏或恶意软件警告请停止。完整说明：https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/RELEASE_NOTES_MACOS_BETA.md",
+          "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadow-manager-0.2.2-darwin-arm64-app.zip",
+          "installerSize": 14183087,
+          "installerSha256": "1b93a7995617155ab76c300c1b93c978428c2b7502b7dc6ae97e71e867d20d04",
+          "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
+        }
+      },
+      "universal": {
+        "skills": [
+          {
+            "id": "ksl",
+            "code": "KSL",
+            "dirName": "kasidia-skills-law",
+            "displayName": "Kasidia's Skills Law",
+            "tagline": "把一项反复要做的工作打造成自带工具、门禁与自省的独立 Skill",
+            "category": "技能制作",
+            "accentColor": "#5cc89a",
+            "version": "0.6.0",
+            "description": "先调研真实业务与可复用工具，再把工作约定沉淀为可独立运行的 Agent Skill：配齐实用小工具、程序化检查门禁和每次必经的 AI 自省回调，下次只需丢给它业务输入就能稳稳出活。",
+            "repoUrl": "https://github.com/AngleNaris/KSL",
+            "unpackedSize": 111023,
+            "archiveSha256": "b49a50b209cc38ef5d82d222402f3c461b46aac44f8c50388bb7c7e7775eae1a",
+            "parts": [
+              {
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/skill-ksl-0.6.0-windows-x64-skill.zip",
+                "size": 68190,
+                "sha256": "b49a50b209cc38ef5d82d222402f3c461b46aac44f8c50388bb7c7e7775eae1a"
+              }
+            ]
+          },
+          {
+            "id": "kfl",
+            "code": "KFL",
+            "dirName": "kasidia-frontend-law",
+            "displayName": "Kasidia's Frontend Law",
+            "tagline": "让 AI 写出的界面摆脱廉价模板味，拥有设计师级克制与高级感",
+            "category": "前端设计",
+            "accentColor": "#a98ce0",
+            "version": "2.1.1",
+            "description": "把挑剔的前端审美直接装进 AI 助手里：做网站、桌面软件或控制台时自动延续既有视觉风格、杜绝花哨渐变和 AI 味套路，并强制真机截图核对细节，让成品一眼像真人精雕出来的。",
+            "repoUrl": "https://github.com/AngleNaris/KFL",
+            "unpackedSize": 14177034,
+            "archiveSha256": "aee5a0f6b7607e9ee48dd9a2ce6f788af1371c86d9ea5f7c23615043f76013be",
+            "parts": [
+              {
+                "url": "https://github.com/AngleNaris/KFL/releases/download/v2.1.1/skill-kfl-2.1.1-windows-x64-skill.zip",
+                "size": 3434668,
+                "sha256": "aee5a0f6b7607e9ee48dd9a2ce6f788af1371c86d9ea5f7c23615043f76013be"
+              }
+            ]
+          },
+          {
+            "id": "kcl",
+            "code": "KCL",
+            "dirName": "kasidia-concept-law",
+            "displayName": "Kasidia's Concept Law",
+            "tagline": "让 AI 像资深平面设计师一样，分步画出有质感的海报与艺术专题页",
+            "category": "平面构成",
+            "accentColor": "#d8b26a",
+            "version": "2.0.1",
+            "description": "专攻视觉主图、海报和美术向网页：先定好世界观构图与透视，再像手绘一样逐层铺设笔触和真实材质，每一步按 1:1 像素质检，让 AI 也能交出真正能上展板的平面构成作品。",
+            "repoUrl": "https://github.com/AngleNaris/KCL",
+            "unpackedSize": 15209362,
+            "archiveSha256": "030992d8bbc446783e0afacd3d44e183d73b734788bf003ab4a2ceaccf577116",
+            "parts": [
+              {
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/skill-kcl-v2.0.1/skill-kcl-2.0.1-windows-x64-skill.zip.enc",
+                "size": 3842119,
+                "sha256": "030992d8bbc446783e0afacd3d44e183d73b734788bf003ab4a2ceaccf577116"
+              }
+            ],
+            "encryption": {
+              "algorithm": "aes-256-gcm-chunked-v1",
+              "keyId": "shadow-vault",
+              "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
+              "hideWhenLocked": true
+            }
+          },
+          {
+            "id": "kpl",
+            "code": "KPL",
+            "dirName": "kpl",
+            "displayName": "Kasidia's Prompt Law",
+            "tagline": "把脑海里的短片与 MV 变成镜头精准、节奏可控的导演分镜与提示词",
+            "category": "导演分镜",
+            "accentColor": "#db5875",
+            "version": "4.0.1",
+            "description": "像专业导演一样统筹短片与 MV 创作：帮你规划节奏、换算每镜时长、生成预演分镜板并反复审片打磨提示词，让 AI 视频生成不再盲抽碰运气。",
+            "repoUrl": "https://github.com/AngleNaris/KPL",
+            "unpackedSize": 1007515,
+            "archiveSha256": "e99a863c71cad71f3c6db1bd2233f183fe4fda282991c5413d639f81284b1cfb",
+            "parts": [
+              {
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/skill-kpl-v4.0.1/skill-kpl-4.0.1-windows-x64-skill.zip.enc",
+                "size": 380223,
+                "sha256": "e99a863c71cad71f3c6db1bd2233f183fe4fda282991c5413d639f81284b1cfb"
+              }
+            ],
+            "encryption": {
+              "algorithm": "aes-256-gcm-chunked-v1",
+              "keyId": "shadow-vault",
+              "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
+              "hideWhenLocked": true
+            }
+          },
+          {
+            "id": "ksa",
+            "code": "KSA",
+            "dirName": "kasidia-short-drama",
+            "displayName": "Kasidia Short Drama",
+            "tagline": "短剧与漫剧抽卡实战利器，锁死人物不崩脸、台词节奏刚刚好",
+            "category": "短剧抽卡",
+            "accentColor": "#d66fa8",
+            "version": "1.0.1",
+            "description": "专为真人短剧与漫剧工业化出图出片打磨：牢牢锁住角色长相和场景连戏，自动把关台词语速与单镜信息量，让每一张角色卡和每一条分镜视频都更稳、更少废片。",
+            "repoUrl": "https://github.com/AngleNaris/KSA",
+            "unpackedSize": 178558,
+            "archiveSha256": "50fd063c6375c1c6253e7b14954ca61a06425d1a33c2a10197ef8ddaa50163b9",
+            "parts": [
+              {
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/skill-ksa-v1.0.1/skill-ksa-1.0.1-windows-x64-skill.zip.enc",
+                "size": 80167,
+                "sha256": "50fd063c6375c1c6253e7b14954ca61a06425d1a33c2a10197ef8ddaa50163b9"
+              }
+            ],
+            "encryption": {
+              "algorithm": "aes-256-gcm-chunked-v1",
+              "keyId": "shadow-vault",
+              "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
+              "hideWhenLocked": true
+            }
           }
         ]
       }
-    },
-    "products": [],
-    "schemaVersion": 1,
-    "sequence": 24
+    }
   },
-  "signature": "N2YmG+uM3Y4hsmmsNvBhBDwQopKE+ycp+Oo2CDUuTp3fi0N0LWeP+7t/VKMS3nkbkvVyAE7PkiOSMomyKiJ0Dw=="
+  "signature": "clZRGtLTU0LuF3fh1JwuvVEZUvQXrMQhUiwKkT7UX8y0h3UloTR8DtOZaPu045kpVR+gd5Cnggfn7R/HshfHDQ=="
 }
