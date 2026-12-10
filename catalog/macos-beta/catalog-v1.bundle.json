@@ -8,7 +8,7 @@
     "platforms": {
       "darwin-arm64": {
         "manager": {
-          "installerSha256": "b702acbf1020f38cc4cd2f839f4e99148a01b8ba93f9099813edb53aebc3f8a7",
+          "installerSha256": "1c1f042aac0d4fe558439ccad329c3b6fa702ed277a99f3f32ae6e757a37424c",
           "installerSize": 32241667,
           "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadow-manager-0.2.2-darwin-arm64-app.zip",
           "releaseNotes": "Apple Silicon（darwin-arm64）公开 Beta，采用 ad-hoc 自签名，未获 Apple 公证。首次打开前核对 ZIP 的 SHA-256，解压后在 payload/ 中找到应用并用 codesign --verify --deep --strict 核验。如果只是未公证提示，可在「系统设置 → 隐私与安全性」为该应用选择「仍要打开」。遇到签名错误、损坏或恶意软件警告请停止。完整说明：https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/RELEASE_NOTES_MACOS_BETA.md",
@@ -173,7 +173,7 @@
     },
     "products": [],
     "schemaVersion": 1,
-    "sequence": 23
+    "sequence": 24
   },
-  "signature": "fVVkTZnc9KRa5ShMxqb8OCYKSeSeviEG5Ok1B4aPao5wbjWl1ZXT4LtBEGep//Gm2AC7H+V0sRlw+JyJ/8VbBQ=="
+  "signature": "N2YmG+uM3Y4hsmmsNvBhBDwQopKE+ycp+Oo2CDUuTp3fi0N0LWeP+7t/VKMS3nkbkvVyAE7PkiOSMomyKiJ0Dw=="
 }
