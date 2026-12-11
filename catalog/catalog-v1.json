@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "sequence": 26,
+  "sequence": 27,
   "channel": "stable",
-  "generatedAt": "2026-12-11T09:30:03.156594100+00:00",
-  "expiresAt": "2027-12-11T09:30:03.156594100+00:00",
+  "generatedAt": "2026-12-11T10:12:12.300958600+00:00",
+  "expiresAt": "2027-12-11T10:12:12.300958600+00:00",
   "minManagerVersion": "0.2.1",
   "manager": {
-    "version": "0.2.3",
-    "releaseNotes": "- 修复 KFL 2.2.0 在技能界面中的显示与交互问题。\n- 更新 Starcode v3 和 KSL v4 的动态 SVG 徽记。\n\n本次 Windows 更新仅发布 Shadow Manager 客户端，不更改目录中的应用或技能版本。",
-    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.3/THE.SHADOW.Manager_0.2.3_x64-setup.exe",
-    "installerSize": 7542616,
-    "installerSha256": "ad34d65597d7c5e3f0fb23f52b4215f661a54200a8008bd969c994353371d8f6",
+    "version": "0.2.4",
+    "releaseNotes": "- 修复详情页深红背景上的灰色竖向滚动条。左侧巨幕保留滚轮和键盘滚动，右侧列表与单栏子页的滚动布局不变。\n- 在 `kfl-spec.md` 中记录左侧巨幕隐藏滚动条的设计豁免。",
+    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.4/THE.SHADOW.Manager_0.2.4_x64-setup.exe",
+    "installerSize": 7523819,
+    "installerSha256": "19dd90046f9b2062841c69b652371e39c3caf439e70dab08df0fb54333aa815b",
     "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
   },
   "products": [
