@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "catalog": {
     "schemaVersion": 1,
-    "sequence": 31,
+    "sequence": 32,
     "channel": "stable",
-    "generatedAt": "2026-12-15T15:52:54.864737800+00:00",
-    "expiresAt": "2027-12-15T15:52:54.864737800+00:00",
+    "generatedAt": "2026-12-17T08:59:56.561351700+00:00",
+    "expiresAt": "2027-12-17T08:59:56.561351700+00:00",
     "minManagerVersion": "0.2.1",
     "manager": {
       "version": "0.2.5",
@@ -229,8 +229,8 @@
         "accentColor": "#20c2db",
         "iconKey": "shadowtick",
         "integrationMode": "modular",
-        "version": "1.1.2",
-        "releaseNotes": "修复桌面端和 AI sidecar 的 FFmpeg 定位与解码。",
+        "version": "1.1.3",
+        "releaseNotes": "升级歌词对齐多层归一化与全局单调序列对齐引擎，修复歌声行首偏移、跨间奏错位、英语重复尾奏漏行，以及工程状态、媒体分析与 AI 引擎生命周期问题。",
         "repoUrl": "https://github.com/AngleNaris/ShadowTick",
         "launch": {
           "packageId": "app",
@@ -259,53 +259,53 @@
           {
             "id": "app",
             "label": "字幕编辑器",
-            "version": "1.1.2",
+            "version": "1.1.3",
             "required": true,
             "arch": "x64",
-            "unpackedSize": 411804641,
-            "archiveSha256": "f51674d6649d2172af364274290e9aaffde0263081813025678e30e2b04a14cb",
+            "unpackedSize": 412049714,
+            "archiveSha256": "530a45180406059b5dc35ca5c2c5e10598f3d75d35198a053725cadaab43926e",
             "parts": [
               {
-                "url": "https://github.com/AngleNaris/ShadowTick/releases/download/v1.1.2/shadowtick-1.1.2-windows-x64-app.zip",
-                "size": 211282545,
-                "sha256": "f51674d6649d2172af364274290e9aaffde0263081813025678e30e2b04a14cb"
+                "url": "https://github.com/AngleNaris/ShadowTick/releases/download/v1.1.3/shadowtick-1.1.3-windows-x64-app.zip",
+                "size": 211383053,
+                "sha256": "530a45180406059b5dc35ca5c2c5e10598f3d75d35198a053725cadaab43926e"
               }
             ]
           },
           {
             "id": "ai-runtime",
             "label": "本地 AI 对齐引擎（必选）",
-            "version": "1.1.2",
+            "version": "1.1.3",
             "required": true,
             "arch": "x64",
-            "unpackedSize": 1653980649,
-            "archiveSha256": "f0056dd5ced5b3f0db9b88b58fa47c8baa78799c4f3b47d17e43bcd4c43c1411",
+            "unpackedSize": 1660908208,
+            "archiveSha256": "065bc5ec5547cded18994f42cfb59fc8e9d3ae759d82492263bedbc2d0b8b3c8",
             "parts": [
               {
-                "url": "https://github.com/AngleNaris/ShadowTick/releases/download/v1.1.2/shadowtick-1.1.2-windows-x64-ai-runtime.zip.part1of2",
+                "url": "https://github.com/AngleNaris/ShadowTick/releases/download/v1.1.3/shadowtick-1.1.3-windows-x64-ai-runtime.zip.part1of2",
                 "size": 1468006400,
-                "sha256": "a2e8f33d90961bc80172b7fad2e64fc7ef064fc6bd767a335a37334bbd011109"
+                "sha256": "3cce441674318cb82305cd21bfccfcc5104c74a4370d52609be09952c39bfe1b"
               },
               {
-                "url": "https://github.com/AngleNaris/ShadowTick/releases/download/v1.1.2/shadowtick-1.1.2-windows-x64-ai-runtime.zip.part2of2",
-                "size": 185974785,
-                "sha256": "0da27406e60335b9c89a97db44174c8b6923e28681ee887998130639f2aa2ca6"
+                "url": "https://github.com/AngleNaris/ShadowTick/releases/download/v1.1.3/shadowtick-1.1.3-windows-x64-ai-runtime.zip.part2of2",
+                "size": 192902542,
+                "sha256": "4698fec86f5315162fe8c4c74d0a4a4e3b5d4688550e388ea55fc2470fc258fa"
               }
             ]
           },
           {
             "id": "ffmpeg",
             "label": "媒体解码组件（必选）",
-            "version": "1.1.2",
+            "version": "1.1.3",
             "required": true,
             "arch": "x64",
             "unpackedSize": 102803612,
-            "archiveSha256": "05c259c002be63be71f7af608d2c271937dc6eaccc583f01c2d17fa5fba498a1",
+            "archiveSha256": "e842fec125648840138b68369b058e8ed335276a57263af5d86c8a2844b65e6d",
             "parts": [
               {
-                "url": "https://github.com/AngleNaris/ShadowTick/releases/download/v1.1.2/shadowtick-1.1.2-windows-x64-ffmpeg.zip",
-                "size": 48855449,
-                "sha256": "05c259c002be63be71f7af608d2c271937dc6eaccc583f01c2d17fa5fba498a1"
+                "url": "https://github.com/AngleNaris/ShadowTick/releases/download/v1.1.3/shadowtick-1.1.3-windows-x64-ffmpeg.zip",
+                "size": 48855451,
+                "sha256": "e842fec125648840138b68369b058e8ed335276a57263af5d86c8a2844b65e6d"
               }
             ]
           }
@@ -542,5 +542,5 @@
       }
     ]
   },
-  "signature": "IoMbflfwuJFAgk8RWmBV+U6nu3oUBVn7Ooif+3reB1d8XpbwvYIWm9li6gnTatB3/GwuG7dS2jHGdakIQJdmAA=="
+  "signature": "qQXNcXd1i7WmHkqj1Gjm2ZTRskYHufrX1zm3SdlEL9T1ibkjpVlU64t0VKytTj8L/CVhlXa+QrnEiQrBOcWXAA=="
 }
