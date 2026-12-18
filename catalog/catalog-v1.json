@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "sequence": 32,
+  "sequence": 33,
   "channel": "stable",
-  "generatedAt": "2026-12-17T08:59:56.561351700+00:00",
-  "expiresAt": "2027-12-17T08:59:56.561351700+00:00",
+  "generatedAt": "2026-12-18T04:57:21.933433100+00:00",
+  "expiresAt": "2027-12-18T04:57:21.933433100+00:00",
   "minManagerVersion": "0.2.1",
   "manager": {
     "version": "0.2.5",
@@ -525,16 +525,16 @@
       "tagline": "让工程任务从计划走到可验证的交付",
       "category": "工程协作",
       "accentColor": "#8ebed8",
-      "version": "0.6.13",
+      "version": "0.6.14",
       "description": "从明确需求、制定计划，到验证成果和独立复审，让每项交付都有据可查。换人接手时，也能沿着已有决定继续推进。",
       "repoUrl": "https://github.com/AngleNaris/starcode",
-      "unpackedSize": 121709994,
-      "archiveSha256": "a8163aa838b81773d739c33c51f136606e2d25396465bdecc31c878a52f9e8a6",
+      "unpackedSize": 122447723,
+      "archiveSha256": "bb2e961db6ab6f7f8d29fecd148bbf7760e109923da9aac6b30f2a60734fa995",
       "parts": [
         {
-          "url": "https://github.com/AngleNaris/starcode/releases/download/v0.6.13/starcode-0.6.13-windows-x64-skill.zip",
-          "size": 46525599,
-          "sha256": "a8163aa838b81773d739c33c51f136606e2d25396465bdecc31c878a52f9e8a6"
+          "url": "https://github.com/AngleNaris/starcode/releases/download/v0.6.14/starcode-0.6.14-windows-x64-skill.zip",
+          "size": 46746168,
+          "sha256": "bb2e961db6ab6f7f8d29fecd148bbf7760e109923da9aac6b30f2a60734fa995"
         }
       ]
     }
