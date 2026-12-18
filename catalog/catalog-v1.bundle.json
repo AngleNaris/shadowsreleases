@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "catalog": {
     "schemaVersion": 1,
-    "sequence": 33,
+    "sequence": 34,
     "channel": "stable",
-    "generatedAt": "2026-12-18T04:57:21.933433100+00:00",
-    "expiresAt": "2027-12-18T04:57:21.933433100+00:00",
+    "generatedAt": "2026-12-18T06:53:02.425147300+00:00",
+    "expiresAt": "2027-12-18T06:53:02.425147300+00:00",
     "minManagerVersion": "0.2.1",
     "manager": {
-      "version": "0.2.5",
-      "releaseNotes": "- 窗口切到后台时暂停装饰性动画。前台降低背景、徽记的绘制频率，并减少毛玻璃层数。\n- 更新 Starcode 的列表短句和详情描述。稳定目录中的技能版本仍为 0.6.12，安装包不变。",
-      "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.5/THE.SHADOW.Manager_0.2.5_x64-setup.exe",
-      "installerSize": 7549988,
-      "installerSha256": "5baea6b631710d0f36970883caa4e16eb8f60483f7a69aa51b85d26389cdf100",
+      "version": "0.2.6",
+      "releaseNotes": "- 新增自动更新、只检查、手动三种模式，可分别开启已装应用、技能和 Manager 自身的更新。默认自动更新，启动时和每 4 小时检查。\n- 运行中的应用关闭后再切换。技能保留本地修改。Manager 在后台下载并校验安装程序，提示重启后完成升级。\n- 新增 shadow-manager config auto-update 和 self-update --prepare。加强安装事务恢复与跨客户端状态同步，修复单行标题和溢出渐隐。",
+      "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.6/THE.SHADOW.Manager_0.2.6_x64-setup.exe",
+      "installerSize": 7886198,
+      "installerSha256": "5cee7d766727755fe782dc9560e9f298af7207432521294c348d8e440701d490",
       "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
     },
     "products": [
@@ -542,5 +542,5 @@
       }
     ]
   },
-  "signature": "B3KJiiLCFMnlOl9uBRTs3dRcS/DhcC+Qe/9nIudspnaXIlY75fmDSwSW3MqvRSEGERKJzJR6Abj1LcvJwYZmBg=="
+  "signature": "LGvQbOhPNT3mm0u7E0MJ/+NQs1zBAVUt/h7IxlFtGO2hrSX4ARCT/uM/VEZGqENrRoz2GVlUP0x7PzADTHe9Ag=="
 }
