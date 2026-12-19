@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "sequence": 35,
+  "sequence": 36,
   "channel": "stable",
-  "generatedAt": "2026-12-19T15:14:13.133586100+00:00",
-  "expiresAt": "2027-12-19T15:14:13.133586100+00:00",
+  "generatedAt": "2026-12-19T15:15:52.360175600+00:00",
+  "expiresAt": "2027-12-19T15:15:52.360175600+00:00",
   "minManagerVersion": "0.2.1",
   "manager": {
     "version": "0.2.6",
@@ -579,6 +579,44 @@
           "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/runtime-ffmpeg-v9.0.0/runtime-ffmpeg-9.0.0-windows-x64-runtime.zip",
           "size": 97596776,
           "sha256": "4927a957953403faafe1c7ec707ad826d6e35938991d50417cbe751add4db881"
+        }
+      ]
+    },
+    {
+      "id": "onnx-dml",
+      "code": "ONX",
+      "displayName": "ONNX Runtime DirectML",
+      "tagline": "原生 ONNX Runtime 1.24.3 与 DirectML 1.15.4，供 Windows x64 原生推理使用",
+      "category": "原生推理",
+      "accentColor": "#a98ce0",
+      "version": "1.24.3",
+      "description": "原生 ONNX Runtime 1.24.3 与 DirectML 1.15.4，供 Windows x64 原生推理使用。",
+      "arch": "x64",
+      "capabilities": [
+        "onnxruntime",
+        "directml-1.15.4",
+        "native"
+      ],
+      "consumers": [
+        "shadowencoder"
+      ],
+      "executables": {
+        "directml": "DirectML.dll",
+        "dll": "onnxruntime.dll",
+        "providers": "onnxruntime_providers_shared.dll"
+      },
+      "envExports": {
+        "SHADOW_RUNTIME_DIRECTML_DLL": "directml",
+        "SHADOW_RUNTIME_ONNX_DLL": "dll",
+        "SHADOW_RUNTIME_ONNX_ROOT": "."
+      },
+      "unpackedSize": 36228427,
+      "archiveSha256": "37fec8f9b288cdbe30402d5abf44199d852936395ca616b2015cfcd908ad15e1",
+      "parts": [
+        {
+          "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/runtime-onnx-dml-v1.24.3/runtime-onnx-dml-1.24.3-windows-x64-runtime.zip",
+          "size": 18531650,
+          "sha256": "37fec8f9b288cdbe30402d5abf44199d852936395ca616b2015cfcd908ad15e1"
         }
       ]
     }
