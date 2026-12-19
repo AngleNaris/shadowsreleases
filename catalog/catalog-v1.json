@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "sequence": 34,
+  "sequence": 35,
   "channel": "stable",
-  "generatedAt": "2026-12-18T06:53:02.425147300+00:00",
-  "expiresAt": "2027-12-18T06:53:02.425147300+00:00",
+  "generatedAt": "2026-12-19T15:14:13.133586100+00:00",
+  "expiresAt": "2027-12-19T15:14:13.133586100+00:00",
   "minManagerVersion": "0.2.1",
   "manager": {
     "version": "0.2.6",
@@ -535,6 +535,50 @@
           "url": "https://github.com/AngleNaris/starcode/releases/download/v0.6.14/starcode-0.6.14-windows-x64-skill.zip",
           "size": 46746168,
           "sha256": "bb2e961db6ab6f7f8d29fecd148bbf7760e109923da9aac6b30f2a60734fa995"
+        }
+      ]
+    }
+  ],
+  "runtimes": [
+    {
+      "id": "ffmpeg",
+      "code": "FFM",
+      "displayName": "FFmpeg 媒体引擎",
+      "tagline": "FFmpeg 与 FFprobe 9.x，供视频转码、媒体探测和音频处理使用",
+      "category": "媒体处理",
+      "accentColor": "#4cc5d8",
+      "version": "9.0.0",
+      "description": "FFmpeg 与 FFprobe 9.x，供视频转码、媒体探测和音频处理使用。",
+      "arch": "x64",
+      "capabilities": [
+        "ffmpeg",
+        "ffprobe"
+      ],
+      "consumers": [
+        "shadowencoder",
+        "shadowtick",
+        "shadowbuster",
+        "shadowvox",
+        "shadowstage",
+        "shadowstar",
+        "shadowstudio"
+      ],
+      "executables": {
+        "ffmpeg": "bin/ffmpeg.exe",
+        "ffprobe": "bin/ffprobe.exe"
+      },
+      "envExports": {
+        "SHADOW_RUNTIME_FFMPEG": "ffmpeg",
+        "SHADOW_RUNTIME_FFMPEG_DIR": ".",
+        "SHADOW_RUNTIME_FFPROBE": "ffprobe"
+      },
+      "unpackedSize": 205441667,
+      "archiveSha256": "4927a957953403faafe1c7ec707ad826d6e35938991d50417cbe751add4db881",
+      "parts": [
+        {
+          "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/runtime-ffmpeg-v9.0.0/runtime-ffmpeg-9.0.0-windows-x64-runtime.zip",
+          "size": 97596776,
+          "sha256": "4927a957953403faafe1c7ec707ad826d6e35938991d50417cbe751add4db881"
         }
       ]
     }
