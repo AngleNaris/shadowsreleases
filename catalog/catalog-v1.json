@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "sequence": 36,
+  "sequence": 37,
   "channel": "stable",
-  "generatedAt": "2026-12-19T15:15:52.360175600+00:00",
-  "expiresAt": "2027-12-19T15:15:52.360175600+00:00",
+  "generatedAt": "2026-12-19T15:35:29.875938500+00:00",
+  "expiresAt": "2027-12-19T15:35:29.875938500+00:00",
   "minManagerVersion": "0.2.1",
   "manager": {
     "version": "0.2.6",
@@ -22,8 +22,8 @@
       "accentColor": "#b58ad8",
       "iconKey": "shadowencoder",
       "integrationMode": "modular",
-      "version": "2.2.9",
-      "releaseNotes": "一个窗口包揽日常视频处理全流程：压片转码、框选裁剪、透明通道、混音检测全都在同一份素材列表里完成；内置 Gifski 高保真动图管线，把素材丢进来，拿到成品就走。",
+      "version": "2.3.0",
+      "releaseNotes": "请先在 Manager 的运行环境安装 FFmpeg 9。新增超分、抠图、透明导出与工作流支持，自动合并旧预设。AI 功能需安装 ONNX Runtime DirectML 1.24.3。五款 CUDA 模型暂未开放。",
       "repoUrl": "https://github.com/AngleNaris/ShadowEncoder",
       "launch": {
         "packageId": "app",
@@ -43,18 +43,32 @@
         {
           "id": "app",
           "label": "主程序",
-          "version": "2.2.9",
+          "version": "2.3.0",
           "required": true,
           "arch": "x64",
-          "unpackedSize": 340326260,
-          "archiveSha256": "685b5335826130efcf5b521a87ee4b85332793180f30ece3788d54f0792a12d0",
+          "unpackedSize": 132863208,
+          "archiveSha256": "06563214418def02fd5f8c7dadc4898c46f9d475e541c7dccad270542298f61e",
           "parts": [
             {
-              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/shadowencoder-2.2.9-windows-x64-app.zip",
-              "size": 163526178,
-              "sha256": "685b5335826130efcf5b521a87ee4b85332793180f30ece3788d54f0792a12d0"
+              "url": "https://github.com/AngleNaris/ShadowEncoder/releases/download/v2.3.0/shadowencoder-2.3.0-windows-x64-app.zip",
+              "size": 64538533,
+              "sha256": "06563214418def02fd5f8c7dadc4898c46f9d475e541c7dccad270542298f61e"
             }
           ]
+        }
+      ],
+      "runtimeDeps": [
+        {
+          "runtimeId": "ffmpeg",
+          "required": true,
+          "minVersion": "9.0.0",
+          "purpose": "视频转码与素材探测"
+        },
+        {
+          "runtimeId": "onnx-dml",
+          "required": false,
+          "minVersion": "1.24.3",
+          "purpose": "原生 DirectML 超分推理"
         }
       ]
     },
