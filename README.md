@@ -10,7 +10,7 @@ Download `THE SHADOW Manager` installer from [Releases](https://github.com/Angle
 
 ## Included Public Apps
 
-- **ShadowEncoder** `v2.2.9`
+- **ShadowEncoder** [`v2.3.0`](https://github.com/AngleNaris/ShadowEncoder/releases/tag/v2.3.0) — Install managed FFmpeg 9.0.0 first. AI features also require ONNX Runtime DirectML 1.24.3.
 - **Vigil** `v1.1.1`
 - **ShadowTick** `v1.1.1`
 - **ShadowBuster** `v1.6.18`
