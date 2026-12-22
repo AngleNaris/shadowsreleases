@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "sequence": 39,
+  "sequence": 40,
   "channel": "stable",
-  "generatedAt": "2026-12-22T07:28:57.681837700+00:00",
-  "expiresAt": "2027-12-22T07:28:57.681837700+00:00",
+  "generatedAt": "2026-12-22T07:35:36.242190100+00:00",
+  "expiresAt": "2027-12-22T07:35:36.242190100+00:00",
   "minManagerVersion": "0.2.1",
   "manager": {
     "version": "0.2.8",
@@ -22,8 +22,8 @@
       "accentColor": "#b58ad8",
       "iconKey": "shadowencoder",
       "integrationMode": "modular",
-      "version": "2.3.0",
-      "releaseNotes": "请先在 Manager 的运行环境安装 FFmpeg 9。新增超分、抠图、透明导出与工作流支持，自动合并旧预设。AI 功能需安装 ONNX Runtime DirectML 1.24.3。五款 CUDA 模型暂未开放。",
+      "version": "2.3.1",
+      "releaseNotes": "环境状态与模型下载分开显示。FFmpeg、DirectML 和可选的 Encoder CUDA 由 THE SHADOW Manager 统一准备。五款 CUDA 超分模型需在 Manager 完成官方依赖配置后使用，模型代码和权重按需获取。HYPIR 限非商业使用。",
       "repoUrl": "https://github.com/AngleNaris/ShadowEncoder",
       "launch": {
         "packageId": "app",
@@ -43,16 +43,16 @@
         {
           "id": "app",
           "label": "主程序",
-          "version": "2.3.0",
+          "version": "2.3.1",
           "required": true,
           "arch": "x64",
-          "unpackedSize": 132863208,
-          "archiveSha256": "06563214418def02fd5f8c7dadc4898c46f9d475e541c7dccad270542298f61e",
+          "unpackedSize": 132793181,
+          "archiveSha256": "32618db3f89d3d8662ee88c42b2044d39bd1c3bb260840b04e0d3013e3c86591",
           "parts": [
             {
-              "url": "https://github.com/AngleNaris/ShadowEncoder/releases/download/v2.3.0/shadowencoder-2.3.0-windows-x64-app.zip",
-              "size": 64538533,
-              "sha256": "06563214418def02fd5f8c7dadc4898c46f9d475e541c7dccad270542298f61e"
+              "url": "https://github.com/AngleNaris/ShadowEncoder/releases/download/v2.3.1/shadowencoder-2.3.1-windows-x64-app.zip",
+              "size": 64516449,
+              "sha256": "32618db3f89d3d8662ee88c42b2044d39bd1c3bb260840b04e0d3013e3c86591"
             }
           ]
         }
@@ -69,6 +69,12 @@
           "required": false,
           "minVersion": "1.24.3",
           "purpose": "原生 DirectML 超分推理"
+        },
+        {
+          "runtimeId": "encoder-cuda",
+          "required": false,
+          "minVersion": "1.0.0",
+          "purpose": "五款 CUDA 超分模型专用 Python 3.13 与 PyTorch 2.11.0+cu128"
         }
       ]
     },
