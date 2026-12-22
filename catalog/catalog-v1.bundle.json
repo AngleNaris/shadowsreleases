@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "catalog": {
     "schemaVersion": 1,
-    "sequence": 38,
+    "sequence": 39,
     "channel": "stable",
-    "generatedAt": "2026-12-22T03:40:37.148271100+00:00",
-    "expiresAt": "2027-12-22T03:40:37.148271100+00:00",
+    "generatedAt": "2026-12-22T07:28:57.681837700+00:00",
+    "expiresAt": "2027-12-22T07:28:57.681837700+00:00",
     "minManagerVersion": "0.2.1",
     "manager": {
-      "version": "0.2.7",
-      "releaseNotes": "- 下载失败时显示正在下载的内容、可能原因、处理建议和诊断码。应用、技能、运行环境、目录刷新和 Manager 自更新共用这套提示。\n- 改进 FFmpeg 和原生 ONNX DirectML 的版本与入口校验，保留兼容的本机环境。\n- 新增 ShadowEncoder 专用 CUDA 环境的识别、安装、校验和修复支持。专用运行时只提供 Python、PyTorch 和分层依赖，模型实现与权重由用户在 Encoder 中按需下载。本次更新不会自动下载 CUDA 环境。",
-      "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.7/THE.SHADOW.Manager_0.2.7_x64-setup.exe",
-      "installerSize": 7848764,
-      "installerSha256": "10c75525b244ab12b0f257d57cfe2b31a59c7af6b9a58ec7c1e38a4f04c61536",
+      "version": "0.2.8",
+      "releaseNotes": "- 安装、升级和修复应用时同步准备声明的运行环境，自动补齐必需依赖，DirectML 可用时一并安装。可选项失败会提示影响和重试方式。\n- Encoder CUDA 1.0.0 改用受信本机配方。用户同意后从官方源下载并校验 Python、PyTorch 和分层依赖，可单独选择 ReCaVSR 所需的 Triton。保留缓存、许可记录和失败回退。\n- 保留已有 gpu-pytorch 本机绑定。签发流程校验 Manager 版本和配方，禁止通过运行时 ZIP 分发 Encoder CUDA。",
+      "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.8/THE.SHADOW.Manager_0.2.8_x64-setup.exe",
+      "installerSize": 8067423,
+      "installerSha256": "b41f284fafbe759b02db6269e4bc1e8c23fb4548de582361867d36292331e0ff",
       "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
     },
     "products": [
@@ -638,5 +638,5 @@
       }
     ]
   },
-  "signature": "xLvd0xAhPA0sQkZDZyDVhBRQoUxD8tfTj4VHWxuQML41cQNxrOCGMgCfHZ8R8DlC24AvzJWWEj9O12LyUzoKAg=="
+  "signature": "NdaxR3E3Wm2vM+TUdmTsZeC406VradCpxhPCTmaOsErXpTMPgRMyofrrRAKWh+96QZNaxGC0CGs0ClQSZC5WCQ=="
 }
