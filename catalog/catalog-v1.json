@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "sequence": 37,
+  "sequence": 38,
   "channel": "stable",
-  "generatedAt": "2026-12-19T15:35:29.875938500+00:00",
-  "expiresAt": "2027-12-19T15:35:29.875938500+00:00",
+  "generatedAt": "2026-12-22T03:40:37.148271100+00:00",
+  "expiresAt": "2027-12-22T03:40:37.148271100+00:00",
   "minManagerVersion": "0.2.1",
   "manager": {
-    "version": "0.2.6",
-    "releaseNotes": "- 新增自动更新、只检查、手动三种模式，可分别开启已装应用、技能和 Manager 自身的更新。默认自动更新，启动时和每 4 小时检查。\n- 运行中的应用关闭后再切换。技能保留本地修改。Manager 在后台下载并校验安装程序，提示重启后完成升级。\n- 新增 shadow-manager config auto-update 和 self-update --prepare。加强安装事务恢复与跨客户端状态同步，修复单行标题和溢出渐隐。",
-    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.6/THE.SHADOW.Manager_0.2.6_x64-setup.exe",
-    "installerSize": 7886198,
-    "installerSha256": "5cee7d766727755fe782dc9560e9f298af7207432521294c348d8e440701d490",
+    "version": "0.2.7",
+    "releaseNotes": "- 下载失败时显示正在下载的内容、可能原因、处理建议和诊断码。应用、技能、运行环境、目录刷新和 Manager 自更新共用这套提示。\n- 改进 FFmpeg 和原生 ONNX DirectML 的版本与入口校验，保留兼容的本机环境。\n- 新增 ShadowEncoder 专用 CUDA 环境的识别、安装、校验和修复支持。专用运行时只提供 Python、PyTorch 和分层依赖，模型实现与权重由用户在 Encoder 中按需下载。本次更新不会自动下载 CUDA 环境。",
+    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.7/THE.SHADOW.Manager_0.2.7_x64-setup.exe",
+    "installerSize": 7848764,
+    "installerSha256": "10c75525b244ab12b0f257d57cfe2b31a59c7af6b9a58ec7c1e38a4f04c61536",
     "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
   },
   "products": [
