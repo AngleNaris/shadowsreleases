@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "catalog": {
     "schemaVersion": 1,
-    "sequence": 42,
+    "sequence": 43,
     "channel": "stable",
-    "generatedAt": "2026-12-23T01:49:14.464907500+00:00",
-    "expiresAt": "2027-12-23T01:49:14.464907500+00:00",
+    "generatedAt": "2026-12-23T08:54:10.614290100+00:00",
+    "expiresAt": "2027-12-23T08:54:10.614290100+00:00",
     "minManagerVersion": "0.2.1",
     "manager": {
-      "version": "0.2.9",
-      "releaseNotes": "- 应用、技能和运行环境的简介改为简短的用途说明。版本变化和技术细节保留在发行说明中。\n- 切换详情、回到窗口或保持前台时，Manager 会检查已签名的最新简介，更新后直接显示，无需重启。\n- 离线时保留上次验证过的简介。更新失败或签名不符时继续显示原有内容。",
-      "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.9/THE.SHADOW.Manager_0.2.9_x64-setup.exe",
-      "installerSize": 8899168,
-      "installerSha256": "8066215412b137ff57d7b7483dd2ec887d33894dfca01e57de0d9d1f94a639ee",
+      "version": "0.2.10",
+      "releaseNotes": "- ShadowEncoder 可在线下载 Audiobox PQ，自动准备 FFmpeg 和 ONNX DirectML，支持离线导入与缓存修复。DOVER++ 仅从原作者下载，非商业使用须单独确认。\n- 共享环境页只列多应用依赖。应用详情可单独管理专用环境，安装时按设备准备所需组件。\n- GPU PyTorch 和 Encoder CUDA 按许可从官方源在本机装配。模型与环境独立于应用更新。Encoder 2.3.1 不包含新评测界面。",
+      "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.10/THE.SHADOW.Manager_0.2.10_x64-setup.exe",
+      "installerSize": 9013079,
+      "installerSha256": "5607dbefb41d27c64730f8348456e4dee1e52232cd78f867c133935ef535205f",
       "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
     },
     "products": [
@@ -644,5 +644,5 @@
       }
     ]
   },
-  "signature": "/Z4+avEYBT6he298BBB398lJAsPLBap6mEITuvabQ9uOmvpL4c8CmoJph/dt8c+LghJECL/vlvP6lVfnOclaDw=="
+  "signature": "87A+1Dir30tOZxaYGkbqWFuKnahg5LMXDsEwy9+O+aNut4nEpwP11NarG70zZnNEpMmDhoeHoagR7QKM+LBpBw=="
 }
