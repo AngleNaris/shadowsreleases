@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "catalog": {
     "schemaVersion": 1,
-    "sequence": 44,
+    "sequence": 45,
     "channel": "stable",
-    "generatedAt": "2026-12-23T14:39:16.927579600+00:00",
-    "expiresAt": "2027-12-23T14:39:16.927579600+00:00",
+    "generatedAt": "2026-12-23T14:50:03.623605600+00:00",
+    "expiresAt": "2027-12-23T14:50:03.623605600+00:00",
     "minManagerVersion": "0.2.1",
     "manager": {
       "version": "0.2.11",
@@ -24,7 +24,7 @@
         "accentColor": "#b58ad8",
         "iconKey": "shadowencoder",
         "integrationMode": "modular",
-        "version": "2.3.1",
+        "version": "2.3.2",
         "releaseNotes": "批量转换视频格式，裁出需要的片段，或把精彩画面做成 GIF。导出前可以预览效果并检查音轨。",
         "repoUrl": "https://github.com/AngleNaris/ShadowEncoder",
         "launch": {
@@ -45,16 +45,16 @@
           {
             "id": "app",
             "label": "主程序",
-            "version": "2.3.1",
+            "version": "2.3.2",
             "required": true,
             "arch": "x64",
-            "unpackedSize": 132793181,
-            "archiveSha256": "32618db3f89d3d8662ee88c42b2044d39bd1c3bb260840b04e0d3013e3c86591",
+            "unpackedSize": 133296516,
+            "archiveSha256": "3654b67c3a4b502c1ffe2a7c8ef78312e655bae87278439fdb3aa83e52b6d462",
             "parts": [
               {
-                "url": "https://github.com/AngleNaris/ShadowEncoder/releases/download/v2.3.1/shadowencoder-2.3.1-windows-x64-app.zip",
-                "size": 64516449,
-                "sha256": "32618db3f89d3d8662ee88c42b2044d39bd1c3bb260840b04e0d3013e3c86591"
+                "url": "https://github.com/AngleNaris/ShadowEncoder/releases/download/v2.3.2/shadowencoder-2.3.2-windows-x64-app.zip",
+                "size": 64712430,
+                "sha256": "3654b67c3a4b502c1ffe2a7c8ef78312e655bae87278439fdb3aa83e52b6d462"
               }
             ]
           }
@@ -70,7 +70,7 @@
             "runtimeId": "onnx-dml",
             "required": false,
             "minVersion": "1.24.3",
-            "purpose": "原生 DirectML 超分推理"
+            "purpose": "原生 DirectML 超分推理、Audiobox PQ 音质评测（ORT CPU）"
           },
           {
             "runtimeId": "encoder-cuda",
@@ -644,5 +644,5 @@
       }
     ]
   },
-  "signature": "kMGTUx3ifeVqF+qhyGkSEicwwbKihaO3/Cr9pwD+LUo0D3+XPUjsh4YTeC106egHdVQvyayCnu7FO8JHLLgfCg=="
+  "signature": "FmBrJjsCin0thnerkyKpOduNrI9xVOBuV199CVPjMaV1YaPkUo0IvumndT286aDJcke+QURXVV9uiuXsyxH1Bw=="
 }
