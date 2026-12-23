@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "catalog": {
     "schemaVersion": 1,
-    "sequence": 43,
+    "sequence": 44,
     "channel": "stable",
-    "generatedAt": "2026-12-23T08:54:10.614290100+00:00",
-    "expiresAt": "2027-12-23T08:54:10.614290100+00:00",
+    "generatedAt": "2026-12-23T14:39:16.927579600+00:00",
+    "expiresAt": "2027-12-23T14:39:16.927579600+00:00",
     "minManagerVersion": "0.2.1",
     "manager": {
-      "version": "0.2.10",
-      "releaseNotes": "- ShadowEncoder 可在线下载 Audiobox PQ，自动准备 FFmpeg 和 ONNX DirectML，支持离线导入与缓存修复。DOVER++ 仅从原作者下载，非商业使用须单独确认。\n- 共享环境页只列多应用依赖。应用详情可单独管理专用环境，安装时按设备准备所需组件。\n- GPU PyTorch 和 Encoder CUDA 按许可从官方源在本机装配。模型与环境独立于应用更新。Encoder 2.3.1 不包含新评测界面。",
-      "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.10/THE.SHADOW.Manager_0.2.10_x64-setup.exe",
-      "installerSize": 9013079,
-      "installerSha256": "5607dbefb41d27c64730f8348456e4dee1e52232cd78f867c133935ef535205f",
+      "version": "0.2.11",
+      "releaseNotes": "- 音画质量评测新增 DOVER++ Technical 独立工具，可选 CPU 或 NVIDIA CUDA 12.8，支持校验、修复、停用和撤销许可。仅限已确认许可的非商业评估，结果由用户手动导入 ShadowEncoder 2.3.2。\n- 共享运行环境安装遇到目录短时占用时会自动重试。替换失败时尝试恢复旧版本，保留恢复失败的备份位置。\n- 同步 ShadowEncoder 的 ONNX 用途说明，Audiobox PQ 音质评测使用 CPU。",
+      "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.11/THE.SHADOW.Manager_0.2.11_x64-setup.exe",
+      "installerSize": 9070009,
+      "installerSha256": "a397bd06f770c2663528e8ce4f4df5649d5b78bae29be47e8ee7f8f85d71d306",
       "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
     },
     "products": [
@@ -644,5 +644,5 @@
       }
     ]
   },
-  "signature": "87A+1Dir30tOZxaYGkbqWFuKnahg5LMXDsEwy9+O+aNut4nEpwP11NarG70zZnNEpMmDhoeHoagR7QKM+LBpBw=="
+  "signature": "kMGTUx3ifeVqF+qhyGkSEicwwbKihaO3/Cr9pwD+LUo0D3+XPUjsh4YTeC106egHdVQvyayCnu7FO8JHLLgfCg=="
 }
