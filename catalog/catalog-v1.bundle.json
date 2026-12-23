@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "catalog": {
     "schemaVersion": 1,
-    "sequence": 41,
+    "sequence": 42,
     "channel": "stable",
-    "generatedAt": "2026-12-23T01:36:39.862609100+00:00",
-    "expiresAt": "2027-12-23T01:36:39.862609100+00:00",
+    "generatedAt": "2026-12-23T01:49:14.464907500+00:00",
+    "expiresAt": "2027-12-23T01:49:14.464907500+00:00",
     "minManagerVersion": "0.2.1",
     "manager": {
-      "version": "0.2.8",
-      "releaseNotes": "- 安装、升级和修复应用时同步准备声明的运行环境，自动补齐必需依赖，DirectML 可用时一并安装。可选项失败会提示影响和重试方式。\n- Encoder CUDA 1.0.0 改用受信本机配方。用户同意后从官方源下载并校验 Python、PyTorch 和分层依赖，可单独选择 ReCaVSR 所需的 Triton。保留缓存、许可记录和失败回退。\n- 保留已有 gpu-pytorch 本机绑定。签发流程校验 Manager 版本和配方，禁止通过运行时 ZIP 分发 Encoder CUDA。",
-      "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.8/THE.SHADOW.Manager_0.2.8_x64-setup.exe",
-      "installerSize": 8067423,
-      "installerSha256": "b41f284fafbe759b02db6269e4bc1e8c23fb4548de582361867d36292331e0ff",
+      "version": "0.2.9",
+      "releaseNotes": "- 应用、技能和运行环境的简介改为简短的用途说明。版本变化和技术细节保留在发行说明中。\n- 切换详情、回到窗口或保持前台时，Manager 会检查已签名的最新简介，更新后直接显示，无需重启。\n- 离线时保留上次验证过的简介。更新失败或签名不符时继续显示原有内容。",
+      "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.9/THE.SHADOW.Manager_0.2.9_x64-setup.exe",
+      "installerSize": 8899168,
+      "installerSha256": "8066215412b137ff57d7b7483dd2ec887d33894dfca01e57de0d9d1f94a639ee",
       "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
     },
     "products": [
@@ -644,5 +644,5 @@
       }
     ]
   },
-  "signature": "M3VKAWKTIQPx4FNyuHJGuY2KDocS9nK8usJM0bLeDVjrYRLeWKGn32DGBJySJDQSFrDmqHp0qlJz01sgXRB7DQ=="
+  "signature": "/Z4+avEYBT6he298BBB398lJAsPLBap6mEITuvabQ9uOmvpL4c8CmoJph/dt8c+LghJECL/vlvP6lVfnOclaDw=="
 }
