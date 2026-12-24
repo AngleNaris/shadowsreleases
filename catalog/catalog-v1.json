@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "sequence": 46,
+  "sequence": 47,
   "channel": "stable",
-  "generatedAt": "2026-12-24T15:01:29.734434100+00:00",
-  "expiresAt": "2027-12-24T15:01:29.734434100+00:00",
+  "generatedAt": "2026-12-24T16:51:21.207485600+00:00",
+  "expiresAt": "2027-12-24T16:51:21.207485600+00:00",
   "minManagerVersion": "0.2.1",
   "manager": {
     "version": "0.2.12",
@@ -384,6 +384,76 @@
           ]
         }
       ]
+    },
+    {
+      "id": "shadowstar",
+      "displayName": "ShadowStar",
+      "tagline": "随音乐变化的舞台光影与歌词特效",
+      "category": "实时视觉 VJ",
+      "accentColor": "#60a5fa",
+      "iconKey": "shadowstar",
+      "integrationMode": "portable",
+      "version": "0.5.0",
+      "releaseNotes": "让舞台光影跟着音乐节拍变化，叠加动态歌词，录下演出并导出视频。",
+      "repoUrl": "https://github.com/AngleNaris/ShadowStar",
+      "launch": {
+        "packageId": "app",
+        "path": "app/ShadowStar.exe",
+        "workingDirectory": "app",
+        "args": [],
+        "envRefs": {}
+      },
+      "selfTest": {
+        "args": [
+          "--shadow-self-test",
+          "--json"
+        ],
+        "timeoutSeconds": 60
+      },
+      "packages": [
+        {
+          "id": "app",
+          "label": "主程序",
+          "version": "0.5.0",
+          "required": true,
+          "arch": "x64",
+          "unpackedSize": 494067444,
+          "archiveSha256": "bdef0f052eb38368716886a52a442e194183104730d458b1cc391e44f4fe58be",
+          "parts": [
+            {
+              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/app-shadowstar-v0.5.0/shadowstar-0.5.0-windows-x64-app.zip.enc",
+              "size": 293659119,
+              "sha256": "bdef0f052eb38368716886a52a442e194183104730d458b1cc391e44f4fe58be"
+            }
+          ],
+          "encryption": {
+            "algorithm": "aes-256-gcm-chunked-v1",
+            "keyId": "shadow-vault",
+            "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
+            "hideWhenLocked": true
+          }
+        }
+      ],
+      "runtimeDeps": [
+        {
+          "runtimeId": "ffmpeg",
+          "required": false,
+          "minVersion": "9.0.0",
+          "purpose": "演出录制与成片导出"
+        },
+        {
+          "runtimeId": "gpu-pytorch",
+          "required": false,
+          "minVersion": "2.11.0",
+          "purpose": "CUDA 模型推理"
+        }
+      ],
+      "encryption": {
+        "algorithm": "aes-256-gcm-chunked-v1",
+        "keyId": "shadow-vault",
+        "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
+        "hideWhenLocked": true
+      }
     }
   ],
   "skills": [
