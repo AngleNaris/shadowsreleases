@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "catalog": {
     "schemaVersion": 1,
-    "sequence": 45,
+    "sequence": 46,
     "channel": "stable",
-    "generatedAt": "2026-12-23T14:50:03.623605600+00:00",
-    "expiresAt": "2027-12-23T14:50:03.623605600+00:00",
+    "generatedAt": "2026-12-24T15:01:29.734434100+00:00",
+    "expiresAt": "2027-12-24T15:01:29.734434100+00:00",
     "minManagerVersion": "0.2.1",
     "manager": {
-      "version": "0.2.11",
-      "releaseNotes": "- 音画质量评测新增 DOVER++ Technical 独立工具，可选 CPU 或 NVIDIA CUDA 12.8，支持校验、修复、停用和撤销许可。仅限已确认许可的非商业评估，结果由用户手动导入 ShadowEncoder 2.3.2。\n- 共享运行环境安装遇到目录短时占用时会自动重试。替换失败时尝试恢复旧版本，保留恢复失败的备份位置。\n- 同步 ShadowEncoder 的 ONNX 用途说明，Audiobox PQ 音质评测使用 CPU。",
-      "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.11/THE.SHADOW.Manager_0.2.11_x64-setup.exe",
-      "installerSize": 9070009,
-      "installerSha256": "a397bd06f770c2663528e8ce4f4df5649d5b78bae29be47e8ee7f8f85d71d306",
+      "version": "0.2.12",
+      "releaseNotes": "- 应用和运行环境共用 Encoder 样式的许可弹窗。可一键同意所选依赖的许可并继续，也可取消。多个请求依次显示。\n- 修复并行下载时任务随进度频繁换位、页面闪烁的问题。\n- 修复扫描期间点击下载 CUDA 没有响应的问题，补充准备进度和失败提示。",
+      "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.12/THE.SHADOW.Manager_0.2.12_x64-setup.exe",
+      "installerSize": 9061251,
+      "installerSha256": "8ac5bb5e493e02b6fd3f1511b8a6ad9a61384cb29a136badd51cc67c4657c1fd",
       "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
     },
     "products": [
@@ -644,5 +644,5 @@
       }
     ]
   },
-  "signature": "FmBrJjsCin0thnerkyKpOduNrI9xVOBuV199CVPjMaV1YaPkUo0IvumndT286aDJcke+QURXVV9uiuXsyxH1Bw=="
+  "signature": "krcLFTgScftp5wM+Tw4povKMduIlLsXPcZUzbSCnpEeVaA4heXiYMismNoULW2bs6v2cXiGWnEmUcY+Ttzz7Ag=="
 }
