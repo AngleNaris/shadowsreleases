@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "sequence": 47,
+  "sequence": 48,
   "channel": "stable",
-  "generatedAt": "2026-12-24T16:51:21.207485600+00:00",
-  "expiresAt": "2027-12-24T16:51:21.207485600+00:00",
+  "generatedAt": "2026-12-25T04:31:25.228014200+00:00",
+  "expiresAt": "2027-12-25T04:31:25.228014200+00:00",
   "minManagerVersion": "0.2.1",
   "manager": {
-    "version": "0.2.12",
-    "releaseNotes": "- 应用和运行环境共用 Encoder 样式的许可弹窗。可一键同意所选依赖的许可并继续，也可取消。多个请求依次显示。\n- 修复并行下载时任务随进度频繁换位、页面闪烁的问题。\n- 修复扫描期间点击下载 CUDA 没有响应的问题，补充准备进度和失败提示。",
-    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.12/THE.SHADOW.Manager_0.2.12_x64-setup.exe",
-    "installerSize": 9061251,
-    "installerSha256": "8ac5bb5e493e02b6fd3f1511b8a6ad9a61384cb29a136badd51cc67c4657c1fd",
+    "version": "0.2.13",
+    "releaseNotes": "- 同一应用的正式版和测试版可以同屏选择，无需切换渠道。测试版在应用名称后直接标注 BETA。\n- 应用列表统一隐藏版本号。选择应用后，可在主舞台和详情中查看版本。\n- 两份官方目录并行获取、分别验签。测试版目录缺失或过期时，仍可正常使用正式版。\n- 在开始下载前统一确认所选环境的许可，支持取消和失败重试。改进并行下载时的按钮稳定性。\n- Manager 负责准备运行环境，音画评测模型交由 ShadowEncoder 管理。已有模型文件保留在本机，供后续迁移。",
+    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.13/THE.SHADOW.Manager_0.2.13_x64-setup.exe",
+    "installerSize": 9125968,
+    "installerSha256": "efa94f060aad777dadfe8e45c1d168d7e3499a77adacb29b17ece602551d5749",
     "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
   },
   "products": [
