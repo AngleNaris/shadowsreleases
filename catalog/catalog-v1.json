@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "sequence": 48,
+  "sequence": 49,
   "channel": "stable",
-  "generatedAt": "2026-12-25T04:31:25.228014200+00:00",
-  "expiresAt": "2027-12-25T04:31:25.228014200+00:00",
+  "generatedAt": "2026-12-26T08:17:30.889200300+00:00",
+  "expiresAt": "2027-12-26T08:17:30.889200300+00:00",
   "minManagerVersion": "0.2.1",
   "manager": {
-    "version": "0.2.13",
-    "releaseNotes": "- 同一应用的正式版和测试版可以同屏选择，无需切换渠道。测试版在应用名称后直接标注 BETA。\n- 应用列表统一隐藏版本号。选择应用后，可在主舞台和详情中查看版本。\n- 两份官方目录并行获取、分别验签。测试版目录缺失或过期时，仍可正常使用正式版。\n- 在开始下载前统一确认所选环境的许可，支持取消和失败重试。改进并行下载时的按钮稳定性。\n- Manager 负责准备运行环境，音画评测模型交由 ShadowEncoder 管理。已有模型文件保留在本机，供后续迁移。",
-    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.13/THE.SHADOW.Manager_0.2.13_x64-setup.exe",
-    "installerSize": 9125968,
-    "installerSha256": "efa94f060aad777dadfe8e45c1d168d7e3499a77adacb29b17ece602551d5749",
+    "version": "0.2.14",
+    "releaseNotes": "- 修复应用、技能和运行环境切换筛选项时的闪烁、滚动条抖动和内容位移。筛选结果为空时保留详情和筛选栏。\n- 对齐筛选按钮、数量和环境链接，修复鼠标悬停时选中样式短暂消失的问题。\n- 移除 ShadowEncoder 详情中重复的旧模型迁移提示，已有模型文件不受影响。\n- 更新 ShadowSpark 图标，加入三折魔法卷轴动画，支持系统的减少动态效果设置。",
+    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.14/THE.SHADOW.Manager_0.2.14_x64-setup.exe",
+    "installerSize": 9131543,
+    "installerSha256": "df53e10df721b980bb4a6976fd6d7b3135a6df7d8a9359771d3d949beabc8044",
     "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
   },
   "products": [
