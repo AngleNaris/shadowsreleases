@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "sequence": 51,
+  "sequence": 52,
   "channel": "stable",
-  "generatedAt": "2026-12-30T05:01:04.504879300+00:00",
-  "expiresAt": "2027-12-30T05:01:04.504879300+00:00",
+  "generatedAt": "2026-12-30T06:57:28.527237700+00:00",
+  "expiresAt": "2027-12-30T06:57:28.527237700+00:00",
   "minManagerVersion": "0.2.1",
   "manager": {
-    "version": "0.2.16",
-    "releaseNotes": "- 安装 KSM Beta 时优先使用共享环境，确认许可后自动补齐缺少的声音处理工具。已安装的用户可在技能页展开「运行环境」检查和修复。\n- 更新 KSM 的拟音与音效制作介绍，加入随声纹律动的共振音叉。开启系统的减弱动效选项后显示静态徽标。",
-    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.16/THE.SHADOW.Manager_0.2.16_x64-setup.exe",
-    "installerSize": 9320553,
-    "installerSha256": "80bc02232c91e28e6a1a8149be555a49b66ff712863770d106c6f2be4b841820",
+    "version": "0.2.17",
+    "releaseNotes": "- KSM 与应用详情共用运行环境栏，按用途显示共享和专用工具。多个客户端缺少同一组工具时，只提示一次。\n- 选中需要修复的客户端，即可在技能页修复运行环境。修复中断时会保留进度并显示原因，可直接重试。",
+    "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.17/THE.SHADOW.Manager_0.2.17_x64-setup.exe",
+    "installerSize": 9322846,
+    "installerSha256": "b71e8bd479548c18b5f468e57018a54f11035cb067c17646aad0538aa5c0dea4",
     "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
   },
   "products": [
