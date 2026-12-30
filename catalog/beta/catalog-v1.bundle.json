@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "catalog": {
     "schemaVersion": 1,
-    "sequence": 49,
+    "sequence": 50,
     "channel": "beta",
-    "generatedAt": "2026-12-25T05:39:45.456823400+00:00",
-    "expiresAt": "2027-12-25T05:39:45.456823400+00:00",
+    "generatedAt": "2026-12-30T01:49:11.077527900+00:00",
+    "expiresAt": "2027-12-30T01:49:11.077527900+00:00",
     "minManagerVersion": "0.2.1",
     "manager": {
       "version": "0.2.13",
@@ -629,6 +629,27 @@
             "sha256": "bb2e961db6ab6f7f8d29fecd148bbf7760e109923da9aac6b30f2a60734fa995"
           }
         ]
+      },
+      {
+        "id": "ksm",
+        "code": "KSM",
+        "dirName": "kasidia-sfx-master",
+        "displayName": "Kasidia's SFX Master",
+        "tagline": "在本机为视频拟音、对齐和混合音效",
+        "category": "音效制作",
+        "accentColor": "#94d8cd",
+        "version": "0.1.0-beta.1",
+        "description": "本地拟音与音效后期工具，仅含技能，模型另备。请准备 Node.js、FFmpeg 和 ffprobe，按需准备 Python、NumPy 和 SciPy，Manager 不会自动安装依赖。安装后按技能说明运行 probe 自检。",
+        "repoUrl": "https://github.com/AngleNaris/KSM",
+        "unpackedSize": 251611,
+        "archiveSha256": "3ab1307e689e8280cb5a01401abe14a8be4607eec86257db5dc18d6e6a0d0f70",
+        "parts": [
+          {
+            "url": "https://github.com/AngleNaris/KSM/releases/download/v0.1.0-beta.1/ksm-0.1.0-beta.1-windows-x64-skill.zip",
+            "size": 107494,
+            "sha256": "3ab1307e689e8280cb5a01401abe14a8be4607eec86257db5dc18d6e6a0d0f70"
+          }
+        ]
       }
     ],
     "runtimes": [
@@ -714,5 +735,5 @@
       }
     ]
   },
-  "signature": "pnFNWdZQh2wjzMj/2XLn7t2gXg2yMSxxWeW5esLgBYEaHUc75mOQIU3ZsSJZYlHXrE/8IO2bwGLyhOi/VAY2Bg=="
+  "signature": "Ydh9elqhAJfXp1OqZK4Z6xzIo8kBleI0EI4d9P9p/Tz5Owi0JuW+alZTro/2nJ85Gl+dI+s9XWyW0rfnaCEaBA=="
 }
