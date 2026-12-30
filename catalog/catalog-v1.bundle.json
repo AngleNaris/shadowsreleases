@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "catalog": {
     "schemaVersion": 1,
-    "sequence": 49,
+    "sequence": 50,
     "channel": "stable",
-    "generatedAt": "2026-12-26T08:17:30.889200300+00:00",
-    "expiresAt": "2027-12-26T08:17:30.889200300+00:00",
+    "generatedAt": "2026-12-30T02:09:14.919929500+00:00",
+    "expiresAt": "2027-12-30T02:09:14.919929500+00:00",
     "minManagerVersion": "0.2.1",
     "manager": {
-      "version": "0.2.14",
-      "releaseNotes": "- 修复应用、技能和运行环境切换筛选项时的闪烁、滚动条抖动和内容位移。筛选结果为空时保留详情和筛选栏。\n- 对齐筛选按钮、数量和环境链接，修复鼠标悬停时选中样式短暂消失的问题。\n- 移除 ShadowEncoder 详情中重复的旧模型迁移提示，已有模型文件不受影响。\n- 更新 ShadowSpark 图标，加入三折魔法卷轴动画，支持系统的减少动态效果设置。",
-      "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.14/THE.SHADOW.Manager_0.2.14_x64-setup.exe",
-      "installerSize": 9131543,
-      "installerSha256": "df53e10df721b980bb4a6976fd6d7b3135a6df7d8a9359771d3d949beabc8044",
+      "version": "0.2.15",
+      "releaseNotes": "- 技能页同时显示正式版和带 BETA 标记的测试版。按客户端分别安装、更新和卸载，避免跨频道覆盖。\n- 支持从 Windows x64 Beta 目录安装 KSM。安装包只含技能，外部依赖请按技能说明准备并用 probe 自检。\n- 支持在本机导入和移除按归档签发的离线授权。",
+      "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/manager-v0.2.15/THE.SHADOW.Manager_0.2.15_x64-setup.exe",
+      "installerSize": 9200286,
+      "installerSha256": "79a29e6920e6017024a4a081ad7cff5c7c52b33693a90aad5742b0431b07532d",
       "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
     },
     "products": [
@@ -714,5 +714,5 @@
       }
     ]
   },
-  "signature": "S0SEVR6+UOVyUjd799oDlIirFXGa8Sq+TT+gCIn/mgDPcI5OS6QnTMWEiSrAbKYnHwl23KWzuI8XNVlfbaaJDw=="
+  "signature": "Tby8FJzFhs1bg68ljywwxcQ4GLJ6zf8WTfuAmYO+Adqd3nFJUSREFIv1dgVaRbONEJmTtnH6KrJEg6B8MOYFAw=="
 }
