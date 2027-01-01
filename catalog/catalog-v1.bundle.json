@@ -1,8 +1,8 @@
 {
   "catalog": {
     "channel": "stable",
-    "expiresAt": "2027-12-30T06:57:28.527237700+00:00",
-    "generatedAt": "2026-12-30T06:57:28.527237700+00:00",
+    "expiresAt": "2028-01-01T03:41:07.986999+00:00",
+    "generatedAt": "2027-01-01T03:41:07.986999+00:00",
     "manager": {
       "installerSha256": "b71e8bd479548c18b5f468e57018a54f11035cb067c17646aad0538aa5c0dea4",
       "installerSize": 9322846,
@@ -538,7 +538,7 @@
       }
     ],
     "schemaVersion": 1,
-    "sequence": 52,
+    "sequence": 53,
     "skills": [
       {
         "accentColor": "#a98ce0",
@@ -692,7 +692,7 @@
       },
       {
         "accentColor": "#8ebed8",
-        "archiveSha256": "bb2e961db6ab6f7f8d29fecd148bbf7760e109923da9aac6b30f2a60734fa995",
+        "archiveSha256": "761ad05ded6a3a41b8459027f8e22aa631d27888703204bfff2189f34244ab30",
         "category": "工程协作",
         "code": "STC",
         "description": "从明确需求、制定计划，到验证成果和独立复审，让每项交付都有据可查。换人接手时，也能沿着已有决定继续推进。",
@@ -701,18 +701,18 @@
         "id": "starcode",
         "parts": [
           {
-            "sha256": "bb2e961db6ab6f7f8d29fecd148bbf7760e109923da9aac6b30f2a60734fa995",
-            "size": 46746168,
-            "url": "https://github.com/AngleNaris/starcode/releases/download/v0.6.14/starcode-0.6.14-windows-x64-skill.zip"
+            "sha256": "761ad05ded6a3a41b8459027f8e22aa631d27888703204bfff2189f34244ab30",
+            "size": 46869082,
+            "url": "https://github.com/AngleNaris/starcode/releases/download/v0.6.15/starcode-0.6.15-windows-x64-skill.zip"
           }
         ],
         "repoUrl": "https://github.com/AngleNaris/starcode",
         "tagline": "让工程任务从计划走到可验证的交付",
-        "unpackedSize": 122447723,
-        "version": "0.6.14"
+        "unpackedSize": 122956589,
+        "version": "0.6.15"
       }
     ]
   },
   "schemaVersion": 1,
-  "signature": "WscMWfLSxW22R6+v/qSciiK43Pujcganv5Oto6n7JArUMikPnPVEi3lEcjE/IOGB0Jl0XYpQkRn3G0qsg13HDw=="
+  "signature": "Jlg50/ouH7C71KMmeL/xHJ5NKSvjEs7a79KY5z66BZ15uRFjN66pgZDkGw+v8DFIj5Lh9MLniwmLM/vtH6pRDQ=="
 }
