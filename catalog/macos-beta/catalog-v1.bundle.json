@@ -1,394 +1,415 @@
 {
-  "schemaVersion": 1,
   "catalog": {
-    "schemaVersion": 1,
-    "sequence": 26,
     "channel": "macos-beta",
-    "generatedAt": "2026-12-23T01:36:40.082896800+00:00",
-    "expiresAt": "2027-12-23T01:36:40.082896800+00:00",
+    "expiresAt": "2028-01-02T03:27:39.621760+00:00",
+    "generatedAt": "2027-01-02T03:27:39.621760+00:00",
     "minManagerVersion": "0.2.2",
-    "products": [],
     "platforms": {
       "darwin-arm64": {
+        "manager": {
+          "installerSha256": "1b93a7995617155ab76c300c1b93c978428c2b7502b7dc6ae97e71e867d20d04",
+          "installerSize": 14183087,
+          "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadow-manager-0.2.2-darwin-arm64-app.zip",
+          "releaseNotes": "Apple Silicon（darwin-arm64）公开 Beta，采用 ad-hoc 自签名，未获 Apple 公证。首次打开前核对 ZIP 的 SHA-256，解压后在 payload/ 中找到应用并用 codesign --verify --deep --strict 核验。如果只是未公证提示，可在「系统设置 → 隐私与安全性」为该应用选择「仍要打开」。遇到签名错误、损坏或恶意软件警告请停止。完整说明：https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/RELEASE_NOTES_MACOS_BETA.md",
+          "repoUrl": "https://github.com/AngleNaris/shadowsreleases",
+          "version": "0.2.2"
+        },
         "products": [
           {
-            "id": "shadowencoder",
-            "displayName": "ShadowEncoder",
-            "tagline": "视频转码、片段裁剪与 GIF 制作",
-            "category": "影音后期",
             "accentColor": "#b58ad8",
+            "category": "影音后期",
+            "displayName": "ShadowEncoder",
             "iconKey": "shadowencoder",
+            "id": "shadowencoder",
             "integrationMode": "modular",
-            "version": "2.2.9",
-            "releaseNotes": "批量转换视频格式，裁出需要的片段，或把精彩画面做成 GIF。导出前可以预览效果并检查音轨。",
-            "repoUrl": "https://github.com/AngleNaris/ShadowEncoder",
             "launch": {
+              "args": [],
+              "envRefs": {},
               "packageId": "app",
               "path": "ShadowEncoder.app/Contents/MacOS/shadowencoder",
-              "workingDirectory": "ShadowEncoder.app/Contents/MacOS",
-              "args": [],
-              "envRefs": {}
+              "workingDirectory": "ShadowEncoder.app/Contents/MacOS"
             },
-            "selfTest": null,
             "packages": [
               {
+                "arch": "darwin-arm64",
+                "archiveSha256": "5f2ee5b87573a7c6bf23fddf47a052cfd106d7310ae8d7a81f7c17d220214ad8",
                 "id": "app",
                 "label": "macOS Apple Silicon Beta",
-                "version": "2.2.9",
-                "required": true,
-                "arch": "darwin-arm64",
-                "unpackedSize": 136077694,
-                "archiveSha256": "5f2ee5b87573a7c6bf23fddf47a052cfd106d7310ae8d7a81f7c17d220214ad8",
                 "parts": [
                   {
-                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowencoder-2.2.9-darwin-arm64-app.zip",
+                    "sha256": "5f2ee5b87573a7c6bf23fddf47a052cfd106d7310ae8d7a81f7c17d220214ad8",
                     "size": 136080970,
-                    "sha256": "5f2ee5b87573a7c6bf23fddf47a052cfd106d7310ae8d7a81f7c17d220214ad8"
+                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowencoder-2.2.9-darwin-arm64-app.zip"
                   }
-                ]
+                ],
+                "required": true,
+                "unpackedSize": 136077694,
+                "version": "2.2.9"
               }
-            ]
+            ],
+            "releaseNotes": "批量转换视频格式，裁出需要的片段，或把精彩画面做成 GIF。导出前可以预览效果并检查音轨。",
+            "repoUrl": "https://github.com/AngleNaris/ShadowEncoder",
+            "selfTest": null,
+            "tagline": "视频转码、片段裁剪与 GIF 制作",
+            "version": "2.2.9"
           },
           {
-            "id": "shadowtick",
-            "displayName": "ShadowTick",
-            "tagline": "歌词对齐与逐字字幕制作",
-            "category": "字幕打轴",
             "accentColor": "#20c2db",
+            "category": "字幕打轴",
+            "displayName": "ShadowTick",
             "iconKey": "shadowtick",
+            "id": "shadowtick",
             "integrationMode": "modular",
-            "version": "1.1.1",
-            "releaseNotes": "导入歌曲和歌词，自动对齐演唱时间。在波形上微调每个字的起止位置，再导出歌词或字幕。",
-            "repoUrl": "https://github.com/AngleNaris/ShadowTick",
             "launch": {
+              "args": [],
+              "envRefs": {},
               "packageId": "app",
               "path": "ShadowTick.app/Contents/MacOS/ShadowTick",
-              "workingDirectory": "ShadowTick.app/Contents/MacOS",
-              "args": [],
-              "envRefs": {}
+              "workingDirectory": "ShadowTick.app/Contents/MacOS"
             },
-            "selfTest": null,
             "packages": [
               {
+                "arch": "darwin-arm64",
+                "archiveSha256": "8f5ace885bacdacf949ffef0076608f85ab59cc5c6cf0273305147fc31f6b1c4",
                 "id": "app",
                 "label": "macOS Apple Silicon Beta",
-                "version": "1.1.1",
-                "required": true,
-                "arch": "darwin-arm64",
-                "unpackedSize": 377948848,
-                "archiveSha256": "8f5ace885bacdacf949ffef0076608f85ab59cc5c6cf0273305147fc31f6b1c4",
                 "parts": [
                   {
-                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowtick-1.1.1-darwin-arm64-app.zip",
+                    "sha256": "8f5ace885bacdacf949ffef0076608f85ab59cc5c6cf0273305147fc31f6b1c4",
                     "size": 195125637,
-                    "sha256": "8f5ace885bacdacf949ffef0076608f85ab59cc5c6cf0273305147fc31f6b1c4"
+                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowtick-1.1.1-darwin-arm64-app.zip"
                   }
-                ]
+                ],
+                "required": true,
+                "unpackedSize": 377948848,
+                "version": "1.1.1"
               }
-            ]
+            ],
+            "releaseNotes": "导入歌曲和歌词，自动对齐演唱时间。在波形上微调每个字的起止位置，再导出歌词或字幕。",
+            "repoUrl": "https://github.com/AngleNaris/ShadowTick",
+            "selfTest": null,
+            "tagline": "歌词对齐与逐字字幕制作",
+            "version": "1.1.1"
           },
           {
-            "id": "shadowbuster",
-            "displayName": "ShadowBuster",
-            "tagline": "音乐修复、分轨与母带处理",
-            "category": "音频处理",
             "accentColor": "#f59e0b",
+            "category": "音频处理",
+            "displayName": "ShadowBuster",
             "iconKey": "shadowbuster",
+            "id": "shadowbuster",
             "integrationMode": "portable",
-            "version": "1.6.20",
-            "releaseNotes": "改善音乐里发闷、刺耳的声音。你可以把人声、鼓和贝斯分开调整，再试听整首歌的效果。",
-            "repoUrl": "https://github.com/AngleNaris/ShadowBuster",
             "launch": {
+              "args": [],
+              "envRefs": {},
               "packageId": "app",
               "path": "ShadowBuster.app/Contents/MacOS/ShadowBuster",
-              "workingDirectory": "ShadowBuster.app/Contents/MacOS",
-              "args": [],
-              "envRefs": {}
+              "workingDirectory": "ShadowBuster.app/Contents/MacOS"
             },
-            "selfTest": null,
             "packages": [
               {
+                "arch": "darwin-arm64",
+                "archiveSha256": "76d6856a9c99c803ca48dd5486e496cfe5983ac46942d00be0c381a40485416f",
                 "id": "app",
                 "label": "macOS Apple Silicon Beta",
-                "version": "1.6.20",
-                "required": true,
-                "arch": "darwin-arm64",
-                "unpackedSize": 1952858202,
-                "archiveSha256": "76d6856a9c99c803ca48dd5486e496cfe5983ac46942d00be0c381a40485416f",
                 "parts": [
                   {
-                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowbuster-1.6.20-darwin-arm64-app.zip",
+                    "sha256": "76d6856a9c99c803ca48dd5486e496cfe5983ac46942d00be0c381a40485416f",
                     "size": 1015248993,
-                    "sha256": "76d6856a9c99c803ca48dd5486e496cfe5983ac46942d00be0c381a40485416f"
+                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowbuster-1.6.20-darwin-arm64-app.zip"
                   }
-                ]
+                ],
+                "required": true,
+                "unpackedSize": 1952858202,
+                "version": "1.6.20"
               }
-            ]
+            ],
+            "releaseNotes": "改善音乐里发闷、刺耳的声音。你可以把人声、鼓和贝斯分开调整，再试听整首歌的效果。",
+            "repoUrl": "https://github.com/AngleNaris/ShadowBuster",
+            "selfTest": null,
+            "tagline": "音乐修复、分轨与母带处理",
+            "version": "1.6.20"
           },
           {
-            "id": "shadowvox",
-            "displayName": "ShadowVox",
-            "tagline": "翻唱修音与人声混合",
-            "category": "人声修音",
             "accentColor": "#e867a3",
+            "category": "人声修音",
+            "displayName": "ShadowVox",
             "iconKey": "shadowvox",
+            "id": "shadowvox",
             "integrationMode": "portable",
-            "version": "9.7.1",
-            "releaseNotes": "用原唱作参考，调整翻唱中的音高和节奏，再把人声混入伴奏。录音留在本机，可以随时对比试听。",
-            "repoUrl": "https://github.com/AngleNaris/ShadowVox",
             "launch": {
+              "args": [],
+              "envRefs": {},
               "packageId": "app",
               "path": "ShadowVox.app/Contents/MacOS/ShadowVox",
-              "workingDirectory": "ShadowVox.app/Contents/MacOS",
-              "args": [],
-              "envRefs": {}
+              "workingDirectory": "ShadowVox.app/Contents/MacOS"
             },
-            "selfTest": null,
             "packages": [
               {
+                "arch": "darwin-arm64",
+                "archiveSha256": "e4292c40d6db00f1d0c02956183a082620e4af5e11593435f4896beb2e0d0c4c",
                 "id": "app",
                 "label": "macOS Apple Silicon Beta",
-                "version": "9.7.1",
-                "required": true,
-                "arch": "darwin-arm64",
-                "unpackedSize": 1958792350,
-                "archiveSha256": "e4292c40d6db00f1d0c02956183a082620e4af5e11593435f4896beb2e0d0c4c",
                 "parts": [
                   {
-                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowvox-9.7.1-darwin-arm64-app.zip",
+                    "sha256": "e4292c40d6db00f1d0c02956183a082620e4af5e11593435f4896beb2e0d0c4c",
                     "size": 1230466047,
-                    "sha256": "e4292c40d6db00f1d0c02956183a082620e4af5e11593435f4896beb2e0d0c4c"
+                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadowvox-9.7.1-darwin-arm64-app.zip"
                   }
-                ]
+                ],
+                "required": true,
+                "unpackedSize": 1958792350,
+                "version": "9.7.1"
               }
-            ]
+            ],
+            "releaseNotes": "用原唱作参考，调整翻唱中的音高和节奏，再把人声混入伴奏。录音留在本机，可以随时对比试听。",
+            "repoUrl": "https://github.com/AngleNaris/ShadowVox",
+            "selfTest": null,
+            "tagline": "翻唱修音与人声混合",
+            "version": "9.7.1"
           },
           {
-            "id": "shadow-manager",
-            "displayName": "THE SHADOW Manager",
-            "tagline": "统一管理暗影系列应用、技能和运行环境",
-            "category": "工具",
             "accentColor": "#d3b47d",
+            "category": "工具",
+            "displayName": "THE SHADOW Manager",
             "iconKey": "shadow-manager",
+            "id": "shadow-manager",
             "integrationMode": "modular",
-            "version": "0.2.2",
-            "releaseNotes": "在一个地方安装、更新和修复暗影系列应用，管理技能与共享运行环境。",
-            "repoUrl": "https://github.com/AngleNaris/ShadowManager",
             "launch": {
+              "args": [],
+              "envRefs": {},
               "packageId": "app",
               "path": "THE SHADOW Manager.app/Contents/MacOS/shadowstarter",
-              "workingDirectory": "THE SHADOW Manager.app/Contents/MacOS",
-              "args": [],
-              "envRefs": {}
+              "workingDirectory": "THE SHADOW Manager.app/Contents/MacOS"
             },
-            "selfTest": null,
             "packages": [
               {
+                "arch": "darwin-arm64",
+                "archiveSha256": "1b93a7995617155ab76c300c1b93c978428c2b7502b7dc6ae97e71e867d20d04",
                 "id": "app",
                 "label": "macOS Apple Silicon Beta",
-                "version": "0.2.2",
-                "required": true,
-                "arch": "darwin-arm64",
-                "unpackedSize": 32231373,
-                "archiveSha256": "1b93a7995617155ab76c300c1b93c978428c2b7502b7dc6ae97e71e867d20d04",
                 "parts": [
                   {
-                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadow-manager-0.2.2-darwin-arm64-app.zip",
+                    "sha256": "1b93a7995617155ab76c300c1b93c978428c2b7502b7dc6ae97e71e867d20d04",
                     "size": 14183087,
-                    "sha256": "1b93a7995617155ab76c300c1b93c978428c2b7502b7dc6ae97e71e867d20d04"
+                    "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadow-manager-0.2.2-darwin-arm64-app.zip"
                   }
-                ]
+                ],
+                "required": true,
+                "unpackedSize": 32231373,
+                "version": "0.2.2"
               }
-            ]
+            ],
+            "releaseNotes": "在一个地方安装、更新和修复暗影系列应用，管理技能与共享运行环境。",
+            "repoUrl": "https://github.com/AngleNaris/ShadowManager",
+            "selfTest": null,
+            "tagline": "统一管理暗影系列应用、技能和运行环境",
+            "version": "0.2.2"
           }
         ],
         "skills": [
           {
-            "id": "starcode",
+            "accentColor": "#8ebed8",
+            "archiveSha256": "1f501d442e61f73299b32737820051e25871e79166682cb56adc959e9a1d6518",
+            "category": "工程协作",
             "code": "STC",
+            "description": "从明确需求、制定计划，到验证成果和独立复审，让每项交付都有据可查。换人接手时，也能沿着已有决定继续推进。",
             "dirName": "starcode",
             "displayName": "Starcode",
-            "tagline": "让工程任务从计划走到可验证的交付",
-            "category": "工程协作",
-            "accentColor": "#8ebed8",
-            "version": "0.6.12",
-            "description": "从明确需求、制定计划，到验证成果和独立复审，让每项交付都有据可查。换人接手时，也能沿着已有决定继续推进。",
-            "repoUrl": "https://github.com/AngleNaris/Starcode",
-            "unpackedSize": 146690188,
-            "archiveSha256": "1f501d442e61f73299b32737820051e25871e79166682cb56adc959e9a1d6518",
+            "id": "starcode",
             "parts": [
               {
-                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/skill-stc-0.6.12-darwin-arm64-skill.zip",
+                "sha256": "1f501d442e61f73299b32737820051e25871e79166682cb56adc959e9a1d6518",
                 "size": 49948113,
-                "sha256": "1f501d442e61f73299b32737820051e25871e79166682cb56adc959e9a1d6518"
-              }
-            ]
-          },
-          {
-            "id": "kal",
-            "code": "KAL",
-            "dirName": "kasidia-animation-law",
-            "displayName": "Kasidia's Animation Law",
-            "tagline": "立绘拆分与角色动效制作",
-            "category": "2.5D 动效",
-            "accentColor": "#4cc5d8",
-            "version": "3.0.1",
-            "description": "把静态立绘或分层 PSD 做成会眨眼、跟随视线、发丝随动作摆动的 2.5D 角色。",
-            "repoUrl": "https://github.com/AngleNaris/KAL",
-            "unpackedSize": 177840615,
-            "archiveSha256": "6de6e29465bfa152be57a6b6f528fd13cd73b5a27973c5e6824ae98f7da81535",
-            "parts": [
-              {
-                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/skill-kal-3.0.1-darwin-arm64-skill.zip.enc",
-                "size": 58012463,
-                "sha256": "6de6e29465bfa152be57a6b6f528fd13cd73b5a27973c5e6824ae98f7da81535"
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/skill-stc-0.6.12-darwin-arm64-skill.zip"
               }
             ],
+            "repoUrl": "https://github.com/AngleNaris/Starcode",
+            "tagline": "让工程任务从计划走到可验证的交付",
+            "unpackedSize": 146690188,
+            "version": "0.6.12"
+          },
+          {
+            "accentColor": "#4cc5d8",
+            "archiveSha256": "6de6e29465bfa152be57a6b6f528fd13cd73b5a27973c5e6824ae98f7da81535",
+            "category": "2.5D 动效",
+            "code": "KAL",
+            "description": "把静态立绘或分层 PSD 做成会眨眼、跟随视线、发丝随动作摆动的 2.5D 角色。",
+            "dirName": "kasidia-animation-law",
+            "displayName": "Kasidia's Animation Law",
             "encryption": {
               "algorithm": "aes-256-gcm-chunked-v1",
-              "keyId": "shadow-vault",
+              "hideWhenLocked": true,
               "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
-              "hideWhenLocked": true
-            }
+              "keyId": "shadow-vault"
+            },
+            "id": "kal",
+            "parts": [
+              {
+                "sha256": "6de6e29465bfa152be57a6b6f528fd13cd73b5a27973c5e6824ae98f7da81535",
+                "size": 58012463,
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/skill-kal-3.0.1-darwin-arm64-skill.zip.enc"
+              }
+            ],
+            "repoUrl": "https://github.com/AngleNaris/KAL",
+            "tagline": "立绘拆分与角色动效制作",
+            "unpackedSize": 177840615,
+            "version": "3.0.1"
           }
-        ],
-        "manager": {
-          "version": "0.2.2",
-          "releaseNotes": "Apple Silicon（darwin-arm64）公开 Beta，采用 ad-hoc 自签名，未获 Apple 公证。首次打开前核对 ZIP 的 SHA-256，解压后在 payload/ 中找到应用并用 codesign --verify --deep --strict 核验。如果只是未公证提示，可在「系统设置 → 隐私与安全性」为该应用选择「仍要打开」。遇到签名错误、损坏或恶意软件警告请停止。完整说明：https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/RELEASE_NOTES_MACOS_BETA.md",
-          "installerUrl": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-beta-wave5-arm64/shadow-manager-0.2.2-darwin-arm64-app.zip",
-          "installerSize": 14183087,
-          "installerSha256": "1b93a7995617155ab76c300c1b93c978428c2b7502b7dc6ae97e71e867d20d04",
-          "repoUrl": "https://github.com/AngleNaris/shadowsreleases"
-        }
+        ]
       },
       "universal": {
         "skills": [
           {
-            "id": "ksl",
-            "code": "KSL",
-            "dirName": "kasidia-skills-law",
-            "displayName": "Kasidia's Skills Law",
-            "tagline": "把重复工作整理成自带工具、自动检查与复盘的技能",
-            "category": "技能制作",
-            "accentColor": "#5cc89a",
-            "version": "0.6.0",
-            "description": "把一套重复使用的工作方法整理成独立技能。收集适用的工具、明确操作步骤，并加入自动检查和复盘，让同一套方法在后续任务中可以直接复用。",
-            "repoUrl": "https://github.com/AngleNaris/KSL",
-            "unpackedSize": 111023,
-            "archiveSha256": "b49a50b209cc38ef5d82d222402f3c461b46aac44f8c50388bb7c7e7775eae1a",
-            "parts": [
-              {
-                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/skill-ksl-0.6.0-windows-x64-skill.zip",
-                "size": 68190,
-                "sha256": "b49a50b209cc38ef5d82d222402f3c461b46aac44f8c50388bb7c7e7775eae1a"
-              }
-            ]
-          },
-          {
-            "id": "kfl",
+            "accentColor": "#a98ce0",
+            "archiveSha256": "cbabb0f17640ebc4dd7794619fb56bb4ec9a964ee00a3f100ceeef8c1934c5c7",
+            "category": "前端设计",
             "code": "KFL",
+            "description": "帮助 AI 延续现有界面的配色、布局与交互习惯，通过截图检查网页和桌面应用的显示效果。",
             "dirName": "kasidia-frontend-law",
             "displayName": "Kasidia's Frontend Law",
-            "tagline": "界面设计与视觉检查",
-            "category": "前端设计",
-            "accentColor": "#a98ce0",
-            "version": "2.1.1",
-            "description": "帮助 AI 延续现有界面的配色、布局与交互习惯，通过截图检查网页和桌面应用的显示效果。",
-            "repoUrl": "https://github.com/AngleNaris/KFL",
-            "unpackedSize": 14177034,
-            "archiveSha256": "aee5a0f6b7607e9ee48dd9a2ce6f788af1371c86d9ea5f7c23615043f76013be",
+            "id": "kfl",
             "parts": [
               {
-                "url": "https://github.com/AngleNaris/KFL/releases/download/v2.1.1/skill-kfl-2.1.1-windows-x64-skill.zip",
-                "size": 3434668,
-                "sha256": "aee5a0f6b7607e9ee48dd9a2ce6f788af1371c86d9ea5f7c23615043f76013be"
+                "sha256": "cbabb0f17640ebc4dd7794619fb56bb4ec9a964ee00a3f100ceeef8c1934c5c7",
+                "size": 3431654,
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-skills-27/skill-kfl-2.1.3-universal-skill.zip"
               }
-            ]
+            ],
+            "repoUrl": "https://github.com/AngleNaris/KFL",
+            "tagline": "界面设计与视觉检查",
+            "unpackedSize": 14171657,
+            "version": "2.1.3"
           },
           {
-            "id": "kcl",
+            "accentColor": "#d8b26a",
+            "archiveSha256": "f51e1ddca570985659e74cb2b342538efbdb00e24c4eb04abc35250e0a187359",
+            "category": "平面构成",
             "code": "KCL",
+            "description": "从构图、透视到笔触和材质，分步设计海报、主视觉与专题页，逐层检查画面细节。",
             "dirName": "kasidia-concept-law",
             "displayName": "Kasidia's Concept Law",
-            "tagline": "海报、主视觉与专题页设计",
-            "category": "平面构成",
-            "accentColor": "#d8b26a",
-            "version": "2.0.1",
-            "description": "从构图、透视到笔触和材质，分步设计海报、主视觉与专题页，逐层检查画面细节。",
-            "repoUrl": "https://github.com/AngleNaris/KCL",
-            "unpackedSize": 15209362,
-            "archiveSha256": "030992d8bbc446783e0afacd3d44e183d73b734788bf003ab4a2ceaccf577116",
-            "parts": [
-              {
-                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/skill-kcl-v2.0.1/skill-kcl-2.0.1-windows-x64-skill.zip.enc",
-                "size": 3842119,
-                "sha256": "030992d8bbc446783e0afacd3d44e183d73b734788bf003ab4a2ceaccf577116"
-              }
-            ],
             "encryption": {
               "algorithm": "aes-256-gcm-chunked-v1",
-              "keyId": "shadow-vault",
+              "hideWhenLocked": true,
               "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
-              "hideWhenLocked": true
-            }
+              "keyId": "shadow-vault"
+            },
+            "id": "kcl",
+            "parts": [
+              {
+                "sha256": "f51e1ddca570985659e74cb2b342538efbdb00e24c4eb04abc35250e0a187359",
+                "size": 3842505,
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-skills-27/skill-kcl-2.0.2-universal-skill.zip.enc"
+              }
+            ],
+            "repoUrl": "https://github.com/AngleNaris/KCL",
+            "tagline": "海报、主视觉与专题页设计",
+            "unpackedSize": 15221251,
+            "version": "2.0.2"
           },
           {
-            "id": "kpl",
+            "accentColor": "#db5875",
+            "archiveSha256": "b2a6f0ea5f0bf1de54c48f2fced0882d8182fd291ff65e15d97b210a5f1314bc",
+            "category": "导演分镜",
             "code": "KPL",
+            "description": "梳理短片节奏，估算每个镜头的时长，生成分镜预览和视频提示词。",
             "dirName": "kpl",
             "displayName": "Kasidia's Prompt Law",
-            "tagline": "短片与 MV 分镜规划",
-            "category": "导演分镜",
-            "accentColor": "#db5875",
-            "version": "4.0.1",
-            "description": "梳理短片节奏，估算每个镜头的时长，生成分镜预览和视频提示词。",
-            "repoUrl": "https://github.com/AngleNaris/KPL",
-            "unpackedSize": 1007515,
-            "archiveSha256": "e99a863c71cad71f3c6db1bd2233f183fe4fda282991c5413d639f81284b1cfb",
-            "parts": [
-              {
-                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/skill-kpl-v4.0.1/skill-kpl-4.0.1-windows-x64-skill.zip.enc",
-                "size": 380223,
-                "sha256": "e99a863c71cad71f3c6db1bd2233f183fe4fda282991c5413d639f81284b1cfb"
-              }
-            ],
             "encryption": {
               "algorithm": "aes-256-gcm-chunked-v1",
-              "keyId": "shadow-vault",
+              "hideWhenLocked": true,
               "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
-              "hideWhenLocked": true
-            }
+              "keyId": "shadow-vault"
+            },
+            "id": "kpl",
+            "parts": [
+              {
+                "sha256": "b2a6f0ea5f0bf1de54c48f2fced0882d8182fd291ff65e15d97b210a5f1314bc",
+                "size": 386520,
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-skills-27/skill-kpl-4.0.2-universal-skill.zip.enc"
+              }
+            ],
+            "repoUrl": "https://github.com/AngleNaris/KPL",
+            "tagline": "短片与 MV 分镜规划",
+            "unpackedSize": 1024492,
+            "version": "4.0.2"
           },
           {
-            "id": "ksa",
+            "accentColor": "#d66fa8",
+            "archiveSha256": "a245cd0e1bfb1ba89f45d44acbf2fbfe9c8d6f33bca339e9f98737002b539fb7",
+            "category": "短剧抽卡",
             "code": "KSA",
+            "description": "整理角色外观与场景设定，检查连续镜头中的人物、动作和台词节奏。",
             "dirName": "kasidia-short-drama",
             "displayName": "Kasidia Short Drama",
-            "tagline": "短剧与漫剧的角色和镜头设计",
-            "category": "短剧抽卡",
-            "accentColor": "#d66fa8",
-            "version": "1.0.1",
-            "description": "整理角色外观与场景设定，检查连续镜头中的人物、动作和台词节奏。",
-            "repoUrl": "https://github.com/AngleNaris/KSA",
-            "unpackedSize": 178558,
-            "archiveSha256": "50fd063c6375c1c6253e7b14954ca61a06425d1a33c2a10197ef8ddaa50163b9",
-            "parts": [
-              {
-                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/skill-ksa-v1.0.1/skill-ksa-1.0.1-windows-x64-skill.zip.enc",
-                "size": 80167,
-                "sha256": "50fd063c6375c1c6253e7b14954ca61a06425d1a33c2a10197ef8ddaa50163b9"
-              }
-            ],
             "encryption": {
               "algorithm": "aes-256-gcm-chunked-v1",
-              "keyId": "shadow-vault",
+              "hideWhenLocked": true,
               "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
-              "hideWhenLocked": true
-            }
+              "keyId": "shadow-vault"
+            },
+            "id": "ksa",
+            "parts": [
+              {
+                "sha256": "a245cd0e1bfb1ba89f45d44acbf2fbfe9c8d6f33bca339e9f98737002b539fb7",
+                "size": 86726,
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-skills-27/skill-ksa-1.0.2-universal-skill.zip.enc"
+              }
+            ],
+            "repoUrl": "https://github.com/AngleNaris/KSA",
+            "tagline": "短剧与漫剧的角色和镜头设计",
+            "unpackedSize": 193096,
+            "version": "1.0.2"
+          },
+          {
+            "accentColor": "#5cc89a",
+            "archiveSha256": "dbeb5702ce99f5a7be0b802a32e7bd9df042538eca2a9152dee3701d48604d8f",
+            "category": "技能制作",
+            "code": "KSL",
+            "description": "把一套重复使用的工作方法整理成独立技能。收集适用的工具、明确操作步骤，并加入自动检查和复盘，让同一套方法在后续任务中可以直接复用。",
+            "dirName": "kasidia-skills-law",
+            "displayName": "Kasidia's Skills Law",
+            "id": "ksl",
+            "parts": [
+              {
+                "sha256": "dbeb5702ce99f5a7be0b802a32e7bd9df042538eca2a9152dee3701d48604d8f",
+                "size": 53111,
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-skills-27/skill-ksl-0.6.1-universal-skill.zip"
+              }
+            ],
+            "repoUrl": "https://github.com/AngleNaris/KSL",
+            "tagline": "把重复工作整理成自带工具、自动检查与复盘的技能",
+            "unpackedSize": 109959,
+            "version": "0.6.1"
+          },
+          {
+            "accentColor": "#94d8cd",
+            "archiveSha256": "69d46797a386d93dd1e08381c3383ba6d663f5238e0488b1c6fb7f66ffcdd111",
+            "category": "音效制作",
+            "code": "KSM",
+            "description": "从音效库挑选素材，或按描述生成拟音。让脚步、碰撞和衣料摩擦声贴合画面，逐声修饰音色，导出分轨与混音。",
+            "dirName": "kasidia-sfx-master",
+            "displayName": "Kasidia's SFX Master",
+            "id": "ksm",
+            "parts": [
+              {
+                "sha256": "69d46797a386d93dd1e08381c3383ba6d663f5238e0488b1c6fb7f66ffcdd111",
+                "size": 111853,
+                "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-skills-27/skill-ksm-0.1.0-beta.2-universal-skill.zip"
+              }
+            ],
+            "repoUrl": "https://github.com/AngleNaris/KSM",
+            "tagline": "为画面拟音，按动作对齐音效",
+            "unpackedSize": 261334,
+            "version": "0.1.0-beta.2"
           }
         ]
       }
-    }
+    },
+    "products": [],
+    "schemaVersion": 1,
+    "sequence": 27
   },
-  "signature": "iHU+t7NwNufQjWnO91xeacqt9KKSCRMLLaRKIkRUs58iRJ44GTB37l9tZucNzcbNigFb+90ZIVXiw3IRUxNAAA=="
+  "schemaVersion": 1,
+  "signature": "utVNOlvehbSfFwwextgyeOhNiEQHyMwuML5TpNP4Ho+cA4aBaMnnJRpp9lFAZNLac/MSYJRBleUP+xPs215PBg=="
 }

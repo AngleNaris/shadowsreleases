@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "sequence": 26,
+  "sequence": 27,
   "channel": "macos-beta",
-  "generatedAt": "2026-12-23T01:36:40.082896800+00:00",
-  "expiresAt": "2027-12-23T01:36:40.082896800+00:00",
+  "generatedAt": "2027-01-02T03:27:39.621760+00:00",
+  "expiresAt": "2028-01-02T03:27:39.621760+00:00",
   "minManagerVersion": "0.2.2",
   "products": [],
   "platforms": {
@@ -262,27 +262,6 @@
     "universal": {
       "skills": [
         {
-          "id": "ksl",
-          "code": "KSL",
-          "dirName": "kasidia-skills-law",
-          "displayName": "Kasidia's Skills Law",
-          "tagline": "把重复工作整理成自带工具、自动检查与复盘的技能",
-          "category": "技能制作",
-          "accentColor": "#5cc89a",
-          "version": "0.6.0",
-          "description": "把一套重复使用的工作方法整理成独立技能。收集适用的工具、明确操作步骤，并加入自动检查和复盘，让同一套方法在后续任务中可以直接复用。",
-          "repoUrl": "https://github.com/AngleNaris/KSL",
-          "unpackedSize": 111023,
-          "archiveSha256": "b49a50b209cc38ef5d82d222402f3c461b46aac44f8c50388bb7c7e7775eae1a",
-          "parts": [
-            {
-              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/packages-v1/skill-ksl-0.6.0-windows-x64-skill.zip",
-              "size": 68190,
-              "sha256": "b49a50b209cc38ef5d82d222402f3c461b46aac44f8c50388bb7c7e7775eae1a"
-            }
-          ]
-        },
-        {
           "id": "kfl",
           "code": "KFL",
           "dirName": "kasidia-frontend-law",
@@ -290,16 +269,16 @@
           "tagline": "界面设计与视觉检查",
           "category": "前端设计",
           "accentColor": "#a98ce0",
-          "version": "2.1.1",
+          "version": "2.1.3",
           "description": "帮助 AI 延续现有界面的配色、布局与交互习惯，通过截图检查网页和桌面应用的显示效果。",
           "repoUrl": "https://github.com/AngleNaris/KFL",
-          "unpackedSize": 14177034,
-          "archiveSha256": "aee5a0f6b7607e9ee48dd9a2ce6f788af1371c86d9ea5f7c23615043f76013be",
+          "unpackedSize": 14171657,
+          "archiveSha256": "cbabb0f17640ebc4dd7794619fb56bb4ec9a964ee00a3f100ceeef8c1934c5c7",
           "parts": [
             {
-              "url": "https://github.com/AngleNaris/KFL/releases/download/v2.1.1/skill-kfl-2.1.1-windows-x64-skill.zip",
-              "size": 3434668,
-              "sha256": "aee5a0f6b7607e9ee48dd9a2ce6f788af1371c86d9ea5f7c23615043f76013be"
+              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-skills-27/skill-kfl-2.1.3-universal-skill.zip",
+              "size": 3431654,
+              "sha256": "cbabb0f17640ebc4dd7794619fb56bb4ec9a964ee00a3f100ceeef8c1934c5c7"
             }
           ]
         },
@@ -311,16 +290,16 @@
           "tagline": "海报、主视觉与专题页设计",
           "category": "平面构成",
           "accentColor": "#d8b26a",
-          "version": "2.0.1",
+          "version": "2.0.2",
           "description": "从构图、透视到笔触和材质，分步设计海报、主视觉与专题页，逐层检查画面细节。",
           "repoUrl": "https://github.com/AngleNaris/KCL",
-          "unpackedSize": 15209362,
-          "archiveSha256": "030992d8bbc446783e0afacd3d44e183d73b734788bf003ab4a2ceaccf577116",
+          "unpackedSize": 15221251,
+          "archiveSha256": "f51e1ddca570985659e74cb2b342538efbdb00e24c4eb04abc35250e0a187359",
           "parts": [
             {
-              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/skill-kcl-v2.0.1/skill-kcl-2.0.1-windows-x64-skill.zip.enc",
-              "size": 3842119,
-              "sha256": "030992d8bbc446783e0afacd3d44e183d73b734788bf003ab4a2ceaccf577116"
+              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-skills-27/skill-kcl-2.0.2-universal-skill.zip.enc",
+              "size": 3842505,
+              "sha256": "f51e1ddca570985659e74cb2b342538efbdb00e24c4eb04abc35250e0a187359"
             }
           ],
           "encryption": {
@@ -338,16 +317,16 @@
           "tagline": "短片与 MV 分镜规划",
           "category": "导演分镜",
           "accentColor": "#db5875",
-          "version": "4.0.1",
+          "version": "4.0.2",
           "description": "梳理短片节奏，估算每个镜头的时长，生成分镜预览和视频提示词。",
           "repoUrl": "https://github.com/AngleNaris/KPL",
-          "unpackedSize": 1007515,
-          "archiveSha256": "e99a863c71cad71f3c6db1bd2233f183fe4fda282991c5413d639f81284b1cfb",
+          "unpackedSize": 1024492,
+          "archiveSha256": "b2a6f0ea5f0bf1de54c48f2fced0882d8182fd291ff65e15d97b210a5f1314bc",
           "parts": [
             {
-              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/skill-kpl-v4.0.1/skill-kpl-4.0.1-windows-x64-skill.zip.enc",
-              "size": 380223,
-              "sha256": "e99a863c71cad71f3c6db1bd2233f183fe4fda282991c5413d639f81284b1cfb"
+              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-skills-27/skill-kpl-4.0.2-universal-skill.zip.enc",
+              "size": 386520,
+              "sha256": "b2a6f0ea5f0bf1de54c48f2fced0882d8182fd291ff65e15d97b210a5f1314bc"
             }
           ],
           "encryption": {
@@ -365,16 +344,16 @@
           "tagline": "短剧与漫剧的角色和镜头设计",
           "category": "短剧抽卡",
           "accentColor": "#d66fa8",
-          "version": "1.0.1",
+          "version": "1.0.2",
           "description": "整理角色外观与场景设定，检查连续镜头中的人物、动作和台词节奏。",
           "repoUrl": "https://github.com/AngleNaris/KSA",
-          "unpackedSize": 178558,
-          "archiveSha256": "50fd063c6375c1c6253e7b14954ca61a06425d1a33c2a10197ef8ddaa50163b9",
+          "unpackedSize": 193096,
+          "archiveSha256": "a245cd0e1bfb1ba89f45d44acbf2fbfe9c8d6f33bca339e9f98737002b539fb7",
           "parts": [
             {
-              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/skill-ksa-v1.0.1/skill-ksa-1.0.1-windows-x64-skill.zip.enc",
-              "size": 80167,
-              "sha256": "50fd063c6375c1c6253e7b14954ca61a06425d1a33c2a10197ef8ddaa50163b9"
+              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-skills-27/skill-ksa-1.0.2-universal-skill.zip.enc",
+              "size": 86726,
+              "sha256": "a245cd0e1bfb1ba89f45d44acbf2fbfe9c8d6f33bca339e9f98737002b539fb7"
             }
           ],
           "encryption": {
@@ -383,6 +362,48 @@
             "keyCheckSha256": "fa0dd55af9f09b920b9ebdcaf886f886b40b23aead0f239339baa706bd728eae",
             "hideWhenLocked": true
           }
+        },
+        {
+          "id": "ksl",
+          "code": "KSL",
+          "dirName": "kasidia-skills-law",
+          "displayName": "Kasidia's Skills Law",
+          "tagline": "把重复工作整理成自带工具、自动检查与复盘的技能",
+          "category": "技能制作",
+          "accentColor": "#5cc89a",
+          "version": "0.6.1",
+          "description": "把一套重复使用的工作方法整理成独立技能。收集适用的工具、明确操作步骤，并加入自动检查和复盘，让同一套方法在后续任务中可以直接复用。",
+          "repoUrl": "https://github.com/AngleNaris/KSL",
+          "unpackedSize": 109959,
+          "archiveSha256": "dbeb5702ce99f5a7be0b802a32e7bd9df042538eca2a9152dee3701d48604d8f",
+          "parts": [
+            {
+              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-skills-27/skill-ksl-0.6.1-universal-skill.zip",
+              "size": 53111,
+              "sha256": "dbeb5702ce99f5a7be0b802a32e7bd9df042538eca2a9152dee3701d48604d8f"
+            }
+          ]
+        },
+        {
+          "id": "ksm",
+          "code": "KSM",
+          "dirName": "kasidia-sfx-master",
+          "displayName": "Kasidia's SFX Master",
+          "tagline": "为画面拟音，按动作对齐音效",
+          "category": "音效制作",
+          "accentColor": "#94d8cd",
+          "version": "0.1.0-beta.2",
+          "description": "从音效库挑选素材，或按描述生成拟音。让脚步、碰撞和衣料摩擦声贴合画面，逐声修饰音色，导出分轨与混音。",
+          "repoUrl": "https://github.com/AngleNaris/KSM",
+          "unpackedSize": 261334,
+          "archiveSha256": "69d46797a386d93dd1e08381c3383ba6d663f5238e0488b1c6fb7f66ffcdd111",
+          "parts": [
+            {
+              "url": "https://github.com/AngleNaris/shadowsreleases/releases/download/macos-skills-27/skill-ksm-0.1.0-beta.2-universal-skill.zip",
+              "size": 111853,
+              "sha256": "69d46797a386d93dd1e08381c3383ba6d663f5238e0488b1c6fb7f66ffcdd111"
+            }
+          ]
         }
       ]
     }
